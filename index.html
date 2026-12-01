@@ -137,9 +137,7 @@
     <div class="row2">
       <div class="field"><label>出图工具</label>
         <select id="f_tool">
-          <option>Midjourney</option><option>Stable Diffusion</option><option>DALL·E 3</option>
-          <option>即梦 Jimeng</option><option>可灵 Kling</option><option>通义万相</option>
-          <option>文心一格</option><option>豆包</option><option>ChatGPT</option><option>其他</option>
+          <option>gpt</option><option>gemini</option><option>其他</option>
         </select>
       </div>
       <div class="field"><label>评分</label>
@@ -359,7 +357,7 @@ function openModal(id) {
   currentImages = (id && p ? getImages(p) : []).map(x=>({...x}));
   document.getElementById('formTitle').textContent = id ? '编辑提示词' : '添加提示词';
   document.getElementById('f_title').value = p?.title || '';
-  document.getElementById('f_tool').value = p?.tool || 'Midjourney';
+  document.getElementById('f_tool').value = (p?.tool && ['gpt','gemini','其他'].includes(p.tool)) ? p.tool : 'gpt';
   document.getElementById('f_content').value = p?.content || '';
   document.getElementById('f_tags').value = (p?.tags||[]).join(', ');
   document.getElementById('f_notes').value = p?.notes || '';
