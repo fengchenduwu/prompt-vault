@@ -235,10 +235,20 @@ function saveSyncCfg() { localStorage.setItem(SYNC_KEY, JSON.stringify(sync)); }
 function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove('show'), 1600); }
 function escapeHtml(s){ return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function getImages(p){ if(Array.isArray(p.images)&&p.images.length) return p.images; if(p.image) return [{label:'成果预览图',data:p.image}]; return []; }
+function imgSrc(it){ return it.path ? it.path : it.data; }   // A+：优先独立文件路径，兼容旧 base64
 
 /* ---------- GitHub backend ---------- */
 const API = 'https://api.github.com';
-function b64e(s){ return btoa(unescape(encodeURIComponent(s))); }
+function b64e(s){
+  // 分块编码，避免超大字符串（几百条时 base64 可达数 MB）在部分浏览器抛错
+  const bytes = new TextEncoder().encode(s);
+  let bin = '';
+  const CH = 0x8000;
+  for (let i = 0; i < bytes.length; i += CH) {
+    bin += String.fromCharCode.apply(null, bytes.subarray(i, i + CH));
+  }
+  return btoa(bin);
+}
 function b64d(b){ return decodeURIComponent(escape(atob((b||'').replace(/\n/g,'')))); }
 function ghHeaders(){ return { 'Authorization': 'Bearer ' + sync.token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }; }
 function encPath(p){ return p.split('/').map(encodeURIComponent).join('/'); }
@@ -250,8 +260,20 @@ async function getRemoteFile() {
   if (res.status === 401) throw new Error('TOKEN_INVALID');
   if (!res.ok) throw new Error('HTTP ' + res.status);
   const j = await res.json();
-  let data; try { data = JSON.parse(b64d(j.content)); } catch { data = { prompts: [], tombstones: [] }; }
-  return { sha: j.sha, data: data || { prompts: [], tombstones: [] } };
+  let data = null;
+  // Contents API 对 >1MB 文件不返回 content（encoding=none）：改走 raw 静态地址读，避免误判为空
+  if (j.content && j.encoding === 'base64') {
+    try { data = JSON.parse(b64d(j.content)); } catch(e) {}
+  }
+  if (!data) {
+    // 优先用 GitHub Pages 静态地址（同源无 CORS），兜底 raw
+    const pagesUrl = `https://${sync.owner}.github.io/${sync.repo}/${sync.path}`;
+    let rr = await fetch(pagesUrl, { cache: 'no-store' });
+    if (!rr.ok) rr = await fetch(`https://raw.githubusercontent.com/${sync.owner}/${sync.repo}/${sync.branch}/${sync.path}`, { cache: 'no-store' });
+    if (rr.ok) { try { data = await rr.json(); } catch(e) {} }
+  }
+  if (!data) data = { prompts: [], tombstones: [] };
+  return { sha: j.sha, data: data };
 }
 async function commitRemote(payload, sha) {
   const url = `${API}/repos/${sync.owner}/${sync.repo}/contents/${encPath(sync.path)}`;
@@ -340,7 +362,7 @@ function render(list) {
   empty.style.display='none';
   grid.innerHTML = list.map(p => `
     <div class="card" onclick="openDetail('${p.id}')">
-      ${getImages(p)[0] ? `<img src="${escapeHtml(getImages(p)[0].data)}" alt="" />` : '<div class="thumb">无预览图</div>'}
+      ${getImages(p)[0] ? `<img src="${escapeHtml(imgSrc(getImages(p)[0]))}" alt="" />` : '<div class="thumb">无预览图</div>'}
       <div class="body">
         <span class="tool">${escapeHtml(p.tool || '未分类')}</span>
         <h3>${escapeHtml(p.title || '未命名')}</h3>
@@ -373,7 +395,7 @@ function renderImgList(){
   if(!currentImages.length){ box.innerHTML='<div class="hint">暂无图片，点击下方「＋ 添加图片」上传。</div>'; return; }
   box.innerHTML = currentImages.map((it,i)=>`
     <div class="imgrow">
-      <img class="thumb2" src="${escapeHtml(it.data)}" alt="" />
+      <img class="thumb2" src="${escapeHtml(imgSrc(it))}" alt="" />
       <div class="ctr">
         <input list="imgLabels" value="${escapeHtml(it.label||'')}" placeholder="图片标签，如 成果预览图 / 底图参考 / 原服装" oninput="currentImages[${i}].label=this.value" />
       </div>
@@ -393,6 +415,34 @@ function handleImg(e){
   reader.onload=evt=>compressImage(evt.target.result, data=>{ currentImages.push({ label: currentImages.length ? '底图参考' : '成果预览图', data }); renderImgList(); });
   reader.readAsDataURL(file);
 }
+// A+：把单张 base64 图片上传为仓库独立文件，返回 path；失败返回 null
+async function uploadImageFile(dataUrl, pid, n){
+  if(!sync.enabled){ return null; }
+  const m = dataUrl.match(/^data:image\/(\w+);base64,(.*)$/s); if(!m) return null;
+  const ext = (m[1]==='jpeg'||m[1]==='jpg') ? 'jpg' : m[1];
+  const path = 'data/images/' + pid + '_' + n + '.' + ext;
+  const url = API + '/repos/' + sync.owner + '/' + sync.repo + '/contents/' + encPath(path);
+  const body = { message:'add image ' + pid, content:m[2], branch:sync.branch };
+  try{
+    const res = await fetch(url, { method:'PUT', headers:ghHeaders(), body:JSON.stringify(body) });
+    if(!res.ok) return null;
+    return path;
+  }catch(e){ return null; }
+}
+async function persistImages(pid){
+  // 把 currentImages 里仍是 base64 的图上传为独立文件，成功后替换为 path
+  let n = 0, failed = 0;
+  for(const it of currentImages){
+    n++;
+    if(it.path) continue;                       // 已是独立文件
+    if(!it.data || !it.data.startsWith('data:')) continue;
+    const path = await uploadImageFile(it.data, pid, n);
+    if(path){ delete it.data; it.path = path; }
+    else failed++;
+  }
+  if(failed) toast('⚠️ '+failed+' 张图未上传成功（同步未开启或网络失败），数据仍保留');
+  return failed;
+}
 function compressImage(dataUrl, cb){
   const img=new Image(); img.onload=()=>{ let {width,height}=img; const max=720; if(width>max||height>max){const r=Math.min(max/width,max/height);width=Math.round(width*r);height=Math.round(height*r);} const c=document.createElement('canvas'); c.width=width;c.height=height; c.getContext('2d').drawImage(img,0,0,width,height); cb(c.toDataURL('image/jpeg',0.6)); }; img.src=dataUrl;
 }
@@ -401,11 +451,20 @@ async function savePrompt() {
   const content=document.getElementById('f_content').value.trim();
   if(!title && !content){ toast('请至少填写标题或提示词内容'); return; }
   const tags=document.getElementById('f_tags').value.split(',').map(s=>s.trim()).filter(Boolean);
-  const imgs=currentImages.filter(x=>x&&x.data).map(x=>({label:x.label||'成果预览图', data:x.data}));
   const now=Date.now();
-  const data={ title, content, tool:document.getElementById('f_tool').value, rating:currentRate, tags, notes:document.getElementById('f_notes').value.trim(), images:imgs, image:imgs.length?'':document.getElementById('f_imgurl').value.trim(), updatedAt:now };
+  const pid = editId || ('p'+now+Math.random().toString(36).slice(2,6));
+  setPill('sync','处理图片…');
+  await persistImages(pid);                     // A+：新图上传为独立文件
+  const imgs=currentImages.filter(x=>x&&(x.path||x.data)).map(x=>{
+    const o={label:x.label||'成果预览图'};
+    if(x.path) o.path=x.path; else o.data=x.data;   // 上传失败的图仍留 base64，保证不丢
+    return o;
+  });
+  const urlVal=document.getElementById('f_imgurl').value.trim();
+  const data={ title, content, tool:document.getElementById('f_tool').value, rating:currentRate, tags, notes:document.getElementById('f_notes').value.trim(), images:imgs, updatedAt:now };
+  if(urlVal && !imgs.length) data.image=urlVal;   // 纯外链保留在 image 字段
   if(editId){ const i=prompts.findIndex(p=>p.id===editId); prompts[i]={...prompts[i],...data}; toast('已更新'); }
-  else { data.id='p'+now+Math.random().toString(36).slice(2,6); data.createdAt=now; prompts.push(data); toast('已添加'); }
+  else { data.id=pid; data.createdAt=now; prompts.push(data); toast('已添加'); }
   closeModal(); refreshStats(); applyFilter(); await persist();
 }
 
@@ -416,7 +475,7 @@ function openDetail(id){
   document.getElementById('d_tool').textContent=p.tool||'';
   const imgs=getImages(p);
   document.getElementById('d_imgs').innerHTML = imgs.length ? imgs.map(it=>`
-    <div class="imgwrap"><span class="lbl">${escapeHtml(it.label||'图片')}</span><img src="${escapeHtml(it.data)}" alt="" /></div>`).join('') : '<div class="hint">无预览图</div>';
+    <div class="imgwrap"><span class="lbl">${escapeHtml(it.label||'图片')}</span><img src="${escapeHtml(imgSrc(it))}" alt="" /></div>`).join('') : '<div class="hint">无预览图</div>';
   document.getElementById('d_content').textContent=p.content||'';
   document.getElementById('d_tags').innerHTML=(p.tags||[]).map(t=>`<span class="tag">${escapeHtml(t)}</span>`).join('');
   document.getElementById('d_notes').textContent=p.notes?'备注：'+p.notes:'';
@@ -445,7 +504,7 @@ function importJSON(e){
   reader.onload=()=>{ try{
     const data=JSON.parse(reader.result);
     if(!Array.isArray(data)) throw 0;
-    const mapped=data.map(p=>({ id:p.id||'p'+Date.now()+Math.random().toString(36).slice(2,6), title:p.title||'', content:p.content||'', tool:p.tool||'其他', rating:p.rating||0, tags:p.tags||[], notes:p.notes||'', images:p.images||(p.image?[{label:'成果预览图',data:p.image}]:[]), createdAt:p.createdAt||Date.now(), updatedAt:p.updatedAt||Date.now() }));
+    const mapped=data.map(p=>({ id:p.id||'p'+Date.now()+Math.random().toString(36).slice(2,6), title:p.title||'', content:p.content||'', tool:p.tool||'其他', rating:p.rating||0, tags:p.tags||[], notes:p.notes||'', images:p.images||(p.image?[{label:'成果预览图',data:p.image}]:[]), image:p.image||'', createdAt:p.createdAt||Date.now(), updatedAt:p.updatedAt||Date.now() }));
     prompts=prompts.concat(mapped); persist().then(()=>{ refreshStats(); applyFilter(); toast(`已导入 ${mapped.length} 条`); });
   }catch{ toast('导入失败：文件格式不正确'); } };
   reader.readAsText(file); e.target.value='';
