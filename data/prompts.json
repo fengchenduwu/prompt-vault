@@ -850,6 +850,27 @@
       "updatedAt": 1797052591795,
       "id": "p1797052591795h90e",
       "createdAt": 1797052591795
+    },
+    {
+      "title": "新中式刺绣连体衣·窗边时尚写真",
+      "content": "Use the uploaded portrait only as the identity reference. Accurately preserve the subject’s real facial identity, face shape, facial proportions, eyes, nose structure, lips, skin tone, hairstyle, hair density, hairline, and overall real-life appearance. Do not copy the original clothing, pose, lighting, background, or image quality from the uploaded photo. Create a cinematic high-fashion environmental portrait set inside a sunlit industrial art loft. The scene captures a fleeting moment of quiet authority and refined confidence. The subject is a woman with long golden-brown hair tied into a flowing ponytail with a vivid red ribbon, gazing calmly toward the camera with composed dominance and elegant presence. She wears an intricately tailored ivory-white and obsidian-black bodysuit embroidered with delicate gold thread patterns inspired by traditional Chinese motifs, featuring a high mandarin collar with a keyhole neckline, cold-shoulder cutouts, and a form-fitting silhouette that accentuates her figure. A luxurious pale pink satin robe with thick white faux-fur trim and gold tassel ties drapes dramatically off her shoulders, adding a sense of opulent movement. She is seated gracefully on a vintage white radiator beneath a large industrial window, one leg elegantly bent with her foot resting on the radiator, the other leg extended downward, wearing pointed ivory high heels with gold embroidery. One hand rests softly on her thigh, the other lightly holds the edge of her robe. The background features exposed brick walls, dark metal window frames, and a long corridor fading into soft shadow, with warm afternoon sunlight streaming through the windows casting dramatic geometric shadows across the floor and her outfit. Shot on an 85mm lens at f/1.8, shallow depth of field, ultra-photorealistic skin texture with natural pores and subtle makeup, cinematic color grading with warm golden highlights and rich contrast, high-end fashion magazine aesthetic, Vogue editorial style, vertical composition, 3:4 aspect ratio, no text, no watermark, no logo, ultra realistic, 8K, masterpiece quality, --ar 3:4",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "新中式",
+        "刺绣连体衣",
+        "窗边写真"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17970538854982z4w_1.jpg"
+        }
+      ],
+      "updatedAt": 1797053885498,
+      "id": "p17970538854982z4w",
+      "createdAt": 1797053885498
     }
   ],
   "tombstones": []
