@@ -825,6 +825,31 @@
       "updatedAt": 1797051432993,
       "id": "p1797051432993jpvq",
       "createdAt": 1797051432993
+    },
+    {
+      "title": "海滩上的蝴蝶婚纱俯拍",
+      "content": "仅使用上传照片中的人物作为唯一身份参考（Use uploaded photo as the one and only identity reference）。\n\n身份一致性为最高优先级，必须严格保留参考照片中的真实人物身份特征。生成结果必须清晰可辨认地看起来是上传照片中的同一个人，而不是相似人物或重新设计的人物。\n\n严格保留：\n脸型与面部骨骼结构、面部比例、额头高度与宽度、眼距、眼睛大小与形状、鼻梁高度与鼻尖形状、鼻翼宽度、嘴唇厚度与唇形、下巴形状与长度、耳朵大小与位置、发际线形状、整体面部轮廓。\n\n禁止改变：\n年龄感、脸型、五官比例、肤色、发型轮廓、人物气质。\n\n不得进行：\n美颜化、网红脸化、幼态化、欧美化、明星化、二次元化、过度磨皮、改变脸型。\n\n【人物身份锁定】\n使用上传照片中的成年女性作为唯一人物参考。\n保持完全相同的面部身份、五官比例、脸型结构、眼睛形状、鼻子形状、嘴唇形状、下巴轮廓、肤色和整体气质。\n生成结果必须是同一个人，而不是相似人物。\n\n【场景】\n梦幻、空灵的海滩俯拍肖像。\n女性优雅地躺在沙滩与浅海交界处。\n清澈的海水轻轻环绕身体。\n海浪自然形成巨大的蝴蝶翅膀形状，从身体两侧向外延展。\n白色浪花勾勒出精致的翅膀轮廓，如同大自然形成的艺术作品。\n\n【服装】\n穿着精美的白色蕾丝婚纱礼服。\n细腻的蕾丝纹理、柔软的薄纱层叠、优雅的鱼尾裙摆。\n婚纱自然铺展在沙滩上，与海浪翅膀完美融合。\n整体呈现纯洁、浪漫、神圣、梦幻的氛围。\n\n【姿势】\n女性平躺在沙滩上。\n双臂自然向两侧伸展。\n身体姿态放松、优雅。\n长发自然散落在沙滩上。\n面部朝向天空。\n表情平静、柔和、梦幻。\n\n【构图】\n严格90度垂直俯拍（Top-down Aerial View）。\n人物位于画面中央。\n身体纵向构图。\n海浪蝴蝶翅膀左右完全对称。\n大量留白。\n极简构图。\n电影级画面比例。\n\n【光线】\n黄金时刻的温暖阳光。\n柔和的夕阳光线。\n海水呈现通透的蓝绿色。\n沙滩呈现温暖的金色。\n浪花洁白闪耀。\n整体色调梦幻、清新、高级。\n\n【摄影风格】\n超写实摄影、8K超高清、RAW照片质感、真实皮肤纹理、自然光影、高级时尚摄影、艺术写真、电影级色彩。\n\n【负面提示词】\ndifferent person, changed face, different facial features, beauty filter, plastic skin, doll face, anime face, deformed body, extra limbs, extra fingers, distorted hands, asymmetrical face, low quality, blurry, cartoon, illustration, painting, CGI, 3D render, identity drift, face swap, changed hairstyle, changed age, unrealistic proportions",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "蝴蝶婚纱",
+        "海滩俯拍",
+        "身份一致性"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797052591795h90e_1.jpg"
+        },
+        {
+          "label": "人物参考",
+          "path": "data/images/p1797052591795h90e_2.jpg"
+        }
+      ],
+      "updatedAt": 1797052591795,
+      "id": "p1797052591795h90e",
+      "createdAt": 1797052591795
     }
   ],
   "tombstones": []
