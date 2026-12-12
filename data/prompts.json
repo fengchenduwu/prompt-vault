@@ -783,6 +783,27 @@
       "updatedAt": 1797051225631,
       "id": "p1797051225631fj5n",
       "createdAt": 1797051225631
+    },
+    {
+      "title": "淡雅黑色丝绸裙装肖像",
+      "content": "Use the uploaded photo as the identity reference. Create a photorealistic, elegant lifestyle portrait of the same woman, now with a sleek short black bob haircut. She is sitting on the floor leaning against a bed, wearing a black silk slip dress with thin straps, legs extended forward, one hand resting on the floor beside her. Soft natural window light from the left, clean bright bedroom background with white bedding, shallow depth of field, ultra realistic skin texture, natural makeup, candid photography style, vertical 3:4 composition, high detail, 8k",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "写实人像",
+        "黑色丝绸裙",
+        "身份一致性"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797051347655k7vc_1.jpg"
+        }
+      ],
+      "updatedAt": 1797051347655,
+      "id": "p1797051347655k7vc",
+      "createdAt": 1797051347655
     }
   ],
   "tombstones": []
