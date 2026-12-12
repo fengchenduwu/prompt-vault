@@ -1354,6 +1354,35 @@
       "updatedAt": 1797101831622,
       "id": "p1797101831622104n",
       "createdAt": 1797101831622
+    },
+    {
+      "title": "双画框职业装穿搭",
+      "content": "让图2的脸部替换成图1脸部",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "双画框",
+        "职业装",
+        "穿搭平铺"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a7edaf6-9a28-83e8-a8f6-f53ad72b3c67",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17971019395116ef5_1.jpg"
+        },
+        {
+          "label": "人物参考",
+          "path": "data/images/p17971019395116ef5_2.jpg"
+        },
+        {
+          "label": "构图参考",
+          "path": "data/images/p17971019395116ef5_3.jpg"
+        }
+      ],
+      "updatedAt": 1797101939511,
+      "id": "p17971019395116ef5",
+      "createdAt": 1797101939511
     }
   ],
   "tombstones": []
