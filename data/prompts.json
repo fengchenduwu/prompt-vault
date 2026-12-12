@@ -537,6 +537,27 @@
       "updatedAt": 1796635071642,
       "id": "p1796635071642dh74",
       "createdAt": 1796635071642
+    },
+    {
+      "title": "黑扇·隐人物设定图",
+      "content": "character design sheet, full body character in the center, surrounded by structured infographic layout, clean composition, vintage paper background, elegant serif typography\n\ncentral character wearing outfit based on reference image, accurately reconstructed costume, realistic proportions, full body visible, standing pose, facing forward\n\nultra detailed, 8k, soft studio lighting, high fashion photography, realistic skin, elegant pose, premium editorial style\n\nleft panel: exploded view of costume components with labels\nright panel: close-up details (face, hair, accessories, fabric, shoes)\nbottom: multiple pose variations\nlower left: expression icons\nlower right: character profile UI card\n\noriental aesthetic, refined, soft color palette, high-end design",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "人物设定",
+        "服装拆解",
+        "东方美学"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17970469473172et0_1.jpg"
+        }
+      ],
+      "updatedAt": 1797046947317,
+      "id": "p17970469473172et0",
+      "createdAt": 1797046947317
     }
   ],
   "tombstones": []
