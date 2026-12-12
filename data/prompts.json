@@ -762,6 +762,27 @@
       "updatedAt": 1797051053329,
       "id": "p17970510533295co2",
       "createdAt": 1797051053329
+    },
+    {
+      "title": "暖调卧室的慵懒瞬间",
+      "content": "Create a photorealistic, cinematic lifestyle portrait of a young East Asian woman lying on her back on a large bed in a warm bedroom. She is positioned diagonally across the frame with her head near the bottom center, long dark brown hair spread out naturally over the white bedding. Her legs are raised straight up toward the top of the frame, feet together, wearing sheer black stockings. She is wearing a cream-white oversized knit sweater and a dark gray mini skirt. One arm is relaxed near her head, the other partially obscured by the sweater sleeve. Soft warm bedside lamp light from the left side, gentle shadows on the wall, cozy intimate atmosphere, shallow depth of field, ultra realistic skin texture, natural makeup, candid iPhone photography style, vertical 9:16 composition, high detail, 8k",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "暖调卧室",
+        "生活方式写真",
+        "慵懒"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797051225631fj5n_1.jpg"
+        }
+      ],
+      "updatedAt": 1797051225631,
+      "id": "p1797051225631fj5n",
+      "createdAt": 1797051225631
     }
   ],
   "tombstones": []
