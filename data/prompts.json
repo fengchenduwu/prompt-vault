@@ -737,6 +737,31 @@
       "updatedAt": 1797049979196,
       "id": "p17970499791964338",
       "createdAt": 1797049979196
+    },
+    {
+      "title": "画架旁的手绘肖像·街头艺术生活方式写真",
+      "content": "Use the uploaded photo of the woman as the absolute identity reference. Create a photorealistic lifestyle portrait of the same woman sitting on a wooden chair outdoors in a charming European street art district. She is wearing a cozy pink knitted sweater, light blue wide-leg jeans, and white sneakers with black stripes. She is holding a smartphone in one hand and resting her chin on her other hand, smiling naturally at the camera. Beside her is a wooden easel holding a large caricature drawing of her in the same pose and outfit, drawn in a cute hand-drawn colored pencil style with exaggerated but flattering facial features, big expressive eyes, rosy cheeks, and a joyful smile. The caricature drawing should clearly resemble her identity while being playful and artistic. The background is a lively artist street with small galleries, paintings displayed outside shops, plants, and warm daylight. Shallow depth of field, realistic skin texture, natural lighting, candid travel photography style, ultra detailed, 8k --ar 3:4 --style raw",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "街头艺术",
+        "手绘肖像",
+        "生活方式写真"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17970510533295co2_1.jpg"
+        },
+        {
+          "label": "人物参考",
+          "path": "data/images/p17970510533295co2_2.jpg"
+        }
+      ],
+      "updatedAt": 1797051053329,
+      "id": "p17970510533295co2",
+      "createdAt": 1797051053329
     }
   ],
   "tombstones": []
