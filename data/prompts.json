@@ -942,6 +942,35 @@
       "updatedAt": 1797061825320,
       "id": "p1797061825320357q",
       "createdAt": 1797061825320
+    },
+    {
+      "title": "黑色上衣花呢短裙换装锁脸",
+      "content": "图像编辑提示词（高强度锁脸版）\n\n第一张图是人物身份参考图，绝对锁定。\n第二张图是服装与场景参考图。\n\n任务：\n只把第一张图中的同一位女性，换成第二张图中的服装与环境。\n\n最高优先级：人物一致性\n\n必须完整保留第一张图中的同一位女性身份。\n\n- 同一张脸\n- 同样五官比例\n- 同样眼睛、眉毛、鼻子、嘴唇\n- 同样脸型与下颌线\n- 同样发际线\n- 同样发型与发量\n- 同样年龄感\n- 同样自然气质\n\n不要生成“相似的女性”，必须生成同一个人。\n\n不要换脸，不要改变眼距，不要改变鼻型，不要改变嘴唇形状，不要重新设计人物。\n\n人物造型：\n\n人物坐在床边，上身略微前倾，头部轻轻低垂，视线自然向下，带着轻微沉思、安静忧郁的情绪。\n\n保留自然长发与参考图中的发型特征。\n\n服装：\n\n- 黑色修身短袖上衣\n- 小圆领设计\n- 肩膀与胸前有柔和褶皱和抽褶结构\n- 胸口下方有可调节抽绳\n- 上衣自然贴合身体线条\n- 浅色粗花呢短裙\n- 裙身带有浅蓝、白色、银色粗花呢纹理\n- 裙腰位置自然\n- 短裙长度与参考图保持一致\n\n服装应完整、真实、自然，不得走样。\n\n场景：\n\n- 室内卧室\n- 浅色柔软床铺\n- 左侧是白色枕头和床头区域\n- 后方是浅色木质柜子\n- 右侧有白色和浅灰色窗帘\n- 整体空间干净、明亮、生活化\n\n光线：\n\n- 窗户方向进入的柔和自然光\n- 轻微暖色调\n- 脸部保留真实皮肤纹理\n- 头发形成自然光泽\n- 不过度磨皮\n- 不产生塑料皮肤\n\n构图：\n\n- 横向画面\n- 人物占据画面中央至右侧\n- 保留床铺、柜子、窗帘等环境\n- 人物从头部到大腿完整入镜\n- 双手自然搭在腿部附近\n- 姿态放松自然\n\n风格：\n\n真实摄影\n\n日系生活写真\n\n自然光人像\n\n高细节皮肤\n\n真实发丝\n\n真实布料纹理\n\n不要时尚大片式夸张姿势\n\n不要网红脸\n\n不要AI塑料感\n\n负面要求：\n\n不要换脸\n\n不要变脸\n\n不要改变五官比例\n\n不要生成另一位女性\n\n不要改变年龄\n\n不要改变发型\n\n不要改变服装颜色\n\n不要改变裙子材质\n\n不要增加外套\n\n不要增加帽子\n\n不要改变场景结构\n\n不要文字\n\n不要水印\n\nEnglish Identity Lock:\n\nFace identity has absolute priority. The final image must contain the exact same person from reference image 1, not a similar person. Preserve her exact facial structure, eyes, eyebrows, nose, lips, jawline, hairstyle, age impression, and recognizable identity. Only change her clothing and environment according to reference image 2.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "换装锁脸",
+        "黑色上衣",
+        "花呢短裙"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797062027557jqoq_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797062027557jqoq_2.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797062027557jqoq_3.jpg"
+        }
+      ],
+      "updatedAt": 1797062027557,
+      "id": "p1797062027557jqoq",
+      "createdAt": 1797062027557
     }
   ],
   "tombstones": []
