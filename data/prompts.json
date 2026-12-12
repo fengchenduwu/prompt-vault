@@ -804,6 +804,27 @@
       "updatedAt": 1797051347655,
       "id": "p1797051347655k7vc",
       "createdAt": 1797051347655
+    },
+    {
+      "title": "纸雕风格镜面自拍插图",
+      "content": "Use the uploaded photo as the identity reference. Transform the woman into a handcrafted paper-cut illustration portrait, mirror selfie composition, holding a smartphone with a leopard print case covering part of her face. She has long dark hair, wearing a light-colored top. The entire scene is made of layered paper art: soft pink and cream paper clouds, paper flowers, and a dreamy pastel sky background, with visible paper edges and gentle shadows between layers. Flat illustration style with paper texture, warm and playful atmosphere, high detail, vertical composition",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "纸雕插图",
+        "镜面自拍",
+        "手绘风"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797051432993jpvq_1.jpg"
+        }
+      ],
+      "updatedAt": 1797051432993,
+      "id": "p1797051432993jpvq",
+      "createdAt": 1797051432993
     }
   ],
   "tombstones": []
