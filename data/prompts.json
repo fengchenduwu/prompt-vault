@@ -1021,6 +1021,31 @@
       "updatedAt": 1797062407458,
       "id": "p1797062407458muen",
       "createdAt": 1797062407458
+    },
+    {
+      "title": "榻榻米OL迷你裙写真",
+      "content": "Use the person from the uploaded reference image as the character, preserving her recognizable facial appearance and overall identity.\n\nCreate a photorealistic vertical full-body portrait of an adult businesswoman inside a traditional Japanese tatami room. She is wearing a fitted ivory-white long-sleeve button-up blouse with a structured collar, tucked neatly into a high-waisted black pencil mini skirt. Complete the outfit with black lace-top thigh-high stockings. She is barefoot, with her shoes removed and placed neatly beside the edge of the room, outside the main frame if necessary. Add small pearl stud earrings and subtle natural makeup.\n\nHer shoulder-length dark brown hair is styled in soft loose waves with wispy bangs framing her forehead and a few natural face-framing strands. She maintains a calm, slightly serious expression while making direct eye contact with the camera, creating a composed and elegant mood.\n\nShe is kneeling naturally on the tatami floor in a relaxed seiza-inspired pose beside a traditional low wooden table. Her hips rest comfortably on her heels while her torso leans slightly forward. One hand is placed lightly on the tatami for support, and the other rests naturally near her lap. Her shoulders are relaxed, and her head tilts subtly toward the camera, giving the portrait a candid, editorial feel.\n\nPlace the scene inside a warm traditional Japanese room featuring woven tatami flooring, wooden trim, sliding shoji and fusuma doors, and soft ambient lighting. Beside her is a low wooden dining table with several partially filled beer glasses, glass mugs, a small plate, and a few neatly arranged dishes, suggesting the quiet conclusion of a casual company dinner. Keep the room clean, peaceful, and authentic without appearing cluttered.\n\nPhotograph the scene from a low front three-quarter angle at approximately tatami-floor height, creating a natural sense of depth while keeping realistic body proportions. Use a vertical composition with three-quarter to full-body framing. Illuminate the room with warm diffused interior lighting complemented by soft natural light entering through the shoji panels. Maintain realistic skin texture, detailed blouse fabric, natural folds in the skirt, delicate lace texture on the stocking tops, subtle transparency of the stockings, shallow depth of field, crisp focus on the subject with a softly blurred background, editorial lifestyle photography, ultra-high photorealistic quality, balanced proportions, and a refined, cinematic atmosphere.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "榻榻米",
+        "OL制服",
+        "迷你裙"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797063764720eh1o_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797063764720eh1o_2.jpg"
+        }
+      ],
+      "updatedAt": 1797063764720,
+      "id": "p1797063764720eh1o",
+      "createdAt": 1797063764720
     }
   ],
   "tombstones": []
