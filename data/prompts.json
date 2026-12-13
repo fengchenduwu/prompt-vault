@@ -1795,6 +1795,27 @@
       "updatedAt": 1797126110894,
       "id": "p17971261108942z86",
       "createdAt": 1797126110894
+    },
+    {
+      "title": "白马马术庄园红针织管上衣",
+      "content": "A young East Asian woman riding a white horse in an equestrian estate, golden hour sunlight, red strapless knitted tube top, white denim shorts, long reddish-brown wavy hair flowing in the wind, delicate layered necklaces, holding reins, soft smile looking at camera, shallow depth of field, horse mane blurred in foreground, wooden fence, green pasture, dramatic cloudy sky, warm cinematic tones, photorealistic, 85mm lens, ultra detailed",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "白马马术",
+        "红色管上衣",
+        "身份还原"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a389d34-1cf8-83e8-b8d8-1a92ebb50621｜封面为成图（已重新下载捕获，待补传）；附件为底图参考。",
+      "images": [
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797127405575mwk3_1.jpg"
+        }
+      ],
+      "updatedAt": 1797127405575,
+      "id": "p1797127405575mwk3",
+      "createdAt": 1797127405575
     }
   ],
   "tombstones": []
