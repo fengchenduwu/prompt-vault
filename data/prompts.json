@@ -1831,14 +1831,18 @@
         "白短T",
         "低腰牛仔"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a39ec97-3738-83ee-83ee-926ed1b53623｜封面为成图；身份参考自拍已下载捕获，待补传。提示词为会话最终版。",
+      "notes": "来源：https://chatgpt.com/c/6a39ec97-3738-83ee-83ee-926ed1b53623｜封面为成图；附件为身份参考自拍。提示词为会话最终版。",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797127472158cxfp_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797127472158cxfp_2.jpg"
         }
       ],
-      "updatedAt": 1797127472158,
+      "updatedAt": 1797129906459,
       "id": "p1797127472158cxfp",
       "createdAt": 1797127472158
     },
