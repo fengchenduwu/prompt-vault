@@ -1862,6 +1862,35 @@
       "updatedAt": 1797127565904,
       "id": "p1797127565904mfbh",
       "createdAt": 1797127565904
+    },
+    {
+      "title": "高层窗边蒂尔绿针织白裤",
+      "content": "SCENE & STYLE\nUltra-realistic, high-end fashion portrait inside a modern high-rise apartment during golden hour. The room has floor-to-ceiling windows, softly lit by low, warm sunset light flooding the interior. The city skyline is softly blurred in the background, creating a calm, luxurious urban atmosphere. The overall mood is quiet, confident, and cinematic — like a spontaneous editorial moment rather than a posed studio shot.\n\nSUBJECT & IDENTITY\nA young East Asian woman with a refined, elegant appearance. Her facial features are soft but well-defined, with a calm and slightly distant expression. She looks directly at the camera with a subtle, confident gaze — not smiling broadly, but composed and self-assured. Her skin is smooth and luminous with realistic texture, warm undertones enhanced by sunset light.\n\nHAIR & MAKEUP\nLong, dark brown hair worn loose, slightly wavy with natural volume, cascading over one shoulder. A few strands catch the golden light, creating delicate highlights. Makeup is polished but natural: softly defined brows, subtle eyeliner, warm neutral eyeshadow, long lashes, gentle contouring, and muted rose-brown lips with a soft sheen. She wears thin, elegant gold-rimmed glasses that add an intellectual, sophisticated touch.\n\nOUTFIT\nShe wears a fitted teal / deep turquoise ribbed knit top with long sleeves and a slightly cropped silhouette that subtly reveals the waistline. The fabric has visible fine ribbing and a soft, premium knit texture. Paired with high-waisted white trousers that are clean, tailored, and minimal, creating a strong contrast against the rich teal top. The outfit balances softness and structure, feminine yet modern.\n\nPOSE & BODY LANGUAGE\nShe is seated sideways on a low window ledge or modern bench near the glass, one leg bent and resting on the surface, the other extended downward, creating a relaxed diagonal line. Her torso turns slightly toward the camera. One arm rests naturally along her leg, the other lightly supports her posture. The pose feels effortless and candid, with subtle tension in the shoulders and neck, conveying elegance and confidence.\n\nLIGHTING & COLOR\nWarm golden-hour sunlight enters from the side, casting soft highlights on her hair, cheekbone, and shoulder, while gentle shadows shape her facial features. The light is directional but diffused, with a cinematic contrast between warm highlights and cooler interior shadows. Color palette: teal, warm amber, soft white, muted city grays. Skin tones remain natural and rich, not overexposed.\n\nCAMERA & COMPOSITION\nShot at eye level, medium full-body framing, vertical composition. Shallow depth of field with the subject in sharp focus and the cityscape softly blurred. 85mm lens look, realistic perspective, no distortion. The window frame creates subtle leading lines, enhancing depth and urban sophistication.\n\nQUALITY & DETAILS\nPhotorealistic, ultra-detailed, 8K quality, sharp focus on eyes and fabric texture, natural skin pores, realistic light falloff, cinematic color grading, no artificial smoothing, no plastic skin, no exaggerated proportions.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "高层窗边",
+        "蒂尔绿针织",
+        "金丝眼镜"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a400818-e994-83e8-bf73-143a389a1bb7｜封面为成图；附件含首参考与最终身份参考两张参考图。成图后以最终身份参考保持其他不变再生成。",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797127727518yfuc_1.jpg"
+        },
+        {
+          "label": "首参考",
+          "path": "data/images/p1797127727518yfuc_2.jpg"
+        },
+        {
+          "label": "最终身份参考",
+          "path": "data/images/p1797127727518yfuc_3.jpg"
+        }
+      ],
+      "updatedAt": 1797127727518,
+      "id": "p1797127727518yfuc",
+      "createdAt": 1797127727518
     }
   ],
   "tombstones": []
