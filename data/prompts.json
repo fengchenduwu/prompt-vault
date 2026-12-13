@@ -1737,6 +1737,35 @@
       "updatedAt": 1797125856693,
       "id": "p17971258566934jkg",
       "createdAt": 1797125856693
+    },
+    {
+      "title": "黑白拼贴中心彩色白衬衫",
+      "content": "REFERENCE PERSON LOCK — HIGHEST PRIORITY\n\nUse the uploaded photo as the sole identity reference.\n\nRecreate the exact same woman from the uploaded image with maximum identity fidelity and recognizability.\n\nPreserve her identical facial structure, face shape, forehead proportions, eye shape and spacing, eyebrow shape, nose structure, lip shape, jawline, chin contour, skin tone, hairstyle, age appearance, body proportions, and overall visual identity. Maintain all unique facial characteristics visible in the reference photo.\n\nThe central fashion model and every portrait shown in the collage must depict the exact same woman from the uploaded image. Do not alter identity, ethnicity, facial proportions, age, or recognizable features.\n\nFashion editorial magazine cover aesthetic.\n\nA stylish young Asian woman stands confidently in the center of the composition. She wears a crisp white button-up shirt with sleeves casually rolled up, tailored black high-waisted trousers, and round black sunglasses. Both hands are placed naturally inside her trouser pockets. Her posture is relaxed, elegant, and confident.\n\nBehind her is a sophisticated collage composed of five monochrome fashion portraits featuring the same woman from the uploaded photo in different editorial poses:\n\n• dramatic close-up beauty portrait\n• reclining pose supported by one arm\n• casual seated floor pose\n• elegant side-profile portrait\n• close-up portrait wearing sunglasses\n\nEach black-and-white image must clearly depict the same person as the central color figure, maintaining perfect facial consistency throughout the collage.\n\nClean light-gray studio background.\n\nHigh-end fashion photography, luxury magazine editorial design, modern minimalist layout, balanced composition, professional art direction.\n\nColor center subject contrasted against monochrome portrait collage.\n\nPremium Vogue-style fashion campaign, contemporary editorial photography, sharp focus, realistic skin texture, natural lighting, refined styling, sophisticated visual storytelling.\n\nUltra-detailed, highly realistic, elegant, cinematic fashion portrait, museum-quality editorial imagery, 8K resolution.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "黑白拼贴",
+        "白衬衫",
+        "身份还原"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a223dbb-d22c-8323-aae5-9a90b7fd88af｜封面为成图，第二、三张为两张底图参考；中心彩色白衬衫、周围五张黑白拼贴须同一人。",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17971259851269z6k_1.jpg"
+        },
+        {
+          "label": "底图参考1",
+          "path": "data/images/p17971259851269z6k_2.jpg"
+        },
+        {
+          "label": "底图参考2",
+          "path": "data/images/p17971259851269z6k_3.jpg"
+        }
+      ],
+      "updatedAt": 1797125985126,
+      "id": "p17971259851269z6k",
+      "createdAt": 1797125985126
     }
   ],
   "tombstones": []
