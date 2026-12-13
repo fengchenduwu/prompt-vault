@@ -1712,6 +1712,31 @@
       "updatedAt": 1797125729911,
       "id": "p1797125729911rmpf",
       "createdAt": 1797125729911
+    },
+    {
+      "title": "蓝白赛车服金丝眼镜（身份锁定）",
+      "content": "REFERENCE PERSON LOCK — HIGHEST PRIORITY\n\nUse the uploaded photo of the reference woman as the sole identity reference.\nRecreate the exact same woman from the reference image with maximum identity fidelity.\nPreserve identical facial structure, face shape (goose egg), forehead width, eye shape and size, eye spacing, eyebrow shape and arch, nose bridge and nose tip, lip shape and thickness, chin contour, jawline, cheekbones, and natural skin tone.\nMaintain the same recognizable facial characteristics visible in the reference photo.\nDo not beautify, stylize, or alter facial features.\nKeep the signature thin gold wire-frame eyeglasses from the reference photo.\n\nCLOTHING & POSE:\nThe woman is wearing the white and blue racing-style mini dress, paired with the glossy cropped navy blue jacket and knee-high dark blue boots (from the reference image). This outfit is retained as-is; only the person is replaced.\nPose naturally, leaning on a metal railing or in a casual urban motorsport environment, preserving relaxed and confident posture similar to the reference.\n\nHAIR & LIGHTING:\nLong dark natural wavy hair, similar to the reference photo.\nLight golden-hour illumination or soft sunlight with natural highlights on hair and skin.\nAvoid exaggerated shine or artificial hair curls.\nMaintain realistic skin texture, visible pores, subtle imperfections, and natural complexion.\n\nCAMERA & COMPOSITION:\nPhotorealistic medium-shot composition.\nSlightly shallow depth of field to separate subject from background.\nUrban industrial or racetrack environment softly blurred.\nCinematic, naturalistic photographic look.\n\nREALISM BOOSTERS:\nphotorealistic, editorial photography, authentic portrait, documentary realism, real woman, natural appearance, human facial details, high facial fidelity, identity preservation, same person consistency, unretouched skin, true-to-life rendering\n\nNEGATIVE PROMPT:\ndifferent person, identity change, face swap, altered facial structure, enlarged eyes, slimmed face, pointed chin, fashion model face, Korean beauty face, influencer face, doll-like features, heavy makeup, exaggerated eyelashes, plastic skin, airbrushed skin, over-smoothing, AI-generated look, CGI, 3D render, anime, illustration, cartoon, distorted hands, extra fingers, missing fingers, distorted eyeglasses, missing eyeglasses, blurry face, low resolution",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "赛车服",
+        "金丝眼镜",
+        "身份还原"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a1fb26d-44e4-8324-9eda-d8bd85927af0｜封面为成图，第二张为底图/身份参考（红毛衣金丝眼镜）；身份锁定优先。",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17971258566934jkg_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p17971258566934jkg_2.jpg"
+        }
+      ],
+      "updatedAt": 1797125856693,
+      "id": "p17971258566934jkg",
+      "createdAt": 1797125856693
     }
   ],
   "tombstones": []
