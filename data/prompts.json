@@ -1924,6 +1924,31 @@
       "updatedAt": 1797127860756,
       "id": "p1797127860756yanc",
       "createdAt": 1797127860756
+    },
+    {
+      "title": "公寓红吊带包臀裙拉肩带",
+      "content": "使用用户上传的照片作为唯一人物参考，严格还原照片中的同一位东亚女性。人物身份一致性为最高优先级，高于服装、姿势、场景和氛围。必须完整保留参考人物真实的脸型轮廓、五官比例、眼型、眼距、眉形、鼻型、唇形、肤色、年龄感、发际线、发型特征、发色、气质以及自然表情，不得重新设计人物，不得美化成陌生人，不得改变年龄，不得改变脸部结构，不得生成网红脸或AI模板脸。整体呈现自然摄影质感，让人一眼即可辨认为参考照片中的同一人物。\n\n人物站在现代极简风格的公寓内，自然直视镜头，眼神柔和、自信，与观众形成轻微互动，嘴唇自然闭合，露出淡淡微笑。\n\n人物穿着一件贴身红色弹力连衣裙，服装材质光滑且具有轻微弹性光泽。双手自然举至胸前，轻握连衣裙两侧肩带及领口边缘，使衣物产生轻微拉力和自然褶皱，动作真实、符合人体工学，不夸张，不过度拉伸面料。服装始终保持自然穿着状态。\n\n服装根据参考人物真实身材自然贴合，真实呈现身体比例，不夸张修改胸围、腰臀比例，不刻意塑造极端沙漏身材，保持参考人物原有体态，仅体现服装自然包裹身体形成的真实曲线。\n\n皮肤严格保持参考照片中的真实肤色、肤质和年龄感，保留自然毛孔、细微皮肤纹理和真实光泽，不过度磨皮，不过度美颜，不产生塑料皮肤。锁骨、肩部及面部仅呈现柔和自然高光，阴影真实细腻。\n\n前景重点表现人物双手与衣物之间自然接触形成的真实张力和细微布料褶皱；中景展示贴身红色连衣裙自然勾勒身体线条，人物轻靠一张圆形白色座椅；背景为现代极简住宅空间，包括浅米色墙面、竖向木饰面、绿色纹理圆柱靠枕、木质地板，以及远处摆放少量装饰品的控制台桌，整体环境整洁、高级、生活化。\n\n采用柔和均匀的室内自然漫射光照明，避免硬光和过强对比，在皮肤与红色服装表面形成真实柔和的高光，同时保留自然阴影层次，使人物具有真实立体感。\n\n采用竖版人像构图（3:4），人物位于画面中央，占据主要视觉焦点。摄影风格为85mm人像镜头，f/1.4，大光圈浅景深，略微低机位拍摄，焦点精准落在人物眼睛，背景自然虚化。\n\n整体色彩以温暖米色室内环境衬托鲜艳红色服装，电影级色彩分级，高动态范围，真实摄影质感，超高细节皮肤纹理，自然光影，避免任何AI生成痕迹，呈现高端时尚摄影作品效果。\n\nNegative Prompt\n\nbad anatomy, distorted face, different person, identity drift, face swap, AI face, beauty filter, plastic skin, over-retouching, extra fingers, missing fingers, malformed hands, twisted arms, unrealistic pose, exaggerated body proportions, oversized breasts, tiny waist, deformed body, blurry, low quality, low resolution, duplicate body parts, crossed eyes, bad eyes, bad teeth, cropped, out of frame, watermark, logo, text, signature, UI elements, phone status bar, oversaturated, flat lighting, CGI, cartoon, illustration, doll face, wax skin, unnatural wrinkles, unrealistic fabric deformation, poorly drawn hands, poorly drawn face.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "红吊带裙",
+        "公寓沙发",
+        "身份还原"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a4b6794-f2a0-83e8-850a-ae0302a3a5dd｜封面为成图；附件第二张为身份参考。",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797133840080pe0x_1.jpg"
+        },
+        {
+          "label": "身份参考",
+          "path": "data/images/p1797133840080pe0x_2.jpg"
+        }
+      ],
+      "updatedAt": 1797133840080,
+      "id": "p1797133840080pe0x",
+      "createdAt": 1797133840080
     }
   ],
   "tombstones": []
