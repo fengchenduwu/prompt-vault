@@ -2514,14 +2514,18 @@
         "海边写真",
         "身份还原"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a7c4bf6-3a40-83ee-af74-e54bb042c52d；参考图已下载待补（底图参考）",
+      "notes": "来源：https://chatgpt.com/c/6a7c4bf6-3a40-83ee-af74-e54bb042c52d；参考图已补（底图参考）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797239530747fw66_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797239530747fw66_2.jpg"
         }
       ],
-      "updatedAt": 1797239530747,
+      "updatedAt": 1797242281377,
       "id": "p1797239530747fw66",
       "createdAt": 1797239530747
     },
