@@ -2335,14 +2335,18 @@
         "镜前自拍",
         "韩系通勤"
       ],
-      "notes": "来源：https://chatgpt.com/c/6ac9c477-e49c-83ee-b860-48e741b422e6；参考图已下载待补（底图参考）",
+      "notes": "来源：https://chatgpt.com/c/6ac9c477-e49c-83ee-b860-48e741b422e6；参考图已补（底图参考）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797220353519bw1c_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797220353519bw1c_2.jpg"
         }
       ],
-      "updatedAt": 1797220353519,
+      "updatedAt": 1797237971034,
       "id": "p1797220353519bw1c",
       "createdAt": 1797220353519
     },
