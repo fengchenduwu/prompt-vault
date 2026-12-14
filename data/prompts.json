@@ -2360,14 +2360,18 @@
         "时尚插画",
         "治愈系"
       ],
-      "notes": "来源：https://chatgpt.com/c/6ac8827e-f9f8-83ee-8d4c-1f681abbb57f；参考图已下载待补（底图参考）",
+      "notes": "来源：https://chatgpt.com/c/6ac8827e-f9f8-83ee-8d4c-1f681abbb57f；参考图已补（底图参考）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797220477970359h_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797220477970359h_2.jpg"
         }
       ],
-      "updatedAt": 1797220477970,
+      "updatedAt": 1797238018801,
       "id": "p1797220477970359h",
       "createdAt": 1797220477970
     },
