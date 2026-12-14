@@ -2597,14 +2597,22 @@
         "制服少女",
         "换装"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a6eaf59-bd74-83ee-8a03-c88acf0164c6；参考图已下载待补（底图参考+原服装，共2张）",
+      "notes": "来源：https://chatgpt.com/c/6a6eaf59-bd74-83ee-8a03-c88acf0164c6；参考图已补（底图参考+原服装，共2张）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797241525692bbge_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797241525692bbge_2.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797241525692bbge_3.jpg"
         }
       ],
-      "updatedAt": 1797241525692,
+      "updatedAt": 1797242361412,
       "id": "p1797241525692bbge",
       "createdAt": 1797241525692
     }
