@@ -2439,14 +2439,18 @@
         "汉服少女",
         "身份还原"
       ],
-      "notes": "来源：https://chatgpt.com/c/6aa9eca5-ed40-83ee-80f8-50aea7b90bcd；参考图已下载待补（底图参考）",
+      "notes": "来源：https://chatgpt.com/c/6aa9eca5-ed40-83ee-80f8-50aea7b90bcd；参考图已补（底图参考）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p179722090025105hg_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p179722090025105hg_2.jpg"
         }
       ],
-      "updatedAt": 1797220900251,
+      "updatedAt": 1797238246070,
       "id": "p179722090025105hg",
       "createdAt": 1797220900251
     }
