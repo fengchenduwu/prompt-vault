@@ -2385,14 +2385,22 @@
         "蕾丝裙",
         "换装"
       ],
-      "notes": "来源：https://chatgpt.com/c/6ac74a22-4cc4-83ee-89d4-bf8587df513d；参考图已下载待补（原服装+人物底图参考，共2张）",
+      "notes": "来源：https://chatgpt.com/c/6ac74a22-4cc4-83ee-89d4-bf8587df513d；参考图已补（原服装+人物底图参考，共2张）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797220638475dcpt_1.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797220638475dcpt_2.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797220638475dcpt_3.jpg"
         }
       ],
-      "updatedAt": 1797220638475,
+      "updatedAt": 1797238137690,
       "id": "p1797220638475dcpt",
       "createdAt": 1797220638475
     },
