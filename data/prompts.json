@@ -2489,14 +2489,18 @@
         "车内自拍",
         "身份还原"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a828166-f634-83ee-bc31-81b9d3f67d83；参考图已下载待补（底图参考）",
+      "notes": "来源：https://chatgpt.com/c/6a828166-f634-83ee-bc31-81b9d3f67d83；参考图已补（底图参考）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797239321054l6vh_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797239321054l6vh_2.jpg"
         }
       ],
-      "updatedAt": 1797239321054,
+      "updatedAt": 1797240637979,
       "id": "p1797239321054l6vh",
       "createdAt": 1797239321054
     },
