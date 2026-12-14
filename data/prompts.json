@@ -2206,14 +2206,18 @@
         "霓虹紫蓝",
         "短发肖像"
       ],
-      "notes": "来源：https://chatgpt.com/c/6b02629b-2b98-83ee-9fd8-88bfe493df7a；参考图待补（已从来源确认1000333445.jpg，与金缕风起大漠同一参考图）",
+      "notes": "来源：https://chatgpt.com/c/6b02629b-2b98-83ee-9fd8-88bfe493df7a",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p17972171133981ut1_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p17972171133981ut1_2.jpg"
         }
       ],
-      "updatedAt": 1797217113398,
+      "updatedAt": 1797218125661,
       "id": "p17972171133981ut1",
       "createdAt": 1797217113398
     },
@@ -2227,14 +2231,18 @@
         "蕾丝白丝",
         "卧室写真"
       ],
-      "notes": "来源：https://chatgpt.com/c/6b025e85-76c4-83ee-b573-732c2e402b7d；参考图待补（已从来源下载1000333441.jpg）",
+      "notes": "来源：https://chatgpt.com/c/6b025e85-76c4-83ee-b573-732c2e402b7d",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p17972171986571i06_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p17972171986571i06_2.jpg"
         }
       ],
-      "updatedAt": 1797217198657,
+      "updatedAt": 1797218231247,
       "id": "p17972171986571i06",
       "createdAt": 1797217198657
     },
