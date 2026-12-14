@@ -2248,14 +2248,22 @@
         "镜前自拍",
         "吊带黑丝"
       ],
-      "notes": "来源：https://chatgpt.com/c/6ae05c9a-f0ec-83ee-a54a-496afb280252；参考图待补（已从来源下载图1服装参考1000318090.jpg、图2底图参考1000318086.jpg）",
+      "notes": "来源：https://chatgpt.com/c/6ae05c9a-f0ec-83ee-a54a-496afb280252",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797217299084kw3d_1.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797217299084kw3d_2.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797217299084kw3d_3.jpg"
         }
       ],
-      "updatedAt": 1797217299084,
+      "updatedAt": 1797218079677,
       "id": "p1797217299084kw3d",
       "createdAt": 1797217299084
     }
