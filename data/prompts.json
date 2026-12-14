@@ -2535,14 +2535,22 @@
         "换装",
         "豹纹吊带"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a706cb9-a8a8-83ee-b98e-7016818e1730；参考图已下载待补（底图参考+原服装，共2张）",
+      "notes": "来源：https://chatgpt.com/c/6a706cb9-a8a8-83ee-b98e-7016818e1730；参考图已补（底图参考+原服装，共2张）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p17972397345419ldu_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p17972397345419ldu_2.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p17972397345419ldu_3.jpg"
         }
       ],
-      "updatedAt": 1797239734541,
+      "updatedAt": 1797240744908,
       "id": "p17972397345419ldu",
       "createdAt": 1797239734541
     },
