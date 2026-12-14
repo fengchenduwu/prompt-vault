@@ -2181,14 +2181,18 @@
         "大漠落日",
         "异域写真"
       ],
-      "notes": "来源：https://chatgpt.com/c/6b026a72-1d80-83ee-8691-4e75715b49fe；参考图待补（已从来源下载1000333445.jpg）",
+      "notes": "来源：https://chatgpt.com/c/6b026a72-1d80-83ee-8691-4e75715b49fe",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797217030408vrch_1.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797217030408vrch_2.jpg"
         }
       ],
-      "updatedAt": 1797217030408,
+      "updatedAt": 1797217904824,
       "id": "p1797217030408vrch",
       "createdAt": 1797217030408
     },
