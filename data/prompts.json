@@ -2564,14 +2564,22 @@
         "链饰少女",
         "服装复刻"
       ],
-      "notes": "来源：https://chatgpt.com/c/6a7046cc-94d8-83ee-b7d2-699a1929ec82；参考图已下载待补（原服装+人物底图参考，共2张）",
+      "notes": "来源：https://chatgpt.com/c/6a7046cc-94d8-83ee-b7d2-699a1929ec82；参考图已补（原服装+人物底图参考，共2张）",
       "images": [
         {
           "label": "成果预览图",
           "path": "data/images/p1797239971890vnpt_1.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797239971890vnpt_2.jpg"
+        },
+        {
+          "label": "底图参考",
+          "path": "data/images/p1797239971890vnpt_3.jpg"
         }
       ],
-      "updatedAt": 1797239971890,
+      "updatedAt": 1797240819961,
       "id": "p1797239971890vnpt",
       "createdAt": 1797239971890
     }
