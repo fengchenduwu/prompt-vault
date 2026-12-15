@@ -3496,8 +3496,13 @@
         "牛仔裤"
       ],
       "notes": "",
-      "images": [],
-      "updatedAt": 1797324397236,
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973243972360ggn_1.jpg"
+        }
+      ],
+      "updatedAt": 1797324756455,
       "id": "p17973243972360ggn",
       "createdAt": 1797324397236
     },
@@ -3512,8 +3517,13 @@
         "白裙"
       ],
       "notes": "",
-      "images": [],
-      "updatedAt": 1797324474081,
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973244740819tok_1.jpg"
+        }
+      ],
+      "updatedAt": 1797324795900,
       "id": "p17973244740819tok",
       "createdAt": 1797324474081
     }
