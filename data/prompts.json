@@ -3412,8 +3412,13 @@
         "时尚杂志"
       ],
       "notes": "",
-      "images": [],
-      "updatedAt": 1797323995041,
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797323995041s7fi_1.jpg"
+        }
+      ],
+      "updatedAt": 1797324048811,
       "id": "p1797323995041s7fi",
       "createdAt": 1797323995041
     }
