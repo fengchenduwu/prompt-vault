@@ -2883,6 +2883,27 @@
       "updatedAt": 1797248838133,
       "id": "p1797248838133qik4",
       "createdAt": 1797248838133
+    },
+    {
+      "title": "赛车服黄昏赛道人像",
+      "content": "REFERENCE PERSON LOCK: use uploaded image as exact identity reference, preserve face, eyes, nose, lips, jawline, hairstyle, hair color, body proportions, skin tone, natural texture, smile. 3:4 vertical, low-angle three-quarter body, leaning back against dark metal railing, both hands behind on railing, legs crossed. White deep-V front-zip racing mini dress with royal-blue side panels, black cropped racing jacket with white piping, white over-knee socks with blue accent. Golden-hour racetrack paddock, blurred grandstand/pit buildings, soft cinematic sunlight, realistic skin, 85mm, shallow DOF. Avoid identity change, cartoon, CGI, extra fingers, text, watermark.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "赛车服",
+        "黄昏赛道",
+        "身份锁定"
+      ],
+      "notes": "来源：https://chatgpt.com/c/6a32351f-d648-83e8-aa96-8fe55627f829",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973018310144qly_1.jpg"
+        }
+      ],
+      "updatedAt": 1797301831014,
+      "id": "p17973018310144qly",
+      "createdAt": 1797301831014
     }
   ],
   "tombstones": [
