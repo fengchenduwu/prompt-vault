@@ -3454,8 +3454,13 @@
         "米白吊带"
       ],
       "notes": "",
-      "images": [],
-      "updatedAt": 1797324256440,
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797324256440u1xp_1.jpg"
+        }
+      ],
+      "updatedAt": 1797324687299,
       "id": "p1797324256440u1xp",
       "createdAt": 1797324256440
     },
@@ -3470,8 +3475,13 @@
         "毛皮"
       ],
       "notes": "",
-      "images": [],
-      "updatedAt": 1797324329935,
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973243299354n3k_1.jpg"
+        }
+      ],
+      "updatedAt": 1797324719879,
       "id": "p17973243299354n3k",
       "createdAt": 1797324329935
     },
