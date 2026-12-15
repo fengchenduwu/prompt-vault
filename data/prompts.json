@@ -3202,6 +3202,28 @@
       "updatedAt": 1797311910764,
       "id": "p1797311910764czv2",
       "createdAt": 1797311910764
+    },
+    {
+      "title": "阳光沙滩自拍时光",
+      "content": "不是站着摆拍，而是拿 CCD、举饮料、遮阳、提透明小包，人物像正在自拍、正在被太阳晒到、正在海边玩疯。",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "沙滩自拍",
+        "CCD",
+        "海边写真",
+        "阳光"
+      ],
+      "notes": "来源：kj资料库《阳光沙滩自拍时光.png》，原对话《海边自拍场景》 https://chatgpt.com/c/6a3c9b09-62a4-83ee-a7e8-24a17acf7faa",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797314658872scwk_1.jpg"
+        }
+      ],
+      "updatedAt": 1797314658872,
+      "id": "p1797314658872scwk",
+      "createdAt": 1797314658872
     }
   ],
   "tombstones": [
