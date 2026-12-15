@@ -3526,6 +3526,27 @@
       "updatedAt": 1797324795900,
       "id": "p17973244740819tok",
       "createdAt": 1797324474081
+    },
+    {
+      "title": "钢琴旁翡翠旗袍",
+      "content": "Create a photorealistic portrait of an adult East Asian woman, keeping the exact same face, facial features, skin tone, hairstyle and identity as the reference image. Do not change the person. She is wearing a deep emerald-green floral qipao with delicate pink flowers, a high collar with a small decorative bow, and a long pearl necklace. She is sitting gracefully beside a black grand piano in an elegant bright room with a large bouquet of pink lilies, white flowers, yellow flowers and green plants. Soft natural sunlight comes from a nearby window, creating a warm and romantic atmosphere. Her long black wavy hair falls naturally over her shoulders. She looks directly at the camera with a gentle smile, bright eyes, natural makeup, rosy lips and realistic skin texture. She is wearing a white sun hat with a wide brim. The portrait is taken from a slightly high angle, like a selfie, showing her upper body and part of her legs. She is wearing black lace-trim stockings. The image should look like a real photograph, highly detailed, realistic, soft lighting, shallow depth of field, 85mm lens, natural colors, elegant Chinese style, feminine and graceful. No cartoon, no illustration, no CGI, no distorted hands, no extra fingers, no blurry face, no changed identity.",
+      "tool": "gpt",
+      "rating": 5,
+      "tags": [
+        "翡翠旗袍",
+        "钢琴写真",
+        "写实人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797329156891v3kr_1.jpg"
+        }
+      ],
+      "updatedAt": 1797329156891,
+      "id": "p1797329156891v3kr",
+      "createdAt": 1797329156891
     }
   ],
   "tombstones": [
