@@ -3312,6 +3312,28 @@
       "updatedAt": 1797315176172,
       "id": "p17973151761728eaf",
       "createdAt": 1797315176172
+    },
+    {
+      "title": "温馨室内的宁静瞬间",
+      "content": "Use the first image as the primary identity reference: preserve the same woman, facial features, hairstyle, age impression, eye shape, lips, and natural proportions. Use the second image only as pose and composition reference, not as a different identity. Create a photorealistic image of the same woman in a cozy warm indoor living room / study room, sitting on a polished wooden floor in a relaxed elegant pose, one leg extended forward, the other bent naturally, both hands lightly supporting her body on the floor. She is wearing a dark gray criss-cross halter crop top, dark denim shorts, and black over-knee socks. She has long straight dark hair, a soft gentle smile, and is looking directly at the camera. Behind her is a warm wooden interior with glass display cabinets, books, collectible figures, framed artwork, and soft ambient lighting. The scene should feel intimate, warm, and cinematic, with realistic skin texture, detailed fabric texture, natural shadows, warm color grading, shallow depth of field, ultra detailed, realistic proportions, no text, no watermark. Vertical portrait composition.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "室内人像",
+        "暖光",
+        "身份还原",
+        "木地板"
+      ],
+      "notes": "来源：kj资料库《温馨室内的宁静瞬间.png》，原对话《Image generation request》 https://chatgpt.com/c/6a483653-d534-83e8-a478-5cbfd6c4039b",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797319082224o3jz_1.jpg"
+        }
+      ],
+      "updatedAt": 1797319082224,
+      "id": "p1797319082224o3jz",
+      "createdAt": 1797319082224
     }
   ],
   "tombstones": [
