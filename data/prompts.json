@@ -3568,6 +3568,27 @@
       "updatedAt": 1797329463011,
       "id": "p1797329463011ot6h",
       "createdAt": 1797329463011
+    },
+    {
+      "title": "奢华客厅高跟鞋肖像",
+      "content": "Create a photorealistic portrait of a young East Asian woman based on the reference image. Keep her face, identity, facial features, hairstyle, skin tone, and natural beauty exactly the same as the reference. Do not change her into another person. She is sitting on a light gray fabric sofa in a luxurious modern living room, leaning back slightly with one hand supporting herself on the sofa. She has long straight black hair, wears thin-framed glasses, natural makeup, clear skin, and a soft confident smile. She is wearing an elegant black strapless mini dress with a black choker necklace and a long black ribbon detail hanging from the neckline. She is wearing sheer glossy pantyhose that reflect soft light, making her legs look smooth and elegant. On her feet are black pointed-toe stiletto high heels with sparkling rhinestone bow decorations. One leg is extended toward the camera, creating a strong perspective effect, with the sole of one high heel shoe close to the lens and slightly blurred. The other leg is bent naturally, showing the glossy stocking texture and the high heel clearly. One hand is holding another black high heel shoe by the heel, raised beside her. The pose is stylish, feminine, and confident, like a high-end fashion portrait. The background is an upscale hotel lounge or luxury apartment interior with warm ambient lighting, dark wood panels, marble floor, modern lamps, and soft bokeh. The image should look like a real DSLR photograph, ultra-detailed, realistic skin texture, realistic fabric texture, realistic stocking shine, shallow depth of field, cinematic lighting, vertical composition, 3:4 aspect ratio, high resolution, no cartoon, no illustration, no CGI, no distorted hands, no extra fingers, no deformed feet, no watermark.",
+      "tool": "gpt",
+      "rating": 5,
+      "tags": [
+        "奢华客厅",
+        "高跟鞋",
+        "写实人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797329549246p1r1_1.jpg"
+        }
+      ],
+      "updatedAt": 1797329549246,
+      "id": "p1797329549246p1r1",
+      "createdAt": 1797329549246
     }
   ],
   "tombstones": [
