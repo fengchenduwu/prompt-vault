@@ -3334,6 +3334,28 @@
       "updatedAt": 1797319082224,
       "id": "p1797319082224o3jz",
       "createdAt": 1797319082224
+    },
+    {
+      "title": "温暖的室内人像集",
+      "content": "{\n  \"subject\": {\n    \"description\": \"A young East Asian woman in her early 20s with long straight black hair, soft facial features, clear eyes, gentle expression, natural makeup, fair skin, and a slender, graceful figure.\",\n    \"consistency\": \"Use the reference image as the primary identity reference. Preserve the same face, hairstyle, age impression, eye shape, lips, and natural proportions across all panels.\"\n  },\n  \"layout\": {\n    \"type\": \"3x3 photo collage\",\n    \"grid\": \"3 rows, 3 columns\",\n    \"aspect_ratio\": \"1:1\",\n    \"spacing\": \"seamless, no borders, no gaps\"\n  },\n  \"panels\": [\n    { \"position\": \"top-left\", \"shot\": \"close-up portrait\", \"pose\": \"gentle smile, looking directly at the camera\", \"lighting\": \"soft indoor light with a warm side glow\" },\n    { \"position\": \"top-center\", \"shot\": \"medium close-up\", \"pose\": \"head slightly tilted, relaxed expression, looking at the camera\", \"lighting\": \"bright window light with soft shadows\" },\n    { \"position\": \"top-right\", \"shot\": \"medium shot\", \"pose\": \"seated by a window, arms resting naturally, soft smile\", \"lighting\": \"warm afternoon light\" },\n    { \"position\": \"middle-left\", \"shot\": \"medium shot\", \"pose\": \"sitting casually, one hand near her hair, relaxed and confident\", \"lighting\": \"diffused daylight\" },\n    { \"position\": \"middle-center\", \"shot\": \"close-up portrait\", \"pose\": \"resting her chin near her hand, soft gaze\", \"lighting\": \"warm indoor ambient light\" },\n    { \"position\": \"middle-right\", \"shot\": \"close-up\", \"pose\": \"face close to the camera, gentle smile, soft dreamy mood\", \"lighting\": \"golden hour window light\" },\n    { \"position\": \"bottom-left\", \"shot\": \"side profile close-up\", \"pose\": \"looking upward with a calm expression\", \"lighting\": \"soft rim light and gentle highlights\" },\n    { \"position\": \"bottom-center\", \"shot\": \"medium shot\", \"pose\": \"seated by a large window, relaxed posture, city view in background\", \"lighting\": \"bright natural daylight\" },\n    { \"position\": \"bottom-right\", \"shot\": \"close-up portrait\", \"pose\": \"leaning forward, head resting near her arms, gentle smile\", \"lighting\": \"warm cozy indoor light\" }\n  ],\n  \"environment\": {\n    \"setting\": \"Cozy modern indoor spaces including a bedroom, living room, cafe corner, and window seat.\",\n    \"background\": \"softly blurred interiors, warm furniture, curtains, bookshelves, and gentle bokeh\"\n  },\n  \"style\": {\n    \"aesthetic\": \"Korean-inspired emotional portrait photography, soft, warm, natural, intimate, elegant\",\n    \"camera\": \"85mm portrait lens, shallow depth of field\",\n    \"color_grading\": \"warm tones, soft highlights, gentle contrast, clean skin tones\",\n    \"quality\": \"photorealistic, ultra detailed, natural skin texture, realistic hair strands\"\n  },\n  \"constraints\": [\n    \"same woman in all nine panels\",\n    \"no text\",\n    \"no watermark\",\n    \"no logos\",\n    \"no extra people\",\n    \"natural hands\",\n    \"realistic proportions\",\n    \"consistent identity across all panels\"\n  ]\n}",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "九宫格",
+        "室内人像",
+        "韩系情绪",
+        "身份还原"
+      ],
+      "notes": "来源：kj资料库《温暖的室内人像集.png》，原对话《私密卧室图像创作》 https://chatgpt.com/c/6a483561-d5a4-83ee-bd94-10acbb40091a",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973191986854se1_1.jpg"
+        }
+      ],
+      "updatedAt": 1797319198685,
+      "id": "p17973191986854se1",
+      "createdAt": 1797319198685
     }
   ],
   "tombstones": [
