@@ -4857,6 +4857,27 @@
       "updatedAt": 1797404499861,
       "id": "p17974044998610whd",
       "createdAt": 1797404499861
+    },
+    {
+      "title": "优雅时尚肖像",
+      "content": "🎯 全身高级换装摄影 Prompt\n\n基于人物参考进行高质量写实摄影级全身人像重绘与服装替换。严格保留人物身份一致性，包括脸部五官结构与比例、眼睛形状、鼻子、嘴唇、脸型、肤色、发型、发色与整体气质，不改变人物身份。\n\n将人物服装完整替换为服装参考中的高级时装造型，严格还原其设计细节，包括亮片材质、金属光泽、结构剪裁、贴身版型、裙装轮廓、装饰细节与高级定制服装质感。服装必须自然贴合人体，具有真实布料物理效果，包括褶皱、垂坠感与光影反射，呈现真实 couture runway fashion 质感。\n\n画面必须为全身镜头（FULL BODY SHOT），从头到脚完整入镜，鞋子必须清晰可见，不得裁切身体任何部位。构图为竖构图 2:3 或 3:4，保持时尚杂志比例，人物占主体但保留适当空间。\n\n场景设定为高级时尚摄影棚（luxury fashion studio），背景极简干净（米白 / 高级灰 / 中性浅灰），整体为 Vogue / editorial fashion photography 风格。专业布光系统包括柔光主灯、轮廓光与补光，增强身体立体感与服装质感，地面需有真实阴影。\n\n人物姿态为国际超模风格，全身自然站姿或轻动态姿势，身体呈现优雅曲线，重心微偏，手臂与腿部自然放松，避免僵硬摆拍感，整体气质高级、松弛、有张力，类似 Vogue runway editorial shoot。\n\n摄影风格为专业商业时尚大片：85mm 或 50mm 镜头质感，轻微低机位或平视角度，浅景深，主体清晰，背景轻微虚化。画面需具有电影级质感与高端时尚杂志成片效果。\n\n最终效果要求 ultra realistic 8K 高精度人像，真实皮肤纹理（禁止塑料感磨皮），真实布料物理模拟，高级商业摄影级光影。\n\n❌ Negative Prompt\n\ncropped body, half body, out of frame, missing feet, missing shoes, bad anatomy, deformed legs, extra limbs, distorted face, plastic skin, over-smoothed, cartoon, CGI, low resolution, blurry, stiff pose, messy background, unrealistic fabric, overexposed",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "优雅时尚肖像",
+        "银色亮片裙",
+        "全身换装"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17974046901654dca_1.jpg"
+        }
+      ],
+      "updatedAt": 1797404690165,
+      "id": "p17974046901654dca",
+      "createdAt": 1797404690165
     }
   ],
   "tombstones": [
