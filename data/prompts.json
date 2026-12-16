@@ -4752,6 +4752,27 @@
       "updatedAt": 1797399612468,
       "id": "p17973996124680eok",
       "createdAt": 1797399612468
+    },
+    {
+      "title": "现代酒店客房黑椅黑裙",
+      "content": "素材类型：用于社交媒体发布的竖版超写实人像照片\n\n主要需求：\n基于人物参考照片，创作一张真实感极强的全身时尚摄影作品。必须严格保留参考图人物的真实脸部识别特征与整体气质，包括：\n- 原始脸型轮廓\n- 五官比例\n- 眼睛形状与神态\n- 鼻梁与嘴唇结构\n- 刘海方向与发际线\n- 整体辨识度与气质\n\n禁止生成“另一张脸”。\n\n场景/背景：\n安静高级的现代轻奢卧室或精品酒店套房空间，带有高大的灰色遮光窗帘、暖米色墙面、柔和环境灯光、浅灰或暖灰色地毯，以及少量现代艺术装饰与植物点缀。\n\n人物坐在一张现代设计感沙发椅上：\n- 黑色或深炭灰色弧形设计师沙发\n- 柔软皮革或高级麂皮材质\n- 极简流线结构\n- 带轻微包裹感\n- 低矮宽大的座面\n- 高级精品酒店休息区风格\n- 少量金属细腿或深色木质底座\n- 整体偏高端时尚杂志氛围\n\n人物设定：\n一位成年亚洲女性，严格保留参考图中的真实长相与可辨识特征。\n\n发型：\n长款深棕偏黑直发，带柔和脸侧碎发，两侧佩戴小型白色发夹。\n\n服装：\n- 黑色半透明蕾丝长袖上衣\n- 黑色吊带式修身内搭\n- 黑色修身短裙\n- 黑色轻薄连裤袜\n- 黑色细带高跟鞋\n\n服装材质要求：\n真实半透明蕾丝纹理、轻薄袜面微光泽感、柔软贴身布料褶皱、高级时装面料反射。\n\n风格/媒介：\n超写实AI时尚摄影风格，带轻微日韩系时尚杂志氛围，保持真实皮肤质感与自然毛孔。禁止塑料皮肤、过度磨皮、低质AI感。\n\n构图/镜头：\n- 竖版9:16构图\n- 全身入镜\n- 低机位自然广角镜头\n- 营造自然空间纵深感\n- 人物优雅自然侧坐于沙发椅\n- 一只手轻扶脸侧\n- 双腿自然延伸\n- 人物位于画面偏左中央\n- 沙发与窗帘填充背景上半部分\n- 构图具有高端时尚杂志感\n\n光线/氛围：\n明亮柔和的室内漫射光，自然偏暖白平衡。蕾丝与服装材质带细腻柔光高光，地毯存在轻微自然阴影与反射，整体氛围安静、梦幻、轻奢、成熟。\n\n色彩方案：\n黑色、深灰、烟灰色、暖米色、低饱和木色、柔和肤色、高级银灰光泽。\n\n材质与细节：\n- 高清晰度面部细节\n- 真实眼神光\n- 清晰蕾丝花纹\n- 连裤袜透明度自然\n- 高跟鞋材质真实\n- 沙发皮革或麂皮纹理细腻\n- 金属细节真实反射\n- 地面反光自然\n- 整体柔和发光感\n- 高端商业摄影质感\n\n姿势要求：\n姿势自然克制，偏时尚杂志拍摄风格，不强调身体敏感部位，不过度展示身体曲线。\n\n约束条件：\n必须严格保留人物参考图人物的真实可辨识外貌；\n整体风格高级、自然、真实；\n禁止低俗化；\n不允许任何：\n水印、Logo、文字、字幕、签名、AI生成标识。\n\nNegative Prompt：\nwatermark, logo, text, caption, signature, AI generated badge, low resolution, blurry face, over-smoothed plastic skin, waxy skin, distorted face, asymmetrical eyes, crossed eyes, deformed hands, extra fingers, missing fingers, fused fingers, broken wrists, unnatural limbs, extra legs, distorted feet, malformed shoes, bad perspective, warped furniture, duplicate body, explicit pose, harsh flash, dirty floor, cluttered room, oversaturated colors, heavy compression artifacts, strong AI look, inaccurate face, identity mismatch, doll plastic skin, anatomy errors",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "现代酒店客房",
+        "黑椅",
+        "黑裙"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797403700316vlmo_1.jpg"
+        }
+      ],
+      "updatedAt": 1797403700316,
+      "id": "p1797403700316vlmo",
+      "createdAt": 1797403700316
     }
   ],
   "tombstones": [
