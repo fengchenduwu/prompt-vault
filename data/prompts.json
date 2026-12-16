@@ -5131,6 +5131,27 @@
       "updatedAt": 1797424136515,
       "id": "p17974241365155klf",
       "createdAt": 1797424136515
+    },
+    {
+      "title": "宝丽来老宅楼梯闪光时尚",
+      "content": "Based on <User Portrait>, create a vertical instant Polaroid-style fashion portrait of the uploaded adult person seated on a vintage indoor staircase in a dim old mansion interior. Preserve the uploaded person's facial identity, face shape, hairstyle direction, and natural expression.\n\nThe subject sits elegantly on patterned carpeted stairs, body angled slightly sideways, one leg extended downward and the other leg raised and crossed forward. One glossy black pointed high heel is properly worn on the grounded foot, while the raised foot playfully dangles the matching heel from the toes; the heel cup has slipped off the back of the foot and the shoe is only lightly hooked at the toe, like a casual Polaroid-caught shoe-dangling gesture. One hand rests near the chin, with a calm distant gaze.\n\nUse a black deep V fitted top, black textured mini skirt, oversized pale beige trench coat slipping loosely off the shoulders, and glossy black pointed high heels. The scene has dark ornate railings, deep olive-green walls, decorative trim, patterned carpet stairs, and a dim ceiling lamp glowing softly in the background.\n\nShoot from a lower camera position, near the lower stair level, slightly below the subject's knees, looking upward in a subtle low-angle composition. The raised shoe and legs feel closer to the camera, while the face and upper body sit higher in the frame. Use an intimate 35mm snapshot perspective with mild perspective distortion, full-body seated framing, centered inside a thick off-white Polaroid instant-photo border with a slightly larger bottom border.\n\nLighting: direct on-camera flash in a dark indoor space, hard frontal flash, bright blown highlights on the face and legs, glossy reflections on the black heels, strong falloff into the shadowed staircase and railing. The image should feel like an imperfect candid instant-film photo: slight motion softness, imperfect focus, creamy highlight bloom, mild grain, dust specks, faint age marks, muted warm beige highlights, dark olive-green shadows, yellowed whites, low-saturation vintage Kodak instant-film color.\n\nMood: glamorous, mysterious, candid, old-house night snapshot, stylish but unposed, intimate flash photography, imperfect and tactile like a real Polaroid.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "宝丽来",
+        "老宅楼梯",
+        "闪光时尚"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797424282117ilca_1.jpg"
+        }
+      ],
+      "updatedAt": 1797424282117,
+      "id": "p1797424282117ilca",
+      "createdAt": 1797424282117
     }
   ],
   "tombstones": [
