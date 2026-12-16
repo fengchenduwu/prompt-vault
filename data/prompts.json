@@ -3904,6 +3904,27 @@
       "updatedAt": 1797388445518,
       "id": "p1797388445518dxo1",
       "createdAt": 1797388445518
+    },
+    {
+      "title": "白裙堆堆袜洛可可扶手椅全身",
+      "content": "{\n  \"identity\": {\n    \"same_person\": true,\n    \"face\": \"keep original facial features, face shape, eyes, nose, lips and natural expression exactly the same\",\n    \"hair\": \"long wavy brown hair, same hairstyle, small white hair clips on one side\",\n    \"skin\": \"fair porcelain skin, smooth and natural\",\n    \"body\": \"slim and elegant figure, natural proportions\"\n  },\n  \"pose\": {\n    \"position\": \"sitting gracefully on an ornate white Rococo-style armchair\",\n    \"legs\": \"legs crossed elegantly, one foot slightly forward\",\n    \"arms\": \"one elbow resting on the armrest, hand gently touching cheek; the other arm relaxed\",\n    \"expression\": \"soft, confident, gentle smile, looking at camera\"\n  },\n  \"outfit\": {\n    \"dress\": \"white short-sleeve mini dress with delicate lace trim, soft feminine style\",\n    \"sleeves\": \"white knit arm warmers, ribbed texture, covering forearms\",\n    \"socks\": \"thick white slouchy leg warmers /堆堆袜, cozy knitted texture\",\n    \"shoes\": \"chunky white platform sneakers, clean and stylish\"\n  },\n  \"scene\": {\n    \"location\": \"bright indoor studio\",\n    \"background\": \"light beige wall, grey floor-length curtains, light wood floor\",\n    \"props\": \"luxurious white carved Rococo armchair with silver details\",\n    \"atmosphere\": \"clean, soft, elegant, cozy, feminine\"\n  },\n  \"photography\": {\n    \"style\": \"realistic full-body portrait, fashion photography\",\n    \"camera_angle\": \"slightly low angle, full body composition\",\n    \"lens\": \"85mm portrait lens\",\n    \"lighting\": \"soft natural window light, bright and airy\",\n    \"quality\": \"ultra detailed, sharp focus, realistic skin texture, 8K\",\n    \"color_tone\": \"soft white and beige tones, clean and dreamy\"\n  },\n  \"negative_prompt\": \"different face, distorted face, deformed hands, extra fingers, blurry, low quality, cartoon, illustration, overexposed, messy background, wrong proportions, duplicate person\"\n}",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "白裙堆堆袜",
+        "洛可可扶手椅",
+        "全身人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17973885334378gju_1.jpg"
+        }
+      ],
+      "updatedAt": 1797388533437,
+      "id": "p17973885334378gju",
+      "createdAt": 1797388533437
     }
   ],
   "tombstones": [
