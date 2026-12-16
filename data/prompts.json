@@ -4521,6 +4521,27 @@
       "updatedAt": 1797396951044,
       "id": "p179739695104492lw",
       "createdAt": 1797396951044
+    },
+    {
+      "title": "夜景红裙",
+      "content": "Use Your Reference Image A cinematic 1x2 split-screen image showcasing a magical transformation based on the provided reference image.Left Side:Displays the exact real,realistic photograph of the person from the reference image,maintaining their precise facial features,current hairstyle,expression,and clothing.Right Side:The exact same person transformed into a 2D magical anime-chibi character in a modern webtoon art style.The cartoon version must have clean black outlines,a soft pastel color palette,oversized twinkling cosmic eyes,and rosy gradient cheeks,while strictly retaining the core identity,hairstyle,and expression of the person on the left.A vertical, glowing golden magical energy beam separates the two panels.The right background is a vibrant, dreamy cosmic anime sky filled with floating stars, sparkles, crescent moons, and cute plush-like planets.The overall atmosphere is joyful, enchanting, and highly detailed, blending photorealistic photography with charming 2D illustration in a seamless, high-quality composition. --ar 16:9 --stylize 250",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "夜景",
+        "红裙",
+        "城市"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797398313883g5y8_1.jpg"
+        }
+      ],
+      "updatedAt": 1797398313883,
+      "id": "p1797398313883g5y8",
+      "createdAt": 1797398313883
     }
   ],
   "tombstones": [
