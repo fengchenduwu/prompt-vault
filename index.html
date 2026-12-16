@@ -266,11 +266,14 @@ async function getRemoteFile() {
     try { data = JSON.parse(b64d(j.content)); } catch(e) {}
   }
   if (!data) {
-    // 优先用 GitHub Pages 静态地址（同源无 CORS），兜底 raw
-    const pagesUrl = `https://${sync.owner}.github.io/${sync.repo}/${sync.path}`;
-    let rr = await fetch(pagesUrl, { cache: 'no-store' });
-    if (!rr.ok) rr = await fetch(`https://raw.githubusercontent.com/${sync.owner}/${sync.repo}/${sync.branch}/${sync.path}`, { cache: 'no-store' });
-    if (rr.ok) { try { data = await rr.json(); } catch(e) {} }
+    // 同源静态地址优先：相对当前页面解析，自定义域名根与 github.io 子路径均正确，
+    // 且避开旧 github.io 地址 301→http 触发的浏览器混合内容拦截；兜底 raw
+    try {
+      const staticUrl = new URL(sync.path.replace(/^\//,''), location.href).href;
+      let rr = await fetch(staticUrl, { cache: 'no-store' });
+      if (!rr.ok) rr = await fetch(`https://raw.githubusercontent.com/${sync.owner}/${sync.repo}/${sync.branch}/${sync.path}`, { cache: 'no-store' });
+      if (rr.ok) { try { data = await rr.json(); } catch(e) {} }
+    } catch(e) {}
   }
   if (!data) data = { prompts: [], tombstones: [] };
   return { sha: j.sha, data: data };
