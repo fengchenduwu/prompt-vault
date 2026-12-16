@@ -3946,6 +3946,27 @@
       "updatedAt": 1797388631103,
       "id": "p1797388631103ph5r",
       "createdAt": 1797388631103
+    },
+    {
+      "title": "白底咖啡通勤低机位日系人像",
+      "content": "A young East Asian woman in her early 20s, clear bright eyes, natural light makeup, soft pink lips, gentle confident smile, long slightly wavy dark brown hair with side-swept bangs, wearing thin round glasses, fresh Japanese-style aesthetic.\n\nShe is wearing a milk-white sleeveless high-neck cropped knit top that reveals a small portion of her waist and navel, paired with light blue high-waisted skinny jeans that accentuate her slim legs and natural curves. On her left shoulder hangs a simple beige canvas tote bag, giving a casual student or young office commuter vibe. On her left wrist, a minimalist silver watch.\n\nShe is standing against a clean pure white background, holding a takeaway coffee cup in her right hand. Her posture is relaxed and natural, body slightly angled, head tilted slightly, looking toward the upper right with a bright, cheerful expression, as if enjoying a sunny morning.\n\nShot from a slightly low angle, 3/4 body portrait, emphasizing long legs and elegant proportions. Soft natural daylight, even lighting, no harsh shadows, ultra clean background, high detail skin texture, realistic photography, shallow depth of field, 85mm lens, f/2.8, ultra high resolution, photorealistic, fashion editorial style.\n\nNegative prompt: blurry, low quality, distorted face, deformed hands, extra fingers, messy background, dark lighting, heavy makeup, cartoon, illustration, overexposed, watermark, text.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "白底咖啡",
+        "通勤低机位",
+        "日系人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797388785357da7i_1.jpg"
+        }
+      ],
+      "updatedAt": 1797388785357,
+      "id": "p1797388785357da7i",
+      "createdAt": 1797388785357
     }
   ],
   "tombstones": [
