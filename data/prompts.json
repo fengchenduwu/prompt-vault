@@ -3883,6 +3883,27 @@
       "updatedAt": 1797387619282,
       "id": "p1797387619282hng2",
       "createdAt": 1797387619282
+    },
+    {
+      "title": "人群拼贴群像身份保持",
+      "content": "{\n  \"type\": \"crowd_mosaic_portrait_identity_preserved\",\n  \"reference_image\": \"use uploaded image as identity reference\",\n  \"identity_lock\": {\n    \"priority\": \"highest\",\n    \"preserve_face\": true,\n    \"same_person\": true,\n    \"facial_features\": \"strictly preserve original facial structure, eyes, nose, lips, jawline, face shape, expression, hairstyle, skin tone\",\n    \"no_face_change\": true,\n    \"no_beautification\": true,\n    \"no_age_change\": true,\n    \"no_gender_change\": true,\n    \"no_ethnicity_change\": true,\n    \"identity_consistency\": \"the final crowd mosaic must clearly depict the exact same person from the reference image\"\n  },\n  \"composition\": {\n    \"subject\": \"same woman from reference image\",\n    \"pose\": \"same pose and head angle as reference\",\n    \"framing\": \"upper body portrait\",\n    \"view\": \"aerial top-down view\",\n    \"background\": \"vast pale sandy ground / light beige open plaza\",\n    \"mosaic_method\": \"the entire portrait is formed by thousands of tiny human figures standing on the ground\"\n  },\n  \"crowd_details\": {\n    \"people\": \"thousands of miniature people\",\n    \"distribution\": \"people are densely arranged to form facial features, hair, clothing, shadows and highlights\",\n    \"scale\": \"each tiny person is clearly visible when zoomed in\",\n    \"colors\": \"natural clothing colors creating tonal variation\",\n    \"shadows\": \"each tiny person casts a long soft shadow\",\n    \"realism\": \"photorealistic miniature crowd\"\n  },\n  \"visual_style\": {\n    \"style\": \"ultra realistic crowd mosaic art\",\n    \"lighting\": \"soft daylight\",\n    \"texture\": \"high detail, sharp, realistic\",\n    \"color_palette\": \"warm beige background, natural skin tones, dark hair formed by dense crowd\",\n    \"mood\": \"artistic, surreal, impressive scale contrast\"\n  },\n  \"quality\": {\n    \"resolution\": \"8K\",\n    \"detail\": \"extremely detailed\",\n    \"sharpness\": \"crisp facial recognition from distance\",\n    \"photorealism\": true\n  },\n  \"negative_prompt\": \"different person, changed face, distorted face, blurry identity, cartoon, illustration, painting, low detail, deformed eyes, deformed mouth, extra faces, duplicate face, messy crowd, unreadable portrait\"\n}",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "人群拼贴",
+        "群像",
+        "身份保持"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797388445518dxo1_1.jpg"
+        }
+      ],
+      "updatedAt": 1797388445518,
+      "id": "p1797388445518dxo1",
+      "createdAt": 1797388445518
     }
   ],
   "tombstones": [
