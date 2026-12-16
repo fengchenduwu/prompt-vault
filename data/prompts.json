@@ -4240,6 +4240,27 @@
       "updatedAt": 1797390738303,
       "id": "p1797390738303vxeu",
       "createdAt": 1797390738303
+    },
+    {
+      "title": "蓝天云朵面孔身份保持",
+      "content": "Transform the person in the uploaded image into a realistic cloud composition in a bright blue sky. Strictly preserve identity: same facial features, face shape, eyes, nose, lips, eyebrows, hairstyle and expression, clearly recognizable as the same person. The face, hair, neck and shoulders are formed entirely by soft white cumulus clouds with natural volume, wispy edges and sunlight highlights. No solid skin, no clothing, no background objects. Dreamy, ethereal, ultra detailed, photorealistic cloud texture, vertical composition.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "蓝天云朵",
+        "面孔构成",
+        "身份保持"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797390833170d04l_1.jpg"
+        }
+      ],
+      "updatedAt": 1797390833170,
+      "id": "p1797390833170d04l",
+      "createdAt": 1797390833170
     }
   ],
   "tombstones": [
