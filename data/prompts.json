@@ -3967,6 +3967,27 @@
       "updatedAt": 1797388785357,
       "id": "p1797388785357da7i",
       "createdAt": 1797388785357
+    },
+    {
+      "title": "庭院绿叶前景翡翠长裙人像",
+      "content": "{\n  \"prompt\": \"Ultra-realistic portrait of a beautiful young East Asian woman sitting gracefully on a dark wooden porch in a lush green courtyard, wearing a white sleeveless cropped knit top and an emerald green draped wrap skirt with soft flowing folds. Long silky dark brown hair with side-parted bangs, natural elegant makeup, gentle warm smile, looking directly at the camera. One hand resting softly on her lap, the other hand lightly holding the fabric of her skirt, elegant feminine posture.\",\n  \"environment\": \"Traditional Asian courtyard setting with old wooden window frames, potted green plants beside her, soft natural daylight, blurred green leaves in the foreground creating a dreamy depth-of-field framing effect, cinematic bokeh, peaceful garden atmosphere\",\n  \"photography\": \"Shot on Fujifilm X-T5, 85mm f/1.4 lens, shallow depth of field, sharp focus on face, creamy background blur, natural skin texture, soft diffused sunlight, high detail, photorealistic, editorial portrait photography, rich green tones, warm cinematic color grading\",\n  \"style\": \"elegant, fresh, natural beauty, feminine, serene, summer garden portrait, high-end lifestyle photography\",\n  \"quality\": \"8K, ultra detailed, realistic skin, lifelike eyes, detailed fabric texture, professional photography\",\n  \"negative_prompt\": \"cartoon, anime, illustration, CGI, deformed hands, extra fingers, blurry face, distorted body, low quality, overexposed, messy background, watermark, text\"\n}",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "庭院绿叶前景",
+        "翡翠长裙",
+        "富士绿调人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797389507619ea8n_1.jpg"
+        }
+      ],
+      "updatedAt": 1797389507619,
+      "id": "p1797389507619ea8n",
+      "createdAt": 1797389507619
     }
   ],
   "tombstones": [
