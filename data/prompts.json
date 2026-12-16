@@ -4030,6 +4030,27 @@
       "updatedAt": 1797389718464,
       "id": "p1797389718464an1x",
       "createdAt": 1797389718464
+    },
+    {
+      "title": "条纹衬衫棕皮裙小白鞋影棚人像",
+      "content": "{\n  \"subject\": {\n    \"type\": \"young East Asian woman\",\n    \"age\": \"early 20s\",\n    \"face\": \"delicate oval face, soft features, natural makeup, fair skin, gentle expression, slight smile\",\n    \"hair\": \"long straight dark brown hair, side part, smooth and silky, falling over shoulders\",\n    \"body\": \"slim, elegant proportions, long legs\"\n  },\n  \"pose\": {\n    \"position\": \"full body standing\",\n    \"stance\": \"standing with legs gently crossed, one foot slightly forward\",\n    \"arms\": \"arms relaxed behind back\",\n    \"head\": \"head slightly tilted upward, looking toward camera\",\n    \"expression\": \"soft, calm, confident\"\n  },\n  \"outfit\": {\n    \"top\": \"pastel pink oversized button-up shirt, sleeves rolled up to elbows, slightly loose fit, soft fabric\",\n    \"bottom\": \"black high-waisted faux leather mini skirt, smooth glossy texture\",\n    \"shoes\": \"white low-top canvas sneakers\"\n  },\n  \"scene\": {\n    \"background\": \"plain light gray studio background\",\n    \"floor\": \"smooth light gray studio floor\",\n    \"environment\": \"minimalist indoor studio\"\n  },\n  \"photography\": {\n    \"style\": \"realistic fashion portrait photography\",\n    \"camera_angle\": \"eye-level, full body shot\",\n    \"lens\": \"85mm portrait lens\",\n    \"lighting\": \"soft diffused studio lighting, even illumination, no harsh shadows\",\n    \"quality\": \"ultra high resolution, sharp focus, realistic skin texture, detailed fabric texture\",\n    \"color_tone\": \"soft pastel tones, clean and bright, airy and fre",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "条纹衬衫棕皮裙",
+        "小白鞋",
+        "影棚人像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797389866618e8wi_1.jpg"
+        }
+      ],
+      "updatedAt": 1797389866618,
+      "id": "p1797389866618e8wi",
+      "createdAt": 1797389866618
     }
   ],
   "tombstones": [
