@@ -6963,6 +6963,27 @@
       "updatedAt": 1797514884256,
       "id": "p179751488425622z9",
       "createdAt": 1797514884256
+    },
+    {
+      "title": "冰封东方美人宋制汉服",
+      "content": "A surreal fashion editorial photograph featuring a classical Eastern beauty encased in a large, verticalblock of transparent ice. She wears a Song-dynasty Hanfu in pale celadon green and moon-white sheersilk. Inside the ice, frozen swirls of black ink and white lotus flowers create a Zen composition. [Background & Color] The background is a Deep Teal and Indigo Blue gradient (analogous colors),blending seamlessly with the cold tones of the ice to create a monochromatic, serene, and dreamlikeatmosphere. It feels like a deep underwater scene or a precious jade stone. ILighting] Cool-toned cinematic lighting, emphasizing the transparency and the icy blue refraction,highlighting the realistic frost, cracks, and trapped bubbles. --ar 3:4 --stylize 500",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "冰封汉服",
+        "东方美人",
+        "水墨莲花"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797514990777gu0g_1_mxrm0ji185gmzd.jpg"
+        }
+      ],
+      "updatedAt": 1797514990777,
+      "id": "p1797514990777gu0g",
+      "createdAt": 1797514990777
     }
   ],
   "tombstones": [
