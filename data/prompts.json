@@ -7173,6 +7173,48 @@
       "updatedAt": 1797516953731,
       "id": "p17975169537310k4v",
       "createdAt": 1797516953731
+    },
+    {
+      "title": "兔女郎手办",
+      "content": "{\n  \"image_prompt\": {\n    \"subject\": \"1/7 scale realistic figurine\",\n    \"face_reference\": \"uploaded_photo\",\n    \"face_match\": {\n      \"accuracy\": \"Perfectly precise match to the reference photo, with a 1:1 restoration of facial features, expression, and identity.\",\n      \"method\": \"High-precision 3D facial scanning and sculpting to capture every detail of the original face.\"\n    },\n    \"description\": \"Strictly generate the figurine based on the uploaded photo, with 100% restoration of the character's original appearance, body proportions, and clothing details. The figure must possess the texture of a real person, with lifelike skin texture, realistic hair strands, and natural fabric folds, avoiding any plastic or cartoonish look.\",\n    \"pose\": \"Exactly replicating the pose in the reference image.\",\n    \"details\": {\n      \"base\": \"Clear acrylic round base\",\n      \"packaging\": {\n        \"box\": \"BANDAI-style toy packaging box\",\n        \"details\": \"Printed with original artwork, packaging shell printed with a high-definition realistic rendering of the figure\"\n      },\n      \"computer\": {\n        \"monitor\": \"Displaying the ZBrush 3D modeling process of this exact figurine\",\n        \"pc_case\": \"A modern computer case with RGB lighting and visible internal components\"\n      },\n      \"iPhone\": {\n        \"display\": \"Showing the original reference photo, with screen edges completely disappearing, absolutely no bezels\",\n        \"screen\": \"Image perfectly filling the entire screen, no black bars or edges at the top or bottom\"\n      }\n    },\n    \"environment\": \"Indoor desk scene\",\n    \"style\": \"Photorealistic, high detail\",\n    \"lighting\": \"Studio lighting, soft shadows\"\n  }\n}",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "手办",
+        "1/7比例",
+        "兔女郎"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975170029086ja1_1_mxrn7o2ki140et.jpg"
+        }
+      ],
+      "updatedAt": 1797517002908,
+      "id": "p17975170029086ja1",
+      "createdAt": 1797517002908
+    },
+    {
+      "title": "手绘涂鸦图生图",
+      "content": "```json\n{\n  \"图像生成任务\": {\n    \"任务类型\": \"图生图（Image-to-Image）\",\n    \"核心目标\": \"基于输入图片的构图和人物姿态，将其完全重绘为一张充满活力的手绘涂鸦风格插画。\",\n    \"风格定义\": {\n      \"整体风格\": \"手绘涂鸦（Hand-drawn Doodle），速写草稿，漫画分镜感\",\n      \"线条质感\": \"粗糙的圆珠笔和马克笔线条，带有明显的排线（Hatching）和交叉排线阴影，保留草图感。\",\n      \"色彩运用\": \"以蓝色圆珠笔单色线稿为主体，辅以鲜艳的荧光色（粉色、黄色、青色）进行局部点缀和高光勾勒，形成强烈的视觉对比。\",\n      \"画布背景\": \"泛黄陈旧的横格笔记本纸，带有真实的纸张纹理、污渍和磨损边缘。\"\n    },\n    \"内容重构\": {\n      \"人物主体\": {\n        \"描述\": \"保留原图人物的动态姿势和基本轮廓，但进行风格化处理。\",\n        \"细节\": \"人物轮廓用荧光色（粉/黄）描边以突出主体，内部服装用密集的蓝色排线填充，面部特征简化但保留神态。\"\n      },\n      \"场景环境\": {\n        \"描述\": \"将原图的室内背景简化为透视线条勾勒的草图框架。\",\n        \"细节\": \"背景元素（如家具、墙壁）仅用稀疏的蓝色线条示意，不填色，营造空间感但不喧宾夺主。\"\n      }\n    },\n    \"涂鸦装饰元素\": {\n      \"动态特效\": \"在画面周围添加漫画式的拟声词气泡（如 'ZAP!', 'WHOOSH!'）、闪电符号、星星、箭头。\",\n      \"手写批注\": \"在空白处添加随意的英文手写笔记、待办事项清单（Checkboxes）、涂鸦小图标（如灯泡、音符）。\",\n      \"微型自画像\": \"在画面一角绘制一个Q版或简笔画风格的人物头像小涂鸦，并配有箭头指向主体。\"\n    },\n    \"构图与视角\": \"保持原图的倾斜视角（Dutch Angle），增强画面的动感和不稳定性。\",\n    \"负面提示词\": \"照片写实，3D渲染，平滑的数字绘画，干净的线条，纯色背景，低分辨率\"\n  }\n}\n```",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "手绘涂鸦",
+        "图生图",
+        "圆珠笔速写"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797517394474htz7_1_mxrng27e20rdzd.jpg"
+        }
+      ],
+      "updatedAt": 1797517394474,
+      "id": "p1797517394474htz7",
+      "createdAt": 1797517394474
     }
   ],
   "tombstones": [
