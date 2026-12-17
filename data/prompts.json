@@ -6270,6 +6270,48 @@
       "updatedAt": 1797501852466,
       "id": "p1797501852466ivtn",
       "createdAt": 1797501852466
+    },
+    {
+      "title": "蚂蚁视角白军装",
+      "content": "{ \"camera_override_protocol\": \"明确指令采用极端蚂蚁视角。摄像机几乎贴地放置，以80°仰角陡峭朝上对准主体。\", \"volumetric_reconstruction\": \"主体的身形经历剧烈垂直透视缩短。双腿与髋部在前景被放大，营造高耸与压迫感；视线向上移动时，躯干逐渐收窄。陡峭角度让下巴下缘与颈部清晰可见。\", \"consistency_anchors\": { \"subject\": \"使用上传的图像作为参考。\", \"wardrobe\": \"Outerwear: Distressed white military-style cropped jacket, ripped sleeves, gold epaulets, tattered hem, dirt and scratch textures. (做旧的白色军装风短款夹克，撕裂的袖子，金色肩章，破烂的下摆，带有污渍和划痕纹理。) Inner: Black lace bustier, lingerie style, sweetheart neckline, corset details, visible texture. (黑色蕾丝紧身胸衣，内衣风格，桃心领，束腰细节，清晰的蕾丝纹理。) 3. 下身穿搭 (Lower Body): Bottoms: Tattered black mini skirt, asymmetrical hem, ripped fabric strips. (破烂的黑色迷你裙，不对称下摆，撕裂的布条。) Waist: Double black leather belts with gold buckles. (双层黑色皮带，带有金色搭扣。) 4. 腿部与鞋履 (Legs & Footwear): Legwear: Asymmetrical stockings; one leg with torn/ripped black sheer thigh-high stocking, visible garter straps. (不对称长筒袜；一条腿穿着破损/撕裂的黑色薄透大腿袜，可见吊袜带。) Shoes: Black leather lace-up combat boots, knee-high, heavy sole. (黑色系带皮革战斗靴，及膝高度，厚底。)\", \"accessories\": \"小巧银色环形耳环，右手佩戴红宝石/红色宝石戒指。\", \"pose\": \"身体微靠墙或门框，一只手轻柔地置于上胸/锁骨处。\" }, \"framing_boundaries\": \"垂直9:16画幅。画面底部必须贴地纳入地板/小腿，并向上延伸至头顶以上，以突出垂直尺度。\", \"optical_physics\": \"模拟24mm广角镜头。产生梯形畸变，使平行垂直线向上汇聚，夸大主体身高。景深中等（f/5.6），保持连衣裙纹理与面部清晰，同时让背景墙面略微虚化。\", \"lighting_parameters\": \"柔和漫反射室内光自前左方照射，为主体营造温和高光并勾勒上衣的面料轮廓，无刺眼阴影。\", \"final_technical_prompt\": \"电影感低角度全身肖像，主体（使用上传的图像作为参考。）。蚂蚁视角仰拍，主体俯视镜头，手扶胸骨，散发自信。背景呈现建筑垂直线条。高分辨率摄影，照片级真实，8K，编辑风格。\" }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "蚂蚁视角",
+        "白军装夹克",
+        "黑蕾丝"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797501906026d09b_1_mxre838qc1gzu0.jpg"
+        }
+      ],
+      "updatedAt": 1797501906026,
+      "id": "p1797501906026d09b",
+      "createdAt": 1797501906026
+    },
+    {
+      "title": "六宫格粉墨镜REC",
+      "content": "一幅电影感拼贴，由六幅特写和中景肖像组成，描绘同一位[参考图中的特定人物，保持面部特征、五官构造及神态与参考图100%完全一致]，佩戴粉色圆镜片太阳镜与珍珠耳环，整体呈现Z世代未来美学，梦幻空灵且带轻微晃动模糊。每帧设计为数码摄像机录制界面，叠加电池图标、红色“REC”字样、白色计时器（00:02:17、00:00:47、00:00:49、00:01:02、00:00:37、00:00:22）及分钟计数（203min–206min）。六帧中模特姿势与表情各异：眼部极特写、紧致面部肖像、正面中景肖像。采用干净影棚布光，中性浅灰背景带柔和阴影。时尚大片摄影美学，复古数码摄像机/VHS界面，超写实电影质感，模特极度锐利对焦，同时保持梦幻超现实氛围。禁止重复帧：每帧姿势、表情、机位皆唯一，每帧计时数值不同。",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "六宫格拼贴",
+        "粉色墨镜",
+        "REC界面"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975019647189exp_1_mxre9cj2qyma4k.jpg"
+        }
+      ],
+      "updatedAt": 1797501964718,
+      "id": "p17975019647189exp",
+      "createdAt": 1797501964718
     }
   ],
   "tombstones": [
