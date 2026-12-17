@@ -6438,6 +6438,48 @@
       "updatedAt": 1797502739108,
       "id": "p1797502739108lb02",
       "createdAt": 1797502739108
+    },
+    {
+      "title": "70年代沙漠公路3x3拼贴",
+      "content": "{ \"Objective\": \"创建具有70年代复古胶片美学的3x3网格照片拼贴\", \"FaceReference\": { \"Mode\": \"严格面部保留\", \"Instruction\": \"使用上传的参考图以获得精确面部特征\", \"Consistency\": \"九个画面中的面部完全一致\" }, \"GridComposition\": { \"Layout\": \"3x3网格\", \"PoseVariety\": [ \"倚靠复古车\", \"香烟道具姿态\", \"太阳镜反光\", \"搭便车手势\", \"坐在引擎盖上\", \"风拂头发\", \"透过车窗\", \"行走空荡公路\", \"宝丽来抓拍\" ] }, \"PersonaDetails\": { \"Subject\": { \"Type\": \"与参考相同\", \"Wardrobe\": \"复古牛仔夹克、乐队T恤、高腰喇叭裤、飞行员墨镜\", \"OverallPresence\": \"复古酷感、自由灵魂\" } }, \"Environment\": { \"Setting\": \"沙漠公路、复古汽车\", \"Background\": \"开阔公路、湛蓝天空、复古路牌\", \"Lighting\": { \"Style\": \"自然强烈阳光\", \"Quality\": \"胶片颗粒、漏光效果\" } }, \"ImageQuality\": { \"Resolution\": \"柯达Portra 400仿真\", \"Aesthetic\": \"70年代公路旅行时尚大片\" }, \"NegativePrompt\": [ \"数码锐度\", \"现代元素\", \"不同面孔\", \"修改后的面部特征\" ], \"ResponseFormat\": { \"Layout\": \"3x3网格\", \"AspectRatio\": \"1:1\" } }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "70年代复古",
+        "沙漠公路",
+        "3x3拼贴"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797502785290qi2b_1_mxreqxoqj2c476.jpg"
+        }
+      ],
+      "updatedAt": 1797502785290,
+      "id": "p1797502785290qi2b",
+      "createdAt": 1797502785290
+    },
+    {
+      "title": "开往春天白毛绒列车",
+      "content": "开往开往春天 每个梦想都会实现 使用Nano Pro生图 记得上传你的女友参考图： { \"composition\": { \"layout\": \"Portrait orientation, candid photograph.\", \"perspective\": \"Eye-level view of a young woman seated in the foreground on a train carriage.\", \"framing\": \"The subject is centered horizontally, slightly angled, with the train aisle, other passengers, and windows in the background.\" }, \"lighting\": { \"source\": \"Natural daylight coming from the windows on the right.\", \"mood\": \"Soft, diffused, and candid.\" }, \"typography\": { \"description\": \"Illegible text on posters and signs in the background.\" }, \"effects\": { \"textures\": \"Fuzzy white fur fabric on the outfit, smooth skin, fabric seats, metal poles, glass windows.\", \"filters\": \"Soft focus on background, enhanced clarity on the subject, natural color palette.\" }, \"colors\": [ {\"hex\": \"#FFFFFF\", \"name\": \"White\"}, {\"hex\": \"#E8E8E8\", \"name\": \"Light Grey\"}, {\"hex\": \"#C0C0C0\", \"name\": \"Silver\"}, {\"hex\": \"#8B7B9C\", \"name\": \"Muted Purple\"}, {\"hex\": \"#333333\", \"name\": \"Dark Grey\"}, {\"hex\": \"#D2B48C\", \"name\": \"Tan\"} ], \"master_prompt\": \"A candid portrait photograph inside a Japanese commuter train during the daytime. A young woman with long dark hair is seated, looking at the camera, holding a smartphone. She is wearing a white fluffy two-piece outfit consisting of a cropped top with a bow and shorts with side laces, along with white fishnet thigh-high stockings with fluffy cuffs. The train interior is brightly lit by natural light from the windows on the right, showing other passengers, metal handrails, and a purple fabric bench seat. The background is slightly blurred.\" } #nanobanana",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "春天列车",
+        "白毛绒套装",
+        "日式车厢"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975033168771249_1_mxrf2bv1b7zedy.jpg"
+        }
+      ],
+      "updatedAt": 1797503316877,
+      "id": "p17975033168771249",
+      "createdAt": 1797503316877
     }
   ],
   "tombstones": [
