@@ -5709,6 +5709,32 @@
       "updatedAt": 1797473521771,
       "id": "p1797473521771lmf9",
       "createdAt": 1797473521771
+    },
+    {
+      "title": "镜前淡紫碎花前短后长裙",
+      "content": "保留图1的人脸，把图1的人换成图2的人物服装，姿势不变",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "镜前自拍",
+        "碎花裙",
+        "换装",
+        "全身"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797473821596tsm4_1.jpg"
+        },
+        {
+          "label": "原服装",
+          "path": "data/images/p1797473821596tsm4_2.jpg"
+        }
+      ],
+      "updatedAt": 1797473821596,
+      "id": "p1797473821596tsm4",
+      "createdAt": 1797473821596
     }
   ],
   "tombstones": [
