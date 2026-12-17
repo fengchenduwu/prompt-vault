@@ -6564,6 +6564,27 @@
       "updatedAt": 1797503537124,
       "id": "p1797503537124p10s",
       "createdAt": 1797503537124
+    },
+    {
+      "title": "悉尼红毯白裙羽毛拖尾",
+      "content": "悉尼·斯威尼的这个经典红毯地板自拍照杀疯了\n\n我优化了一个中文版的提示词，我相信你们会喜欢的\n\nNano Banana Pro Prompt:\n\n使用我上传的人物图片，创建一个新的照片：\n\n{\n“prompt_type”：“文本转图像”，\n“主旨”： {\n“身份”：“100%与参考照片中的肖像和面容完全相同”，\n“外貌”：“长长的波浪金发，披散披肩，皮肤白皙光泽，自信表情带着淡淡微笑”\n“配饰”：“右手腕上佩戴精致手链，极简耳环”\n},\n“服装”：{\n“upper_body”：“闪亮的白色亮片露背上身，极深 V 领，胸前下方有小巧的蝴蝶结装饰”，\n“lower_body”：“长而戏剧性的白色裙摆/拖尾，裙摆饰有奢华的白色羽毛装饰，由被拍摄者的手微微敞开/展示”，\n“腿部”：“裸露的腿部”，\n“鞋类”：“白色或金属银色的优雅尖头细高跟鞋”\n},\n“作曲”：{\n“camera_angle”：“极低角度（虫眼视角），从接近地面水平俯视主体”，\n“透视”：“强调主体身高、长腿和高大气场的戏剧性透视。”\n“构图”：“全身镜头强烈以前景的腿部、鞋子和飘逸的羽毛裙为主导”\n},\n“环境”：{\n“地点”：“红毯首映活动”，\n“背景”：“白色衬线字体的《女佣》大型重复立体标识，背景为深栗色，带有狮门影业和 Audible 标志。”\n“表面”：“经典红毯地板”\n},\n“风格”：{\n“媒介”：“数码摄影，名人红毯肖像”，\n“灯光”：“专业活动闪光灯和环境灯，亮片、羽毛、皮肤和鞋子上的光泽高光，高对比度与戏剧性阴影。”\n“质量”：“高分辨率，8K，照片级逼真，对面料闪光、羽毛细节和面部特征的极高聚焦”\n}\n}\n\"surface\": \"Classic red carpet floor\"\n},\n\"style\": {\n\"medium\": \"Digital photography, celebrity red carpet portrait\",\n\"lighting\": \"Professional event flash and ambient lighting, glossy highlights on sequins, feathers, skin, and shoes, high contrast with dramatic shadows\",\n\"quality\": \"High resolution, 8k, photorealistic, ultra-sharp focus on fabric sparkle, feather details, and facial features\"\n}\n}\n\n#NanoBananaPro",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "悉尼红毯",
+        "白亮片裙",
+        "羽毛拖尾"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797504283914hd3x_1_mxrfn217k0kgqt.jpg"
+        }
+      ],
+      "updatedAt": 1797504283914,
+      "id": "p1797504283914hd3x",
+      "createdAt": 1797504283914
     }
   ],
   "tombstones": [
