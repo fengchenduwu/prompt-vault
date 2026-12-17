@@ -6585,6 +6585,27 @@
       "updatedAt": 1797504283914,
       "id": "p1797504283914hd3x",
       "createdAt": 1797504283914
+    },
+    {
+      "title": "眼部水下半脸微距",
+      "content": "[ prompt ]\nstyle = 超真实, 极致细节, 照片级真实感\nsubject = 人脸微距肖像\ncomposition = 仅左半边脸, 部分浸没在水下\nfocus = 单只眼睛锐利对焦，位于画面最左侧边缘\ncamera = 微距镜头, 极浅景深\naspect_ratio = 3:4\n[ lighting ]\ntype = 电影感水下光照\neffects = 光线, 动态焦散反射\nhighlights = 湿皮肤与水面清晰高光\nshadows = 柔和, 自然水下阴影\nscattering = 皮肤内真实次表面散射\n[ details ]\nskin = 可见毛孔, 细腻皮肤纹理, 湿润光泽\nfeatures = 分明睫毛, 湿润嘴唇, 自然瑕疵\nwater = 悬浮水滴, 漂浮气泡, 轻微动态模糊\natmosphere = 超现实, 梦幻, 沉浸式\n[ rendering ]\nquality = 超高分辨率\nrealism = 逼真, 物理精准\nsharpness = 焦点区域极致微细节\nnoise = 极少",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "眼部水下",
+        "半脸微距",
+        "水下光影"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975043390121enx_1_mxrfo8jp34mb9u.jpg"
+        }
+      ],
+      "updatedAt": 1797504339012,
+      "id": "p17975043390121enx",
+      "createdAt": 1797504339012
     }
   ],
   "tombstones": [
