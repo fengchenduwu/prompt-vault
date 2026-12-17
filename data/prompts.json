@@ -5976,6 +5976,27 @@
       "updatedAt": 1797499460335,
       "id": "p1797499460335csxh",
       "createdAt": 1797499460335
+    },
+    {
+      "title": "车内午后伸懒腰",
+      "content": "{\"portrait_prompt\":{\"subject\":{\"description\":\"Based on<User Portrait>,a young East Asian woman sitting in a car passenger seat,upper body arching backward with both arms raised behind her head in a lazy stretch,torso leaning half out toward the open car window,head tilted slightly to one side with a relaxed dreamy expression and soft pouty lips\",\"features\":{\"hair\":\"Chin-length honey-brown bob with soft loose curls,warm light catching the edges\",\"eyes\":\"Half-lidded,relaxed,gazing slightly upward\",\"expression\":\"Lazy contented half-smile,soft pouty lips,intimate and carefree\"},\"pose\":\"Both arms raised high behind head(stretching/yawning pose),back arched creating an elegant S-curve,upper body leaning backward half out toward the car window,legs resting on passenger seat with knees slightly drawn up\"},\"attire\":{\"type\":\"Based on user-uploaded clothing reference\",\"details\":[\"White/cream ribbed fitted tank top(spaghetti strap or thin strap)\",\"Light grey cropped cardigan slipping off shoulders onto upper arms\",\"White shorts with small black polka dots\",\"Chunky white platform sneakers\",\"Pink ear accessories\"],\"color\":\"As per clothing reference\"},\"composition\":{\"shot_type\":\"Medium shot,approximately3/4body(head to knees)\",\"focal_length\":\"35-40mm(slightly wide to capture car interior context,mild perspective expansion of the enclosed space)\",\"aperture\":\"f/2.8-4.0\",\"camera_angle\":\"Eye-level to slightly below,shooting fromdriver'sseat position across to passenger\",\"camera_height\":\"Car seat level,approximately chest height of seated subject\",\"framing\":\"Frame within frame—car door frame,roofline,A-pillar,and seatbelt create natural borders enclosing the subject;subject centered slightly left;S-curve body line as primary visual flow;FG:flower bouquet and teddy bear charm resting on seat near her lap/MG:subject sharp and luminous/BG:blurred outdoor scenery(waterfront,buildings)visible through car windows\",\"aspect_ratio\":\"4:5\"},\"lighting\":{\"type\":\"Soft natural daylight diffused through car windows from both sides\",\"direction\":\"Key light from left(driver-side window),soft fill from rear and right windows,subtle warm rim light on hair edges from backlight through rear window\",\"mood\":\"Even,wrap-around soft illumination with no hard shadows,skin appears creamy and luminous,very gentle shadow gradients under chin and arms,warm golden quality suggesting late afternoon sun\"},\"color_palette\":{\"film_simulation\":\"Nostalgic Negative(NN)\",\"style\":\"Fujifilm Nostalgic Negative inspired color grading:warm golden undertone,creamy soft highlights that almost glow,gentle pastel saturation,pink and lavender hues preserved beautifully,skin tones warm and milky,low contrast with lifted shadows\",\"tones\":[\"Cream white(tank top,car ceiling,skin highlights)\",\"Soft pink-lavender(car seat upholstery,flowers,ear accessories)\",\"Warm honey-brown(hair,skin warmth)\",\"Light grey(cardigan,subtle shadow tones)\"],\"grade_notes\":[\"highlight roll-off:very soft,creamy,almost blooming on brightest areas\",\"shadow tint:warm,lifted,no true blacks—shadows stay in warm grey-lavender range\",\"contrast curve:low—flat and dreamy,no harsh transitions\",\"grain:minimal to subtle,keeping the clean soft look\"]},\"environment\":{\"setting\":\"Passenger seat of a modern car with pink/lavender diamond-quilted leather interior\",\"background\":\"Car interior details:quilted lavender seats,seatbelt,overhead console,side mirror visible through window;outdoor scene through windows showing blurred waterfront/coastal road with distant buildings\",\"atmosphere\":\"A bouquet of soft pink-and-white flowers resting on the seat near her legs,a cute teddy bear phone charm/case on her lap,purple beaded accessory—all creating a cohesive'soft girl pastel world'within the car cabin,like a weekend seaside drive scene\"},\"mood\":\"Lazy afternoon sweetness,intimate boyfriend-POV snapshot,carefree stretching moment frozen in pastel warmth,weekend drive daydream\",\"technical_tags\":[\"photorealistic\",\"soft natural lighting\",\"medium depth of field\",\"creamy skin tones\",\"pastel color palette\",\"candid girlfriend shot\",\"car interior photography\"],\"character_reference\":\"Based on user-uploaded character reference\",\"clothing_reference\":\"Based on user-uploaded clothing reference\",\"negative_prompt\":\"Direct flash,hard shadows,high contrast,oversaturated,HDR look,studio lighting,dark moody tones,heavy grain,fish-eye distortion,cold blue tones,plastic skin,overly posed editorial expression,messy background,dirty car interior\"}}",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "车内副驾",
+        "午后伸懒腰",
+        "粉紫内饰"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17974995508283n0c_1_mxrctlykef53ic.jpg"
+        }
+      ],
+      "updatedAt": 1797499550828,
+      "id": "p17974995508283n0c",
+      "createdAt": 1797499550828
     }
   ],
   "tombstones": [
