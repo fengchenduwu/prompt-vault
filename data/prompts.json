@@ -5766,6 +5766,48 @@
       "updatedAt": 1797498338813,
       "id": "p1797498338813kv0s",
       "createdAt": 1797498338813
+    },
+    {
+      "title": "bob白帽长椅夕阳",
+      "content": "Based on <User Portrait>, a young East Asian woman with a short black bob, soft natural makeup, bright direct eye contact, and a gentle closed-lip smile, sitting sideways on a wooden bench with one knee raised, torso leaning slightly toward the camera, head tilted more noticeably toward the supporting hand, cheek softly resting into the palm, creating a sweeter and more intimate pose. Wearing: Based on user-uploaded clothing reference, including a white baseball cap, a lightweight oversized white zip-up windbreaker, a short beige frayed mini skirt or shorts, and dark brown mid-calf leather boots. Shot as a vertical medium close-up portrait with a 24-28mm lens, camera placed closer to the subject, slightly low angle, face and upper body occupying more of the frame, the top of the cap close to the upper edge, one knee still visible in the foreground for depth, relaxed urban skyline and clear blue sky in the background. Direct golden-hour sunlight from camera-front-right, warm side light across the face, jacket, and legs, deep clean shadows, crisp sunset contrast, clear outdoor evening atmosphere. Fujifilm Nostalgic Negative inspired color grading, warm amber highlights, deep cobalt blue sky, creamy whites, clean natural skin tones, medium-high contrast, subtle fine grain, photorealistic, natural skin texture, no beauty retouch. Negative prompt: on-camera flash look, flat overcast light, inconsistent sunset lighting direction, plastic skin, excessive skin smoothing, broken hands, distorted legs, awkward crop, generic pose, random heavy bokeh, cluttered background, HDR over-processing, extreme orange-teal grading, overexposed whites, anime face, doll-like proportions.",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "bob短发",
+        "白棒球帽",
+        "夕阳长椅"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p179749839412482hp_1_mxrc4tfw606fy8.jpg"
+        }
+      ],
+      "updatedAt": 1797498394124,
+      "id": "p179749839412482hp",
+      "createdAt": 1797498394124
+    },
+    {
+      "title": "黑双马尾工业楼梯",
+      "content": "```json{\"portrait_prompt\":{\"subject\":{\"description\":\"基于<User Portrait>，一位身材苗条的年轻女性，长长的黑色双马尾发型，稀疏的刘海，娃娃般的妆容，大而有光泽的眼睛，柔软苍白的皮肤，以及一种超然脱离的赛博娃娃表情，四肢着地姿势位于工业户外楼梯底部。\",\"features\":{\"hair\":\"非常长的黑色双马尾，头发长度可以到腿部，柔软稀疏刘海，光滑笔直质感\",\"eyes\":\"大而深邃有光泽的眼睛，浓密睫毛\",\"expression\":\"冷酷、疏离、略带撅嘴、娃娃般\"},\"pose\":\"双膝跪地，双掌按在混凝土上，臀部抬起，上身前倾，头部略微转向相机右侧，目光飘向相机稍远处\"},\"attire\":{\"type\":\"基于用户上传的服装参考\",\"details\":[\"超大号浅灰色印花T恤\",\"黑色超短裤，白色印花图案和金属眼孔细节\",\"灰色磨损腿部保暖套\",\"黑色厚底平台运动鞋\",\"银色戒指，长金属指甲，黑色铆钉腕带，悬垂耳环\"],\"color\":\"灰色、黑色、银色\"},\"composition\":{\"shot_type\":\"全身\",\"focal_length\":\"35mm\",\"aperture\":\"f/5.6\",\"camera_angle\":\"略高角度\",\"camera_height\":\"腰部高度\",\"framing\":\"垂直3:4构图，主体置于右下方半部，工业楼梯和栏杆填充上部画面，强烈的对角引导线，上方大片负空间，一只小型黑色手袋作为次要道具置于台阶上\",\"aspect_ratio\":\"3:4\"},\"lighting\":{\"type\":\"柔和户外日光\",\"direction\":\"来自上方和前右侧的漫射阴天日光，柔和阴影，均匀皮肤渲染\",\"mood\":\"冷峻、柔和、都市、略带忧郁\"},\"color_palette\":{\"film_simulation\":\"受Fujifilm Classic Chrome启发的色彩分级\",\"style\":\"都市时尚社论风格，结合Y2K赛博娃娃造型\",\"tones\":[\"冷灰色钢铁和混凝土\",\"柔和的黄色建筑点缀\",\"苍白肤色调，克制对比\"],\"grade_notes\":[\"高光渐变：柔和且可控\",\"阴影色调：中性冷灰\",\"对比曲线：中等对比，略微柔和\",\"颗粒：细微颗粒感\"]},\"environment\":{\"setting\":\"工业户外楼梯井\",\"background\":\"灰色金属楼梯、栏杆、混凝土平台、蓝色和黄色建筑面板，上方可见开阔天空\",\"atmosphere\":\"干净的都市结构，暴露的金属纹理，时尚与街头张力的交融\"},\"mood\":\"超然、时尚、前卫、都市、略带挑逗\",\"technical_tags\":[\"逼真摄影\",\"时尚社论\",\"Y2K街头造型\",\"全身姿势\",\"锐利面部细节\",\"精细配饰\",\"干净的结构几何\"],\"character_reference\":\"基于用户上传的角色参考\",\"clothing_reference\":\"基于用户上传的服装参考\",\"negative_prompt\":\"断裂手指、多余手指、畸形手、扭曲楼梯栏杆、变形腿、不自然膝盖、糟糕解剖、扭曲面部、塑料皮肤、过度平滑美颜滤镜、浑浊眼睛、不正确配饰位置、随机杂物、不一致光线方向、夸张HDR、随机虚化、水印、标志、文字叠加\"}}```",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "黑双马尾",
+        "工业楼梯",
+        "Y2K"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797498445979rrfk_1_mxrc5xgbdvrnk3.jpg"
+        }
+      ],
+      "updatedAt": 1797498445979,
+      "id": "p1797498445979rrfk",
+      "createdAt": 1797498445979
     }
   ],
   "tombstones": [
