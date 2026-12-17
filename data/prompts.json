@@ -6375,6 +6375,27 @@
       "updatedAt": 1797502580744,
       "id": "p1797502580744e3il",
       "createdAt": 1797502580744
+    },
+    {
+      "title": "法式蔚蓝海岸白束身裙",
+      "content": "优雅的法国时尚肖像，很有艺术感！ Elegant French fashion portrait Nano Banana Prompt👇 { \"style\": \"Ultra-realistic cinematic fashion portrait\", \"theme\": \"Luxury French Riviera editorial\", \"composition\": { \"orientation\": \"Vertical\", \"framing\": \"Three-quarter crop from waist to knee\" }, \"resolution\": \"RAW 8K\", \"aesthetic\": \"Maximum photorealism, refined high-fashion magazine aesthetic\", \"identity_preservation\": { \"facial_identity\": \"100% identical\", \"body_proportions\": \"Exact match\", \"features\": [ \"No face change\", \"No body reshaping\", \"No stylization\", \"Natural anatomy\", \"Real posture\", \"Real proportions\", \"Skin tone, facial structure, and body alignment match exactly\" ] }, \"subject\": { \"name\": \"The person I uploaded\", \"identity\": \"Exact likeness\", \"pose\": { \"position\": \"Seated on stone balustrade\", \"location\": \"French Riviera terrace\", \"posture\": \"Torso subtly angled to the left, shoulders relaxed, chin gently toward the camera\", \"gaze\": \"Confident, calm, subtly seductive, editorial\", \"body_language\": \"Natural, feminine, controlled\", \"arms\": { \"hands\": \"Resting on mini handbag, fingers relaxed\", \"elbows\": \"Soft, natural\" } }, \"outfit\": { \"dress\": { \"style\": \"Structured corset mini dress\", \"color\": \"Neutral light tone\", \"details\": [ \"Cap sleeves\", \"Deep neckline\", \"Corset boning visible through bodice\", \"Delicate covered buttons\", \"Sculptural skirt subtly flaring\", \"Fabric: matte satin-cotton blend, zero shine, crisp texture, realistic folds and seams\" ] } }, \"accessories\": [ { \"type\": \"Mini padded handbag\", \"details\": \"Held with both hands, fine chain strap, subtle diamond-like speckle detailing\" }, { \"type\": \"Minimalist tennis bracelet and refined rings\", \"details\": \"Realistic scale and weight, no exaggerated sparkle\" } ] }, \"environment\": { \"setting\": \"Elegant French Riviera terrace\", \"foreground\": \"Stone balustrade\", \"additional_elements\": [ \"Classical white cherub statue\", \"Softly defocused background suggesting coastal luxury, Mediterranean architecture\" ] }, \"lighting\": { \"type\": \"Bright natural daylight\", \"shadows\": \"Soft, realistic\", \"highlights\": \"Clean, defining form, fabric structure, and skin texture\", \"exposure\": \"Balanced, editorial contrast, no harsh clipping\" }, \"camera\": { \"capture_type\": \"DSLR aesthetic\", \"lens\": \"85mm\", \"depth_of_field\": \"Shallow\", \"focus\": \"Torso, hands, corset structure, fabric details\", \"lens_compression\": \"Natural\", \"color_grading\": \"Cinematic yet realistic\" }, \"rendering_constraints\": { \"ultra_realism\": true, \"prohibited_artifacts\": [ \"AI artifacts\", \"Plastic skin\", \"Waxy textures\", \"Distorted anatomy\", \"Incorrect proportions\", \"Glossy fabric\", \"Over-stylization\" ] }, \"text\": { \"font\": \"Thin modern sans-serif\", \"opacity\": \"Subtle\", \"integration\": \"Clean, non-distracting\", \"ratio\": \"3.4\" } }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "法式蔚蓝海岸",
+        "白束身裙",
+        "天使雕像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797502629072k9wr_1_mxrenl5d9jchnr.jpg"
+        }
+      ],
+      "updatedAt": 1797502629072,
+      "id": "p1797502629072k9wr",
+      "createdAt": 1797502629072
     }
   ],
   "tombstones": [
