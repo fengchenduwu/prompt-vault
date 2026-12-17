@@ -6396,6 +6396,48 @@
       "updatedAt": 1797502629072,
       "id": "p1797502629072k9wr",
       "createdAt": 1797502629072
+    },
+    {
+      "title": "BeautyVerse全息2026",
+      "content": "科幻2026{ \"project_title\": \"BeautyVerse Editorial - 胸口全息取景器（大号2026）与眨眼微笑\", \"structure\": \"单幅全画幅构图。专业工作室摄影。无边框或拼贴元素。\", \"aspect_ratio\": \"3:4\", \"aesthetic_theme\": { \"style\": \"高定时装杂志封面美学，带一丝俏皮未来光感。\", \"mood\": \"自信、俏皮、充满活力、精致优雅\", \"color_grading\": \"棱镜光效：干净的工作室照明基础，混合由大型全息元素投射的强烈特定彩色光。高对比度专业时尚修图。\", \"textures\": [ \"高清肌肤毛孔与精细织物纹理\", \"手部与胸口上强烈的平滑全息光折射\", \"背景文字采用哑光、醒目印刷杂志油墨质感\" ] }, \"framing_and_borders\": { \"type\": \"无\", \"details\": [ \"图像完全填满整个画面。\", \"干净、无边框展示，焦点从腰部以上。\" ] }, \"subject_reference\": { \"source\": \"image_1.png\", \"instruction\": \"保留image_1.png中人物的面部特征与服装，但按姿势部分所述更改面部表情。\" }, \"composition_details\": { \"main_frame\": { \"type\": \"中景人像（腰部以上）\", \"composition_rule\": \"中央焦点位于手中大型发光元素与人物富有表现力的面部，背后配以突出的背景排版文字。\", \"setting_description\": \"高端极简工作室墙面作为大号文字的纯净背景。\", \"subject_pose\": \"人物直视镜头，**一只眼睛顽皮地眨眼并露出灿烂温暖的微笑**。她双手置于胸口高度，拇指与食指构成一个矩形“相机取景器”手势，正中心位于心脏区域。直接在指框内部，数字“2026”以**巨大、醒目且极具活力**的发光全息投影形式出现，**显著填满手指内部空间**。这一大型发光元素将强烈而明显的柔和彩色光投射到她的手指、手掌以及胸口服装面料上。\", \"key_element_description\": { \"object\": \"大型背景杂志标题\", \"text_content\": \"BeautyVerse\", \"alignment\": \"整段文字位于人物上半身与头部后方。人物躯干略微重叠字母下半部分，营造层次感。\", \"text_style\": \"粗体、高冲击力、权威感编辑杂志标题字体（厚重优雅衬线或加粗无衬线）。\", \"material_look\": \"直接印刷在工作室背景墙上，呈现大规模哑光油墨效果。\" }, \"photographic_style\": \"手部、巨大“2026”光效与眨眼面部锐利对焦。背景文字略柔和但清晰可读。照明混合专业工作室闪光灯与来自大号“2026”全息元素的强烈局部光。\" } } }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "BeautyVerse",
+        "全息2026",
+        "取景器手势"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p179750268744299tz_1_mxreou6qlevoyl.jpg"
+        }
+      ],
+      "updatedAt": 1797502687442,
+      "id": "p179750268744299tz",
+      "createdAt": 1797502687442
+    },
+    {
+      "title": "猫系少女粉裙镜前自拍",
+      "content": "猫系少女{ \"image_generation_prompt\": { \"subject\": { \"demographics\": { \"gender\": \"female\", \"age_group\": \"young adult\", \"skin_tone\": \"fair\" }, \"hair\": { \"color\": \"blonde\", \"length\": \"long\", \"style\": \"straight/wavy\", \"accessory\": \"white fluffy cat ears headband\" }, \"face\": { \"___IDENTITY_DIRECTIVE___\": \"⚠️ CRITICAL: Precisely replicate the facial anatomy, features, and likeness from the uploaded reference image. The specific expression and makeup details listed below must be applied to this exact facial identity.\", \"expression\": { \"mood\": \"playful\", \"mouth\": \"tongue sticking out, slight smile\", \"gaze\": \"looking up and to the left\" }, \"makeup\": { \"eyes\": \"light makeup with winged liner\", \"lips\": \"pink color\", \"cheeks\": \"rosy\", \"features\": \"defined nose based on reference image\" } }, \"wardrobe\": { \"upper_body\": { \"item\": \"corset\", \"material\": \"brocade\", \"color\": \"pink\", \"details\": [\"front lacing\", \"trim\"] }, \"lower_body\": { \"item\": \"mini skirt\", \"pattern\": \"gingham\", \"color\": \"pink\", \"details\": [\"ruffled layers\", \"white lace trim\"] }, \"leg_wear\": { \"item\": \"thigh-high socks\", \"color\": \"white\", \"details\": \"pink stripes at the top\" }, \"accessories\": { \"neck\": \"pink collar choker with small silver bell\", \"ears\": \"small stud earrings\", \"wrist\": \"delicate gold bracelet\" } }, \"pose\": { \"action\": \"taking mirror selfie\", \"hand_position\": \"holding phone in right hand\", \"posture\": \"standing\" } }, \"scene\": { \"environment\": { \"location\": \"modern apartment interior\", \"flooring\": \"grey wood plank\", \"walls\": \"grey tiled section\" }, \"lighting\": { \"source\": \"natural daylight\", \"direction\": \"from floor-to-ceiling windows\", \"quality\": \"bright\" }, \"background_elements\": { \"windows\": \"large floor-to-ceiling, showing bright daytime cityscape and sky\", \"furniture\": { \"left\": \"large brown teddy bear leaning against wall\", \"right\": [ \"white upholstered armchair\", \"wooden side table\", \"clear glass vase on shelf\" ] } }, \"foreground_elements\": { \"props\": \"green artificial ivy plant hanging\", \"overlays\": { \"text_content\": \"HIII\", \"text_color\": \"white\", \"position\": \"overlaying background near the chair\" } } }, \"technical_specifications\": { \"medium\": \"photography\", \"sub_genre\": \"mirror selfie\", \"device_prop\": \"white iPhone\", \"composition\": \"reflection showing subject and room context\", \"aspect_ratio\": \"2:3\", \"special_instruction\": \"Reference uploaded image for subject's facial identity\" } } }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "猫耳少女",
+        "粉色束身裙",
+        "镜前自拍"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797502739108lb02_1_mxrepy1wgwwrpp.jpg"
+        }
+      ],
+      "updatedAt": 1797502739108,
+      "id": "p1797502739108lb02",
+      "createdAt": 1797502739108
     }
   ],
   "tombstones": [
