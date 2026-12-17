@@ -6648,6 +6648,48 @@
       "updatedAt": 1797504584801,
       "id": "p1797504584801m169",
       "createdAt": 1797504584801
+    },
+    {
+      "title": "卡通版自己街头合影",
+      "content": "把你的图片上传，就可以生成和卡通版自己的合影！太可爱了！😁\nNano Banana prompt👇\n将此图片转换为64K数码单反分辨率的创意都市街头肖像。\n[主体]：照片中，一位**[从上传图片提取：年龄、性别、外貌特征]**（与上传图片中的人物相同）坐在静谧的城市街道路边。人物随意地坐在水泥人行道边缘，一只手托着下巴，姿态略显百无聊赖，若有所思。表情平静内敛，流露出静谧的沉思感。\n[装束]：身穿**[提取自图片或使用模板：浅酒红色宽松绞花针织衫，搭配深色牛仔裤和做旧皮靴]**。\n[卡通伴侣]：在他/她旁边的人行道上，坐着一个卡通版的自己（与上传的图片脸部特征一致）。卡通人物的穿着、打扮、姿势甚至表情都与真人一模一样。卡通风格线条简洁，色彩温暖，采用柔和的手绘动画风，与写实真人形成有趣对比。\n[技术与环境]：背景是纹理丰富的鹅卵石路面和柔和黄色的建筑立面。大地色系为主，柔和自然光。融合街头摄影与混合媒介艺术，Octane渲染器，虚幻引擎级画质。",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "卡通版自己",
+        "街头合影",
+        "手绘动画"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797504625997yi8o_1_mxrfudzijjyg7y.jpg"
+        }
+      ],
+      "updatedAt": 1797504625997,
+      "id": "p1797504625997yi8o",
+      "createdAt": 1797504625997
+    },
+    {
+      "title": "水下焦散白丝绸衬衫",
+      "content": "Under the Water 提示词可以现在可以直接用我的提示词填空器链接获取啦，更方便哦～ aipromptfill.com/#/share?share=… Prompt / 提示词： Creative Underwater Photography: Beauty of Caustics Subject: Use the character from the uploaded image as Female Character, strictly maintaining facial consistency. The character is wearing a White silk shirt, which appears semi-transparent due to being wet underwater. Action & Scene: The character is immersed in deep teal transparent underwater, relaxed, and looking up slightly towards the surface. Surrounded by many many small silver fish, creating a natural ecological flow. Lighting (Caustics): The core visual effect is strong Caustics: sunlight passing through the wavy water surface, casting undulating light patterns onto the character's face and clothes. Beams of light create a distinct Tyndall Effect, piercing through the water to enhance spatial depth. Atmosphere & Quality: - Aura: Dreamy, surreal, quiet, cinematic. - Quality: Photorealistic, 8K resolution, high detail, capturing every droplet and bubble. Specifications: - Ratio: 3:4 Vertical ———— 创意水下摄影：焦散之美 (Underwater Caustics) 主体设定: 使用附图中的人物，确保结果与人物一致性 人物穿着一件白色丝绸衬衫，由于在水下浸湿，衣物呈现出若隐若现的半透明质感。 动作与场景: 人物沉浸在深青色透明水下的透明水下，姿态舒展，微微抬头仰望上方。 身体周围环绕着许多许多银色小鱼，营造出自然的生态律动感。 光影艺术 (Caustics): 核心视觉效果为强烈的焦散光影（Caustics）：阳光穿过起伏的水面，在人物的面部和衣服上投射出波动的金色光纹。 光线在水中形成明显的丁达尔效应 (Tyndall Effect)，光柱从水面直插水底，增强空间深度。 氛围与画质: - 氛围: 梦幻、超现实、静谧、电影质感。 - 画质: 照片级真实，8K分辨率，极高细节，捕捉每一处水花和气泡。 规格: - 画幅: 3:4竖构图",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "水下焦散",
+        "白丝绸衬衫",
+        "银色小鱼"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975058297728qxs_1_mxrgk6tpll3iau.jpg"
+        }
+      ],
+      "updatedAt": 1797505829772,
+      "id": "p17975058297728qxs",
+      "createdAt": 1797505829772
     }
   ],
   "tombstones": [
