@@ -5614,6 +5614,27 @@
       "updatedAt": 1797472346819,
       "id": "p1797472346819do64",
       "createdAt": 1797472346819
+    },
+    {
+      "title": "破墙二次元白裙红黑海报",
+      "content": "Use the uploaded reference image as the exact character identity reference. Preserve her original facial features, bone structure, eye shape, nose, lips, makeup style, skin tone, hair color, hairstyle, glasses, body proportions, and overall temperament with extremely high fidelity. Do not redesign her face. Do not turn her into a different woman. Keep her recognizable as the same person, but render her as a highly detailed anime-style illustration. Vertical 3:4 poster composition. Ultra-detailed anime illustration, semi-realistic anime rendering, cinematic manga poster style, dramatic perspective, intense visual impact. The same young woman with long flowing black hair, wearing thin metal glasses, elegant white deep V-neck dress with high slit, black stockings, black high heels, and a black coat draped over her shoulders. She is breaking through a massive cracked manga wall, emerging from black-and-white manga panels into a colorful three-dimensional anime world. Her body is leaning forward dynamically, one hand reaching directly toward the viewer with strong foreshortening, fingers spread, palm close to the camera, creating powerful depth. The other arm extends backward for balance. Her long hair and dress are flying violently in the wind, with many detailed hair strands. Her expression is confident, sharp, seductive but elegant, eyes looking directly at the viewer, lips slightly parted, intense gaze, beautiful detailed anime eyes with glossy highlights, long eyelashes, refined nose and lips. Background: shattered black-and-white manga panels, broken paper fragments, ink splashes, speed lines, halftone dots, manga screentones, Japanese onomatopoeia text, speech bubbles, close-up manga portraits of the same woman in different expressions, dramatic comic frames collapsing and exploding outward. Strong contrast between monochrome manga background and colorful central character. Color palette: black, white, deep crimson red energy flames, ink black smoke, white dress, skin tones warm and luminous. Red glowing cracks and ink-like energy burst around her body, as if she is tearing through dimensions. Add floating manga pages, torn comic strips, broken frames, ink droplets, glowing red particles, dramatic debris flying toward viewer. Lighting: cinematic rim light, strong highlights on hair and dress, glossy skin shading, detailed fabric folds, realistic anime shading, high contrast, sharp focus, extremely detailed line art, intricate cross-hatching in background, clean central character rendering. Style keywords: masterpiece, best quality, ultra detailed, anime poster, manga breaking wall, fourth wall break, dynamic action pose, foreshortening hand, dramatic perspective, semi-realistic anime girl, beautiful detailed eyes, flowing hair, elegant dress, black stockings, high heels, glasses girl, cinematic composition, ink splash, red energy, black and white manga background, colorful character, high resolution, sharp lineart, professional illustration. Negative prompt: low quality, blurry, deformed hands, extra fingers, missing fingers, bad anatomy, distorted face, different person, ugly, messy composition, flat colors, simple background, watermark, signature, text errors, cropped head, cropped feet, duplicate body, extra limbs, poorly drawn eyes, asymmetrical eyes, plastic skin, 3D render, photorealistic, chibi, childlike, overly cute.",
+      "tool": "gpt",
+      "rating": 0,
+      "tags": [
+        "破墙而出",
+        "红黑漫画",
+        "白裙伸手"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17974724964510hep_1.jpg"
+        }
+      ],
+      "updatedAt": 1797472496451,
+      "id": "p17974724964510hep",
+      "createdAt": 1797472496451
     }
   ],
   "tombstones": [
@@ -5645,6 +5666,7 @@
     "p1797329463011ot6h",
     "p1797329156891v3kr",
     "p1797415532771k5go",
-    "p1797470384942ciwo"
+    "p1797470384942ciwo",
+    "p1797471771195q9rj"
   ]
 }
