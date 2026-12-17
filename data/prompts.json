@@ -6123,6 +6123,27 @@
       "updatedAt": 1797500441859,
       "id": "p1797500441859ofdq",
       "createdAt": 1797500441859
+    },
+    {
+      "title": "害羞恶魔角前景比耶",
+      "content": "Prompt part 1 Realistic character editing, strictly use the identity reference image as the identity reference: keep the exact same face, facial feature details and proportions, skin tone, hairstyle (color/bangs/length/volume), clothing (silhouette/material/layering), and accessories completely unchanged (no face swap, no additional person, no changes to hairstyle/clothing/accessories). [Task Goal] Inject a dynamic pose with a shy, girlish feeling, and use a single giant close-up peace sign hand gesture as the visual focal point; while preserving identity and outfit, only modify the pose, camera structure, cropping logic, front-back layering, and foreshortening, without adding props, and only add slight shy facial expression changes that match the pose. [Lens & Framing] Vertical composition 3:4, an almost full-body portrait crop, camera positioned slightly above the subject from the front, angled downward about 25–40 degrees, not a straight top-down vertical shot, distance from the foreground hand approximately 25–45 cm, with an 18–24mm wide-angle feel, and the near-large far-small perspective must be obvious; the subject as a whole occupies about 84%–92% of the frame height, the head is located in the upper-middle area of the frame, and the rear lower leg may approach the bottom edge, but it must not become a distant standing full-body shot. [Body Axis] The main body axis runs diagonally from lower left to upper right, with the spine forming a soft C-curve; the head tilts about 10–18 degrees toward the left side of the frame, and the chin is gently lowered about 5–10 degrees; the ribcage is in a relaxed 3/4 front view; the pelvis rotates about 15–25 degrees away from the camera; the right shoulder is slightly brought forward and sits higher than the left shoulder; the overall temperament should be a suspended, shy-girl dynamic freeze-frame, light, soft, and slightly bashful, rather than aggressive or athletic. [Upper-Limb Perspective] The foreground right arm extends about 70–90 degrees toward the camera relative to the torso, the right elbow bends about 95–110 degrees, and the right forearm directly enters the camera plane; the right hand forms a huge peace sign in front of the lens, with the index and middle fingers extended into a V shape, the ring finger and little finger folded inward, and the thumb assisting in holding the folded fingers, the palm at a slight diagonal angle to the lens, each hand must have exactly five fingers, joints clearly defined, with no fusion. The left upper arm is raised to the side of the head about 45–60 degrees, the left elbow bends about 70–90 degrees, and the left forearm remains near the plane of the face; the left hand stays in a small tucked hand pose against the face, positioned beside the cheek or temple, forming a compact inward-curled little claw / half-closed pose, with the fingers naturally bent inward, not a peace sign, and not a fully open palm, and it must be clearly smaller than the foreground right hand. [Lower-Limb Perspective] No clearly grounded supporting foot should appear; one thigh folds upward in front of the lower torso, with the knee bent about 70–100 degrees, while the other leg extends downward and drags backward; due to perspective, the lower body as a whole must be smaller than the torso and foreground hand, and the folded thigh may obscure about 10%–20% of the pelvis. [Depth / Occlusion] The depth-of-field hierarchy is: nearest foreground right-hand peace sign > right forearm > head and left hand > ribcage and torso > folded thigh and pelvis > rear lower leg/foot farthest away. The right forearm should obscure about 10%–20% of the head and upper torso; the smaller left hand should slightly press against the contour of the face edge about 5%–10%; clear front-back layering must be preserved, and all limbs must not be flattened into the same plane.",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "害羞比耶",
+        "前景大手",
+        "红恶魔角"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797500525569q6w9_1_mxrdei2r3hdj9u.jpg"
+        }
+      ],
+      "updatedAt": 1797500525569,
+      "id": "p1797500525569q6w9",
+      "createdAt": 1797500525569
     }
   ],
   "tombstones": [
