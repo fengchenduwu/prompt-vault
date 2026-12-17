@@ -6102,6 +6102,27 @@
       "updatedAt": 1797500382239,
       "id": "p1797500382239l5l5",
       "createdAt": 1797500382239
+    },
+    {
+      "title": "修女cosplay跪坐",
+      "content": "面部采用上传照片中心人物，保持面部要素一致 { \"subject\": { \"description\": \"Young woman in nun cosplay with ankle restraints sitting on floor.\", \"mirror_rules\": \"\", \"age\": \"18-24\", \"expression\": { \"eyes\": { \"look\": \"direct\", \"energy\": \"subdued\", \"direction\": \"at camera\" }, \"mouth\": { \"position\": \"closed\", \"energy\": \"pouting\" }, \"overall\": \"melancholic, waiting\" }, \"face\": { \"preserve_original\": true, \"makeup\": \"soft, natural\" }, \"hair\": { \"color\": \"black\", \"style\": \"long straight, bangs\", \"effect\": \"smooth\" }, \"body\": { \"frame\": \"slim\", \"waist\": \"narrow\", \"chest\": \"moderate\", \"legs\": \"slender, clad in tights\", \"skin\": { \"visible_areas\": \"face, arms, chest\", \"tone\": \"pale\", \"texture\": \"cool, powdery touch\", \"lighting_effect\": \"diffused physical rim light\" } }, \"pose\": { \"position\": \"sitting, knees apart\", \"base\": \"floor\", \"overall\": \"slightly asymmetrical, vulnerable\" }, \"clothing\": { \"top\": { \"type\": \"bodysuit, sheer veil\", \"color\": \"black, white\", \"details\": \"lace trim, cross collar\", \"effect\": \"form-fitting\" }, \"bottom\": { \"type\": \"pantyhose\", \"color\": \"black sheer\", \"details\": \"seamless\" } } }, \"accessories\": { \"headwear\": \"sheer black veil, white band\", \"jewelry\": \"\", \"device\": \"\", \"prop\": \"thick black ankle restraint strap, faint red arm tattoo\" }, \"photography\": { \"camera_style\": \"DSLR portrait, 35mm lens, f/2.8\", \"angle\": \"high angle looking down\", \"shot_type\": \"full body, slightly off-center\", \"aspect_ratio\": \"3:4\", \"texture\": \"sharp subject, soft background blur\", \"lighting\": \"soft overhead physical light, slight shadow casting\", \"depth_of_field\": \"shallow\" }, \"background\": { \"setting\": \"modern indoor\", \"wall_color\": \"white/glass\", \"elements\": [ \"gray tile floor\", \"glass railing\", \"stairs\" ], \"atmosphere\": \"sterile, quiet\", \"lighting\": \"ambient daylight\" }, \"the_vibe\": { \"energy\": \"submissive tension\", \"mood\": \"melancholic stillness\", \"aesthetic\": \"dark cosplay\", \"authenticity\": \"raw, unpolished moment\", \"intimacy\": \"intrusive gaze\", \"story\": \"waiting bound on the floor\", \"caption_energy\": \"captive\" }, \"constraints\": { \"must_keep\": [ \"ankle restraints\", \"nun veil\", \"cross collar\", \"black tights\" ], \"avoid\": [ \"standing\", \"smiling\", \"cluttered background\" ] }, \"negative_prompt\": [ \"ugly\", \"deformed\", \"mutated\", \"extra limbs\", \"bright colors\", \"cheerful\" ] }",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "修女cosplay",
+        "黑头纱",
+        "地板跪坐"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797500441859ofdq_1_mxrdcphfhwhfs5.jpg"
+        }
+      ],
+      "updatedAt": 1797500441859,
+      "id": "p1797500441859ofdq",
+      "createdAt": 1797500441859
     }
   ],
   "tombstones": [
