@@ -7005,6 +7005,27 @@
       "updatedAt": 1797515735524,
       "id": "p1797515735524rqvw",
       "createdAt": 1797515735524
+    },
+    {
+      "title": "破框虚幻现实漫画",
+      "content": "Prompt：In the ultra-realistic 8K scene,the person in the photo walked out and broke the panel frame of a giant open chinese version of the comic book called\"｛虚幻现实}\"lying on the floor of the aesthetic bedroom.The comic page depicts a surreal4-panel chinese version of the black-and-white comic,with screen tone,bold ink lines and authentic Japanese layout(read from right to left).According to the content and character design in\"{虚幻现实}\",it features a comic version with the same person trapped in it,wearing,styling",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "破框而出",
+        "虚幻现实",
+        "黑白漫画"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797515820029x0mp_1_mxrmibctrgkn7e.jpg"
+        }
+      ],
+      "updatedAt": 1797515820029,
+      "id": "p1797515820029x0mp",
+      "createdAt": 1797515820029
     }
   ],
   "tombstones": [
