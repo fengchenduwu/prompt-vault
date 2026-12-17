@@ -5388,6 +5388,48 @@
       "updatedAt": 1797496025586,
       "id": "p1797496025586rtie",
       "createdAt": 1797496025586
+    },
+    {
+      "title": "天台粉靴",
+      "content": "{\"portrait_prompt\":{\"subject\":{\"description\":\"Based on <User Portrait>, an adult woman with clean delicate makeup, calm slightly pouty expression, direct gaze, soft fashion portrait presence, natural skin texture.\",\"pose\":\"sitting on the top edge of a very high concrete rooftop parapet, body placed in the lower-right area of the frame, one knee raised and one leg extended downward, pastel pink boots visible, relaxed hand supporting the body on the ledge\"},\"attire\":{\"type\":\"clean white camisole T-shirt styling\",\"details\":[\"simple fitted white spaghetti-strap camisole tee, clean ribbed cotton texture, no logo, no pattern\",\"light blue denim mini skirt with simple belt\",\"pastel pink knee-high platform boots with block heels, clearly visible\",\"minimal pearl necklace and bracelet\"],\"color\":\"white top, light blue denim, pastel pink boots\"},\"composition\":{\"shot_type\":\"low-angle seated full-body rooftop fashion portrait\",\"focal_length\":\"28mm to 35mm full-frame look\",\"aperture\":\"f/2.8 to f/4\",\"camera_angle\":\"strong low angle upward shot\",\"camera_height\":\"far below the rooftop ledge, looking up from street-level or lower ledge height\",\"framing\":\"vertical 3:4 frame. The subject is positioned in the lower-right quadrant, sitting high above the viewer on a dark concrete parapet. No rooftop floor is visible. The bottom of the image shows the dark underside or vertical face of the concrete structure, not a walkable ground surface. The sky occupies most of the frame, with a dramatic sunset gradient behind the subject. A tall utility pole or antenna rises on the left side as a vertical urban element. The boots remain visible but the figure still feels elevated and high above the camera.\",\"aspect_ratio\":\"3:4 vertical\"},\"lighting\":{\"type\":\"sunset sky backlight with soft frontal fill\",\"direction\":\"warm orange sunset glow from behind and left, gentle fill on face and white top\",\"mood\":\"high rooftop, airy sunset, clean sweet-cool editorial\"},\"environment\":{\"setting\":\"high urban rooftop edge at sunset\",\"background\":\"huge orange-lavender sunset sky, distant low city silhouettes, tall gray utility pole on the left\",\"atmosphere\":\"open high-altitude rooftop feeling, no visible floor, dramatic upward perspective\"},\"color_palette\":{\"film_simulation\":\"Fujifilm Nostalgic Negative inspired color grading\",\"style\":\"golden sunset highlights, lavender-gray dusk shadows, clean white clothing contrast, soft romantic film finish\"},\"technical_tags\":[\"photorealistic\",\"editorial fashion photography\",\"strong low-angle perspective\",\"high rooftop ledge\",\"no visible ground\",\"dramatic sunset sky\",\"sharp face focus\",\"natural skin texture\",\"subtle film grain\"],\"negative_prompt\":\"visible rooftop floor, standing on ground, sitting on flat roof floor, centered subject, eye-level camera, high-angle shot, ordinary rooftop walkway, camera too close, upper-body-only crop, missing boots, cropped boots, feet out of frame, subject too large in center, flat perspective, generic city portrait, busy floral top, pink gingham camisole, broken anatomy, distorted legs, plastic skin, over-smoothed face, over-saturated sunset, harsh HDR, inconsistent lighting direction\"}}",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "天台日落",
+        "粉色长靴",
+        "低角度时尚"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17974960623336m9s_1_mxraqu7xfneemu.jpg"
+        }
+      ],
+      "updatedAt": 1797496062333,
+      "id": "p17974960623336m9s",
+      "createdAt": 1797496062333
+    },
+    {
+      "title": "暖光亲密自拍特写",
+      "content": "{\"portrait_prompt\":{\"subject\":{\"description\":\"Based on <User Portrait>, an intimate close-up handheld selfie of a young woman leaning slightly toward the camera, direct eye contact, soft confident smile, natural relaxed face, subtle cheek warmth, wind-swept dark hair moving across the left side of the frame\",\"features\":{\"hair\":\"dark voluminous hair, slightly messy and wind-blown, soft flyaway strands, glossy highlights\",\"eyes\":\"bright eyes looking directly into the lens, catchlights visible, slightly softened by low-light grain\",\"expression\":\"gentle closed-mouth smile, playful and calm, not exaggerated\"},\"pose\":\"head slightly tilted, shoulders angled, face close to the camera, candid selfie posture\"},\"attire\":{\"type\":\"Based on user-uploaded clothing reference\",\"details\":[\"loose white collared shirt\",\"open neckline\",\"soft folded collar\",\"large gold hoop earring visible on one side\"],\"color\":\"white shirt with warm amber reflections\"},\"composition\":{\"shot_type\":\"Close-up selfie portrait\",\"focal_length\":\"24-28mm smartphone wide-angle tendency\",\"aperture\":\"wide aperture look, shallow but phone-like depth of field\",\"camera_angle\":\"slightly high eye-level handheld angle\",\"camera_height\":\"just above face level\",\"framing\":\"tight vertical crop, face placed on the right half of the frame, hair and shoulder filling the left side, top hair slightly cropped, imperfect candid framing\",\"aspect_ratio\":\"3:4 vertical\"},\"lighting\":{\"type\":\"mixed low-light indoor lighting with soft direct-flash feeling\",\"direction\":\"cooler light from front-left hitting the hair, cheek and white shirt, warm practical amber light glowing from lower right and background\",\"mood\":\"warm, intimate, spontaneous, slightly nostalgic\"},\"color_palette\":{\"film_simulation\":\"Kodak Gold 200 film simulation with disposable camera influence\",\"style\":\"warm golden tones, cool flash highlights, deep brown shadows, old phone selfie filter\",\"tones\":[\"warm amber background\",\"creamy skin tones\",\"deep black hair\",\"soft white shirt\",\"muted brown shadows\"],\"grade_notes\":[\"highlight roll-off: slightly blooming and soft, especially on cheek, shirt and hair\",\"shadow tint: warm brown-black shadows with mild color noise\",\"contrast curve: medium contrast with crushed low-light blacks\",\"grain: visible fine digital noise plus film-like grain across skin and background\",\"filter: mild beauty smoothing without losing pores completely, low-resolution compression texture\"]},\"environment\":{\"setting\":\"dim indoor night environment\",\"background\":\"dark warm wooden or brown interior, blurred and indistinct, no clear location details\",\"atmosphere\":\"low-light candid moment with subtle motion blur, warm practical glow, intimate social-media selfie feeling\"},\"mood\":\"playful, soft, confident, candid, nostalgic\",\"technical_tags\":[\"photorealistic\",\"handheld smartphone selfie\",\"low light\",\"visible grain\",\"slight motion blur\",\"soft focus\",\"compressed old-phone texture\",\"subtle halation\",\"natural skin texture\"],\"character_reference\":\"Based on user-uploaded character reference\",\"clothing_reference\":\"Based on user-uploaded clothing reference\",\"negative_prompt\":\"watermark, logo, text, extra fingers, broken anatomy, distorted eyes, asymmetrical pupils, plastic skin, over-smoothed beauty retouching, overly sharp studio portrait, clean commercial lighting, HDR look, random bokeh, exaggerated smile, harsh face distortion, messy artifacts on face, duplicated earrings, unnatural hair clumps, overexposed skin, green or magenta color cast\"}}",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "暖光自拍",
+        "白衬衫",
+        "胶片颗粒"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797496399869weew_1_mxray2nxx03uop.jpg"
+        }
+      ],
+      "updatedAt": 1797496399869,
+      "id": "p1797496399869weew",
+      "createdAt": 1797496399869
     }
   ],
   "tombstones": [
