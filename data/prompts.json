@@ -6942,6 +6942,27 @@
       "updatedAt": 1797514809056,
       "id": "p1797514809056x2z9",
       "createdAt": 1797514809056
+    },
+    {
+      "title": "圣诞双格拉炮克隆",
+      "content": "(2-panel vertical split,twin concept,studio photography).Two panels side-by-side showing the specific character interacting with the frame edge(as if looking at herself).[CRITICAL:Keep the face identical to the source image in both panels].Left Panel:Wearing a green sweater and Santa hat,holding a Christmas cracker ready to pull,leaning right.Right Panel:Wearing a red sweater,holding the other end of the Christmas cracker,leaning left.Surrounded by Christmas lights.Props:Wrapped gifts and a snowman doll at their feet.Background:Yellow or teal bright studio background.Lighting:Flat,bright,shadowless lighting.Style:Fun,creative,\"cloning\"effect,playful narrative.aspect_ratio:16:9",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "圣诞双格",
+        "克隆分身",
+        "拉炮"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p179751488425622z9_1_mxrly9b4x7q6ai.jpg"
+        }
+      ],
+      "updatedAt": 1797514884256,
+      "id": "p179751488425622z9",
+      "createdAt": 1797514884256
     }
   ],
   "tombstones": [
