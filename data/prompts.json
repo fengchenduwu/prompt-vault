@@ -5493,6 +5493,27 @@
       "updatedAt": 1797496627641,
       "id": "p17974966276417mc5",
       "createdAt": 1797496627641
+    },
+    {
+      "title": "宋代温婉汉服",
+      "content": "Use the exact same face from reference image (very important: keep identical identity, facial features, eyes, nose, lips, face shape, no modification) Chinese ancient Song Dynasty gentle lady, soft and elegant temperament, delicate and pure wearing hanfu: pale green outer robe with light pink inner layer, translucent silk fabric, flowing long sleeves, soft folds, minimal and refined hairstyle: natural long black hair, low bun with loose strands framing the face, simple jade hairpin, subtle pearl accessories makeup: clean nude makeup, soft blush under eyes, natural pink lips, no heavy makeup, no strong contour pose: sitting slightly sideways, gentle posture, hands relaxed, calm expression, soft gaze toward camera scene: Jiangnan garden, white wall, bamboo shadows, stone path, small pond, light morning mist, soft diffused sunlight lighting: soft studio + natural mixed light, airy, glowing skin, no harsh shadows style: xiaohongshu aesthetic, Korean studio photography, pastel tones, cinematic, dreamy, ultra soft focus, high-end portrait depth of field, bokeh, elegant composition, 85mm lens look ultra detailed skin texture, 8k, realistic, soft glow",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "宋代汉服",
+        "江南园林",
+        "温婉肖像"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797496687137kt7e_1_mxrb48bl57r3j0.jpg"
+        }
+      ],
+      "updatedAt": 1797496687137,
+      "id": "p1797496687137kt7e",
+      "createdAt": 1797496687137
     }
   ],
   "tombstones": [
