@@ -7110,6 +7110,27 @@
       "updatedAt": 1797516734080,
       "id": "p1797516734080wd2o",
       "createdAt": 1797516734080
+    },
+    {
+      "title": "手绘时尚概念拆解",
+      "content": "Prompt: A fashion-style concept breakdown sheet in hand-drawn illustration style. Center: full-body view of a stylish, confident female character with a slightly sexy vibe (not explicit), in a dynamic yet natural pose. Surrounding: structured layout of her key components: • Clothing layering – show outerwear, innerwear, tights (lace, sheer textures), shapewear with detailed pattern zoom-ins. • Expression sheet – 3-4 facial expressions (neutral, shy, surprised, focused). • Close-up zooms – textures of fabric folds, skin details, hand gestures. • Lifestyle & accessories – open handbag with daily items: lipstick, perfume, mirror compact, hand cream, diary, supplements. • Material annotations – handwritten-style notes beside each item (e.g., “soft lace,” “matte leather,” “shade #520”). Background: soft beige or parchment paper texture to evoke a design sketchbook. Lighting: clean, soft shadows to unify the scene. Output: high-quality 2D illustration in 4K, balanced between sensuality and fashion editorial. Language: labels in Chinese + English.",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "手绘拆解",
+        "时尚概念",
+        "表情表"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p17975168193681z6n_1_mxrn3qg8221de2.jpg"
+        }
+      ],
+      "updatedAt": 1797516819368,
+      "id": "p17975168193681z6n",
+      "createdAt": 1797516819368
     }
   ],
   "tombstones": [
