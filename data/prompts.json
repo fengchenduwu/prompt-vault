@@ -6081,6 +6081,27 @@
       "updatedAt": 1797500306789,
       "id": "p1797500306789afdi",
       "createdAt": 1797500306789
+    },
+    {
+      "title": "黑椅红高跟棚拍",
+      "content": "Based on <User Portrait>, create a clean high-end studio editorial portrait of an elegant adult woman seated on a modern black chair, facing the camera with a warm gentle smile and a calm confident expression. Long soft wavy ash-brown hair, refined beauty makeup, minimal silver jewelry, charcoal gray pinstripe blazer styled as a dress, glossy deep red pointed-toe high heels. She is seated with one leg folded across the chair and the other leg raised vertically in front, one hand resting around the shin, the other hand relaxed near the chair edge, upright posture, elongated body line. Medium-full seated portrait, tighter framing, 50-70mm lens, camera slightly closer to the subject, eye-level angle, chest-level camera height, subject filling most of the frame, crop closer around the chair, keep the raised leg as the main foreground line, clean centered composition, minimal negative space. Soft controlled studio beauty lighting with frontal soft key and gentle fill. Plain light gray seamless backdrop. Fujifilm PRO Neg Hi inspired color grading, soft neutral skin tones, cool light gray background, deep charcoal fabric, rich oxblood red shoe accents, polished commercial editorial finish, minimal grain, photorealistic. Negative prompt: stiff expression, exaggerated grin, visible teeth overload, awkward smile, extra fingers, broken anatomy, distorted legs, warped chair, asymmetrical face, plastic skin, heavy HDR, messy backdrop, random props, inaccurate heels, duplicated jewelry, poor tailoring.",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "黑椅棚拍",
+        "红高跟",
+        "条纹西装裙"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797500382239l5l5_1_mxrdbfhb092104.jpg"
+        }
+      ],
+      "updatedAt": 1797500382239,
+      "id": "p1797500382239l5l5",
+      "createdAt": 1797500382239
     }
   ],
   "tombstones": [
