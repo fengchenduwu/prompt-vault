@@ -6060,6 +6060,27 @@
       "updatedAt": 1797500240501,
       "id": "p17975002405012a5b",
       "createdAt": 1797500240501
+    },
+    {
+      "title": "红三角梅花墙",
+      "content": "{\"portrait_prompt\":{\"full_prompt\":\"Based on<User Portrait>,preserve the uploaded facial identity and follow the user-uploaded pose reference exactly for the arm extension,shoulder angle,head tilt,hand placement,and overall body rhythm.Create a romantic floral portrait of an adult woman visually embedded inside a dense wall of vivid red bougainvillea blossoms.Keep the subject tightly wrapped by the flowers,with bright crimson and magenta petals filling almost the entire frame and only minimal dark green foliage visible underneath.Style the subject in a soft pale blush off-shoulder ruffled chiffon dress with delicate layered jewelry,maintaining a dreamy feminine contrast against the saturated red flowers.Shoot this as a vertical3:4medium close portrait from a clear high-angle viewpoint,with the camera held above the subject and tilted downward around20to35degrees,so the subject looks slightly upward toward the lens.Keep the face and upper torso as the visual focus,with one arm extending upward into the flower wall and the other arm bent more softly near the chest or shoulder according to the uploaded pose reference.Use soft frontal fill or gentle direct fill light to keep the skin luminous and the flowers vivid,while preserving some darker shadow pockets inside the flower wall for depth.Fujifilm ASTIA inspired color grading,soft flattering skin tones,vivid crimson and magenta reds,creamy pale fabric tones,subtle fine grain,realistic skin texture,realistic flower detail,photorealistic romantic editorial finish.\",\"subject\":{\"description\":\"Based on<User Portrait>,preserve the uploaded identity in a dreamy romantic floral portrait with a soft but confident presence.\",\"features\":{\"hair\":\"Follow the uploaded portrait identity;keep the hair soft,natural,and elegant,with face-framing strands if suitable.\",\"eyes\":\"Soft upward-looking gaze toward the camera because of the high-angle viewpoint.\",\"expression\":\"Dreamy,delicate,slightly wistful,softly parted lips.\"},\"pose\":\"Based on user-uploaded pose reference,preserving the feeling of one arm reaching upward into the flowers and the other arm resting more softly near the upper body.\"},\"attire\":{\"type\":\"Soft romantic floral editorial styling\",\"details\":[\"pale blush off-shoulder chiffon dress\",\"ruffled neckline or layered soft fabric\",\"light delicate layered jewelry\",\"feminine airy silhouette\"],\"color\":\"Pale blush pink,soft ivory,and light neutral metallic accents\"},\"composition\":{\"shot_type\":\"Medium close-up\",\"focal_length\":\"50mm equivalent\",\"aperture\":\"f/3.5to f/5\",\"camera_angle\":\"high angle\",\"camera_height\":\"above head\",\"framing\":\"Tight vertical composition,face and upper torso dominant,one arm extending into the upper frame,flower wall densely surrounding the subject on all sides,very little empty background.\",\"aspect_ratio\":\"3:4\"},\"lighting\":{\"type\":\"Soft frontal fill or gentle direct fill light\",\"direction\":\"Light coming from the camera side and slightly above,keeping the face bright while allowing deeper shadows inside the flower wall.\",\"mood\":\"Lush,intimate,romantic,vivid.\"},\"color_palette\":{\"film_simulation\":\"Fujifilm ASTIA inspired color grading\",\"style\":\"Romantic floral editorial portrait\",\"tones\":[\"vivid crimson red\",\"magenta-pink petals\",\"soft creamy skin\",\"pale blush fabric\",\"subtle dark green foliage\"],\"grade_notes\":[\"highlight roll-off:bright but soft on skin and petals\",\"shadow tint:neutral to slightly warm shadows inside the flower wall\",\"contrast curve:moderate editorial contrast with vivid floral separation\",\"grain:subtle fine grain\"]},\"environment\":{\"setting\":\"A dense bougainvillea flower wall or garden corner packed tightly with red blossoms.\",\"background\":\"Almost entirely filled with layered bougainvillea petals and a little dark foliage,with no obvious empty garden space.\",\"atmosphere\":\"Immersive,romantic,saturated,dreamy.\"},\"mood\":\"Dreamy,feminine,lush,intimate,slightly sensual.\",\"technical_tags\":[\"photorealistic\",\"editorial floral portrait\",\"medium close-up portrait\",\"high-angle camera view\",\"realistic skin texture\",\"realistic flower detail\",\"high detail\"],\"character_reference\":\"Based on user-uploaded character reference\",\"clothing_reference\":\"Not required for this version;match the pale blush off-shoulder ruffled dress from the reference image unless replaced by the user.\",\"pose_reference\":\"Based on user-uploaded pose reference\",\"negative_prompt\":\"eye-level shot,low-angle shot,camera below subject,wide garden shot,sparse flowers,too much empty background,weak color saturation,flat frontal composition,messy branches blocking the face,broken arms,extra fingers,warped hands,plastic skin,over-retouched beauty skin,pose different from uploaded pose reference,casual standing pose,low-detail flowers,muddy reds,random bokeh,cluttered background\"}}",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "红三角梅",
+        "花墙",
+        "露肩雪纺裙"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797500306789afdi_1_mxrd9t9icjeaza.jpg"
+        }
+      ],
+      "updatedAt": 1797500306789,
+      "id": "p1797500306789afdi",
+      "createdAt": 1797500306789
     }
   ],
   "tombstones": [
