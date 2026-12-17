@@ -249,8 +249,7 @@ function b64e(s){
   }
   return btoa(bin);
 }
-function b64d(b){ const bin = atob((b||'').replace(/
-/g,'')); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); }
+function b64d(b){ const bin = atob((b||'').split(String.fromCharCode(10)).join('')); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); }
 function ghHeaders(){ return { 'Authorization': 'Bearer ' + sync.token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }; }
 function encPath(p){ return p.split('/').map(encodeURIComponent).join('/'); }
 
