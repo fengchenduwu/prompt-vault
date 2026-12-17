@@ -6018,6 +6018,27 @@
       "updatedAt": 1797499611345,
       "id": "p1797499611345qp7g",
       "createdAt": 1797499611345
+    },
+    {
+      "title": "4表情变换拼贴",
+      "content": "4表情变换\"2x2 collage. Keep subject and outfit the same. Slightly modify pose and facial expression. Frame 1: shy. Frame 2: seductive lip bite. Frame 3: confident. Frame 4: longing face with tongue out.\"",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "4表情",
+        "2x2拼贴",
+        "表情变换"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797499706046kgax_1_mxrcwxq6f7ggla.jpg"
+        }
+      ],
+      "updatedAt": 1797499706046,
+      "id": "p1797499706046kgax",
+      "createdAt": 1797499706046
     }
   ],
   "tombstones": [
