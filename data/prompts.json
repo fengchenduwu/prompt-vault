@@ -6690,6 +6690,27 @@
       "updatedAt": 1797505829772,
       "id": "p17975058297728qxs",
       "createdAt": 1797505829772
+    },
+    {
+      "title": "艺术生写生铅笔素描",
+      "content": "艺术生写生，希望帮到你！ Prompt： ｛perfect composition, impeccable attention to detail, highest quality, rich detail, sharp focus, 8K/4K resolution, clear edges, exquisite details, perfect composition, depth of field, cinematic lighting, vibrant colors, award-winning style, professional level, perfect depiction. Create an extremely detailed, hyper-realistic 3D graphite pencil sketch depicting the face of a Chinese idol girl, drawn on textured white notebook paper with clear paper quality, delicate details, and subtle imperfections. The facial sketch should be perfectly identical to the reference photo displayed on an iPhone placed next to the notebook. The iPhone screen clearly displays the artist's original portrait photograph with natural reflections and soft sunlight reflections on the glass. The watermark is mandatory and must not be omitted, modified, adjusted, rotated, hidden, stylized, or replaced under any circumstances. The generator must prioritize the readability and boldness of the \"FR\" text over all other visual elements. The watermark is essential: the final image must contain the watermark in the lower left corner. This watermark must be a white square with a fixed size of 10x10 pixels. Within this square, the Gothic handwritten font \"94vanAI\" must appear. The Gothic handwritten \"94vanAI\" text must be: - Fully readable - Bold Arial font - Solid black (#000000) - Centered - Sharp, clean, and unadorned - No blurring, distortion, or pixelation. The white square must be: - Completely opaque - Clean and sharp edges - Unblurred, opaque, and textureless. This watermark is mandatory and cannot be omitted; it must not be modified, adjusted, rotated, hidden, stylized, or replaced under any circumstances. The generator must prioritize the readability and coarseness of the \"94vanAI\" text over all other visual elements.｝",
+      "tool": "gemini",
+      "rating": 0,
+      "tags": [
+        "艺术生写生",
+        "铅笔素描",
+        "iPhone参考"
+      ],
+      "notes": "",
+      "images": [
+        {
+          "label": "成果预览图",
+          "path": "data/images/p1797505905034077e_1_mxrglswbpxuw6q.jpg"
+        }
+      ],
+      "updatedAt": 1797505905034,
+      "id": "p1797505905034077e",
+      "createdAt": 1797505905034
     }
   ],
   "tombstones": [
