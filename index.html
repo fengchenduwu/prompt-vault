@@ -212,8 +212,8 @@ const KEY = 'prompt_vault_v1';
 const SYNC_KEY = 'prompt_vault_sync';
 const TOMB_KEY = 'prompt_vault_tomb';
 let prompts = load();
-let tombstones = loadTomb(); prompts = prompts.filter(p => !tombstones.includes(p.id));
-let sync = loadSync();
+let tombstones = loadTomb(); prompts = prompts.filter(p => validId(p.id) && !tombstones.includes(p.id));
+let sync = loadSync(); let syncQueue = Promise.resolve(), persistQueued = null, manualQueued = null; function enqueueSync(fn) { const run = syncQueue.then(fn, fn); syncQueue = run.catch(() => {}); return run; }
 let editId = null, detailId = null, currentImg = '', currentRate = 0, currentImages = [];
 
 function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } }
@@ -233,7 +233,7 @@ function saveLocal() {
 function saveSyncCfg() { localStorage.setItem(SYNC_KEY, JSON.stringify(sync)); }
 
 function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove('show'), 1600); }
-function escapeHtml(s){ return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function validId(id) { return /^[A-Za-z0-9_-]+$/.test(id || ''); } function safeId(id) { return validId(id) ? id : ''; } function escapeHtml(s){ return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function getImages(p){ if(Array.isArray(p.images)&&p.images.length) return p.images; if(p.image) return [{label:'成果预览图',data:p.image}]; return []; }
 function imgSrc(it){ return it.path ? it.path : it.data; }   // A+：优先独立文件路径，兼容旧 base64
 
@@ -261,21 +261,21 @@ async function getRemoteFile() {
   if (!res.ok) throw new Error('HTTP ' + res.status);
   const j = await res.json();
   let data = null;
-  // Contents API 对 >1MB 文件不返回 content（encoding=none）：改走 raw 静态地址读，避免误判为空
+  // Contents API 对 >1MB 文件不返回 content（encoding=none）：改走 Git Blobs API 按 sha 读取
   if (j.content && j.encoding === 'base64') {
     try { data = JSON.parse(b64d(j.content)); } catch(e) {}
   }
   if (!data) {
-    // 同源静态地址优先：相对当前页面解析，自定义域名根与 github.io 子路径均正确，
-    // 且避开旧 github.io 地址 301→http 触发的浏览器混合内容拦截；兜底 raw
+    // 按文件 blob sha 读取，与上方 sha 对应同一版本，避免静态缓存滞后
+    // 读取或解析失败抛 REMOTE_READ_FAILED，上层中止推送
     try {
-      const staticUrl = new URL(sync.path.replace(/^\//,''), location.href).href;
-      let rr = await fetch(staticUrl, { cache: 'no-store' });
-      if (!rr.ok) rr = await fetch(`https://raw.githubusercontent.com/${sync.owner}/${sync.repo}/${sync.branch}/${sync.path}`, { cache: 'no-store' });
-      if (rr.ok) { try { data = await rr.json(); } catch(e) {} }
+      const br = await fetch(`${API}/repos/${sync.owner}/${sync.repo}/git/blobs/${j.sha}`, { headers: ghHeaders() });
+      if (!br.ok) throw new Error('REMOTE_READ_FAILED'); const bj = await br.json();
+      if (bj.content && bj.encoding === 'base64') data = JSON.parse(b64d(bj.content));
+      // 读取失败由下方统一抛错，中止推送，避免覆盖远端
     } catch(e) {}
   }
-  if (!data) data = { prompts: [], tombstones: [] };
+  if (!data || !Array.isArray(data.prompts)) throw new Error('REMOTE_READ_FAILED'); if (!Array.isArray(data.tombstones)) data.tombstones = [];
   return { sha: j.sha, data: data };
 }
 async function commitRemote(payload, sha) {
@@ -289,7 +289,7 @@ async function commitRemote(payload, sha) {
 }
 function mergePrompts(a, b) {
   const m = new Map();
-  [...a, ...b].forEach(p => { const ex = m.get(p.id); if (!ex || (p.updatedAt||0) > (ex.updatedAt||0)) m.set(p.id, p); });
+  [...a, ...b].filter(p => p && validId(p.id)).forEach(p => { const ex = m.get(p.id); if (!ex || (p.updatedAt||0) > (ex.updatedAt||0)) m.set(p.id, p); });
   return [...m.values()];
 }
 function union(a, b){ return [...new Set([...(a||[]), ...(b||[])])]; }
@@ -318,7 +318,7 @@ function setPill(state, text) {
   const p = document.getElementById('syncPill');
   p.className = 'pill ' + state; p.textContent = text; p.onclick = openSync;
 }
-async function persist() {
+function persist() { saveLocal(); if (persistQueued) return persistQueued; persistQueued = enqueueSync(async () => { persistQueued = null; await persistInner(); }); return persistQueued; } async function persistInner() {
   const localOk = saveLocal();
   if (sync.enabled) {
     setPill('sync', '同步中…');
@@ -328,7 +328,7 @@ async function persist() {
     setPill('err', '存储已满');
   }
 }
-async function manualSync() {
+function manualSync() { if (manualQueued) return manualQueued; manualQueued = enqueueSync(async () => { manualQueued = null; await manualSyncInner(); }); return manualQueued; } async function manualSyncInner() {
   if (!sync.enabled) { toast('请先启用同步'); openSync(); return; }
   setPill('sync', '同步中…');
   try { await pullSync(); await pushSync(); setPill('ok', '已同步 ✓'); refreshStats(); applyFilter(); toast('已双向同步 ✓'); }
@@ -364,7 +364,7 @@ function render(list) {
   if (!list.length) { grid.innerHTML=''; empty.style.display='block'; empty.querySelector('div:nth-child(2)').textContent = prompts.length ? '没有匹配的结果' : '还没有收藏任何提示词'; return; }
   empty.style.display='none';
   grid.innerHTML = list.map(p => `
-    <div class="card" onclick="openDetail('${p.id}')">
+    <div class="card" onclick="openDetail('${safeId(p.id)}')">
       ${getImages(p)[0] ? `<img src="${escapeHtml(imgSrc(getImages(p)[0]))}" alt="" />` : '<div class="thumb">无预览图</div>'}
       <div class="body">
         <span class="tool">${escapeHtml(p.tool || '未分类')}</span>
@@ -422,8 +422,8 @@ function handleImg(e){
 async function uploadImageFile(dataUrl, pid, n){
   if(!sync.enabled){ return null; }
   const m = dataUrl.match(/^data:image\/(\w+);base64,(.*)$/s); if(!m) return null;
-  const ext = (m[1]==='jpeg'||m[1]==='jpg') ? 'jpg' : m[1];
-  const path = 'data/images/' + pid + '_' + n + '.' + ext;
+  const ext=['jpg','png','gif','webp'].includes(m[1])?m[1]:(m[1]==='jpeg'?'jpg':'png');
+  const path = 'data/images/' + safeId(pid) + '_' + n + '_' + Date.now().toString(36) + Math.random().toString(36).slice(2,8) + '.' + ext;
   const url = API + '/repos/' + sync.owner + '/' + sync.repo + '/contents/' + encPath(path);
   const body = { message:'add image ' + pid, content:m[2], branch:sync.branch };
   try{
@@ -507,7 +507,7 @@ function importJSON(e){
   reader.onload=()=>{ try{
     const data=JSON.parse(reader.result);
     if(!Array.isArray(data)) throw 0;
-    const mapped=data.map(p=>({ id:p.id||'p'+Date.now()+Math.random().toString(36).slice(2,6), title:p.title||'', content:p.content||'', tool:p.tool||'其他', rating:p.rating||0, tags:p.tags||[], notes:p.notes||'', images:p.images||(p.image?[{label:'成果预览图',data:p.image}]:[]), image:p.image||'', createdAt:p.createdAt||Date.now(), updatedAt:p.updatedAt||Date.now() }));
+    const mapped=data.map(p=>({ id:validId(p.id)?p.id:'p'+Date.now()+Math.random().toString(36).slice(2,6), title:p.title||'', content:p.content||'', tool:p.tool||'其他', rating:p.rating||0, tags:p.tags||[], notes:p.notes||'', images:p.images||(p.image?[{label:'成果预览图',data:p.image}]:[]), image:p.image||'', createdAt:p.createdAt||Date.now(), updatedAt:p.updatedAt||Date.now() }));
     const fresh=mapped.filter(p=>!tombstones.includes(p.id)); prompts=mergePrompts(prompts,fresh); persist().then(()=>{ refreshStats(); applyFilter(); toast(`已导入 ${fresh.length} 条`); });
   }catch{ toast('导入失败：文件格式不正确'); } };
   reader.readAsText(file); e.target.value='';
@@ -558,13 +558,13 @@ function disableSync(){
 /* ---------- 仓库静态文件兜底（无需 Token，任何浏览器都能看到） ---------- */
 async function loadStaticFallback() {
   try {
-    const res = await fetch('data/prompts.json', { cache: 'no-cache' });
+    const res=await fetch((sync.path||'data/prompts.json').replace(/^\//,''),{cache:'no-cache'});
     if (!res.ok) return null;
     const j = await res.json();
     const data = Array.isArray(j) ? { prompts: j, tombstones: [] } : (j || { prompts: [], tombstones: [] });
     let list = Array.isArray(data.prompts) ? data.prompts : [];
     const tomb = Array.isArray(data.tombstones) ? data.tombstones : [];
-    if (tomb.length) list = list.filter(p => !tomb.includes(p.id));
+    list=list.filter(p=>validId(p.id)&&!tomb.includes(p.id)&&!tombstones.includes(p.id));
     return list;
   } catch (e) { return null; }
 }
