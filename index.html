@@ -95,7 +95,7 @@
       <div>共 <b id="statTotal">0</b> 条</div>
       <div>工具 <b id="statTools">0</b> 种</div>
       <div>标签 <b id="statTags">0</b> 个</div>
-      <span id="syncPill" class="pill off" onclick="openSync()">未同步</span>
+      <span id="syncPill" class="pill off" tabindex="0" role="button" aria-label="同步设置" onclick="openSync()" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSync()}">未同步</span>
     </div>
   </div>
 </header>
@@ -108,10 +108,10 @@
   <div class="toolbar">
     <div class="search">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
-      <input id="search" placeholder="搜索标题、提示词内容、标签…" oninput="applyFilter()" /><button id="clearSearch" title="清空搜索" style="display:none;margin-left:6px;padding:4px 9px" onclick="document.getElementById('search').value='';applyFilter()">✕</button>
+      <input id="search" autocomplete="off" aria-label="搜索" placeholder="搜索标题、提示词内容、标签…" oninput="debounceFilter()" /><button id="clearSearch" title="清空搜索" style="display:none;margin-left:6px;padding:4px 9px" onclick="document.getElementById('search').value='';applyFilter()">✕</button>
     </div>
-    <select id="filterTool" onchange="applyFilter()"><option value="">全部工具</option></select>
-    <select id="sortBy" onchange="applyFilter()">
+    <select id="filterTool" aria-label="工具筛选" onchange="applyFilter()"><option value="">全部工具</option></select>
+    <select id="sortBy" aria-label="排序" onchange="applyFilter()">
       <option value="new">最新优先</option><option value="old">最早优先</option><option value="rate">评分最高</option>
     </select>
     <button class="btn btn-ghost" onclick="exportJSON()">导出</button>
@@ -130,7 +130,7 @@
 </div>
 
 <!-- Add / Edit Modal -->
-<div class="overlay" id="formOverlay" onclick="if(event.target===this)closeModal()">
+<div class="overlay" id="formOverlay" role="dialog" aria-modal="true" aria-label="添加或编辑提示词" onclick="if(event.target===this)closeModal()">
   <div class="modal">
     <h2 id="formTitle">添加提示词</h2>
     <div class="field"><label>标题 / 命名</label><input id="f_title" placeholder="例如：赛博朋克城市夜景" /></div>
@@ -141,7 +141,7 @@
         </select>
       </div>
       <div class="field"><label>评分</label>
-        <div class="stars" id="f_stars"><span data-v="1">★</span><span data-v="2">★</span><span data-v="3">★</span><span data-v="4">★</span><span data-v="5">★</span></div>
+        <div class="stars" id="f_stars"><span data-v="1" tabindex="0" role="button" aria-label="评分 1 星">★</span><span data-v="2" tabindex="0" role="button" aria-label="评分 2 星">★</span><span data-v="3" tabindex="0" role="button" aria-label="评分 3 星">★</span><span data-v="4" tabindex="0" role="button" aria-label="评分 4 星">★</span><span data-v="5" tabindex="0" role="button" aria-label="评分 5 星">★</span></div>
       </div>
     </div>
     <div class="field"><label>提示词内容</label><textarea id="f_content" placeholder="粘贴你那条出图效果好的完整提示词…"></textarea></div>
@@ -165,7 +165,7 @@
 </div>
 
 <!-- Detail Modal -->
-<div class="overlay" id="detailOverlay" onclick="if(event.target===this)closeDetail()">
+<div class="overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-label="提示词详情" onclick="if(event.target===this)closeDetail()">
   <div class="modal detail-body">
     <h2 id="d_title"></h2>
     <div style="margin-bottom:8px"><span class="tool" id="d_tool"></span></div>
@@ -184,7 +184,7 @@
 </div>
 
 <!-- Sync Settings Modal -->
-<div class="overlay" id="syncOverlay" onclick="if(event.target===this)closeSync()">
+<div class="overlay" id="syncOverlay" role="dialog" aria-modal="true" aria-label="GitHub 同步设置" onclick="if(event.target===this)closeSync()">
   <div class="modal">
     <h2>GitHub 同步设置</h2>
     <div class="field"><label>GitHub 用户名 (owner)</label><input id="s_owner" placeholder="你的 GitHub 用户名" /></div>
@@ -214,11 +214,11 @@ const TOMB_KEY = 'prompt_vault_tomb';
 let prompts = load();
 let tombstones = loadTomb(); prompts = prompts.filter(p => validId(p.id) && !tombstones.includes(p.id));
 let sync = loadSync(); let syncQueue = Promise.resolve(), persistQueued = null, manualQueued = null; function enqueueSync(fn) { const run = syncQueue.then(fn, fn); syncQueue = run.catch(() => {}); return run; }
-let editId = null, detailId = null, currentImg = '', currentRate = 0, currentImages = [];
+let editId = null, detailId = null, currentImg = '', currentRate = 0, currentImages = [], removedImgPaths = [];
 
-function load() { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch { return []; } }
-function loadTomb() { try { return JSON.parse(localStorage.getItem(TOMB_KEY)) || []; } catch { return []; } }
-function loadSync() { try { return JSON.parse(localStorage.getItem(SYNC_KEY)) || { enabled:false }; } catch { return { enabled:false }; } }
+function load() { try { const v = JSON.parse(localStorage.getItem(KEY)); return Array.isArray(v) ? v.filter(p => p && typeof p === 'object').map(p => { if (!Array.isArray(p.tags)) p.tags = []; p.rating = Math.min(5, Math.max(0, parseInt(p.rating) || 0)); return p; }) : []; } catch { return []; } }
+function loadTomb() { try { const v = JSON.parse(localStorage.getItem(TOMB_KEY)); return Array.isArray(v) ? v.filter(validId) : []; } catch { return []; } }
+function loadSync() { try { const v = JSON.parse(localStorage.getItem(SYNC_KEY)); return (v && typeof v === 'object' && !Array.isArray(v)) ? v : { enabled:false }; } catch { return { enabled:false }; } }
 function saveLocal() {
   try {
     localStorage.setItem(KEY, JSON.stringify(prompts));
@@ -233,7 +233,7 @@ function saveLocal() {
 function saveSyncCfg() { localStorage.setItem(SYNC_KEY, JSON.stringify(sync)); }
 
 function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(t._t); t._t = setTimeout(()=>t.classList.remove('show'), 1600); }
-function validId(id) { return /^[A-Za-z0-9_-]+$/.test(id || ''); } function safeId(id) { return validId(id) ? id : ''; } function escapeHtml(s){ return (s||'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+function validId(id) { return /^[A-Za-z0-9_-]+$/.test(id || ''); } function safeId(id) { return validId(id) ? id : ''; } function escapeHtml(s){ return String(s??'').replace(/[&<>"']/g, c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
 function getImages(p){ if(Array.isArray(p.images)&&p.images.length) return p.images; if(p.image) return [{label:'成果预览图',data:p.image}]; return []; }
 function imgSrc(it){ return it.path ? it.path : it.data; }   // A+：优先独立文件路径，兼容旧 base64
 
@@ -249,7 +249,8 @@ function b64e(s){
   }
   return btoa(bin);
 }
-function b64d(b){ return decodeURIComponent(escape(atob((b||'').replace(/\n/g,'')))); }
+function b64d(b){ const bin = atob((b||'').replace(/
+/g,'')); return new TextDecoder().decode(Uint8Array.from(bin, c => c.charCodeAt(0))); }
 function ghHeaders(){ return { 'Authorization': 'Bearer ' + sync.token, 'Accept': 'application/vnd.github+json', 'Content-Type': 'application/json' }; }
 function encPath(p){ return p.split('/').map(encodeURIComponent).join('/'); }
 
@@ -289,7 +290,7 @@ async function commitRemote(payload, sha) {
 }
 function mergePrompts(a, b) {
   const m = new Map();
-  [...a, ...b].filter(p => p && validId(p.id)).forEach(p => { const ex = m.get(p.id); if (!ex || (p.updatedAt||0) > (ex.updatedAt||0)) m.set(p.id, p); });
+  [...a, ...b].filter(p => p && validId(p.id)).forEach(p => { if (!Array.isArray(p.tags)) p.tags = []; p.rating = Math.min(5, Math.max(0, parseInt(p.rating) || 0)); const ex = m.get(p.id); if (!ex || (p.updatedAt||0) > (ex.updatedAt||0)) m.set(p.id, p); });
   return [...m.values()];
 }
 function union(a, b){ return [...new Set([...(a||[]), ...(b||[])])]; }
@@ -346,7 +347,7 @@ function refreshStats() {
   sel.innerHTML = '<option value="">全部工具</option>' + [...tools].map(t => `<option>${escapeHtml(t)}</option>`).join('');
   if ([...tools].includes(cur)) sel.value = cur;
 }
-function applyFilter() {
+let filterTimer = null; function debounceFilter() { clearTimeout(filterTimer); filterTimer = setTimeout(applyFilter, 150); } function applyFilter() {
   const q = document.getElementById('search').value.trim().toLowerCase();
   const cs = document.getElementById('clearSearch'); if (cs) cs.style.display = q ? 'inline-block' : 'none';
   const tool = document.getElementById('filterTool').value;
@@ -364,8 +365,8 @@ function render(list) {
   if (!list.length) { grid.innerHTML=''; empty.style.display='block'; empty.querySelector('div:nth-child(2)').textContent = prompts.length ? '没有匹配的结果' : '还没有收藏任何提示词'; return; }
   empty.style.display='none';
   grid.innerHTML = list.map(p => `
-    <div class="card" onclick="openDetail('${safeId(p.id)}')">
-      ${getImages(p)[0] ? `<img src="${escapeHtml(imgSrc(getImages(p)[0]))}" alt="" />` : '<div class="thumb">无预览图</div>'}
+    <div class="card" tabindex="0" role="button" aria-label="${escapeHtml(p.title || '未命名')}" onclick="openDetail('${safeId(p.id)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openDetail('${safeId(p.id)}')}">
+      ${getImages(p)[0] ? `<img loading="lazy" decoding="async" src="${escapeHtml(imgSrc(getImages(p)[0]))}" alt="" />` : '<div class="thumb">无预览图</div>'}
       <div class="body">
         <span class="tool">${escapeHtml(p.tool || '未分类')}</span>
         <h3>${escapeHtml(p.title || '未命名')}</h3>
@@ -377,12 +378,12 @@ function render(list) {
 
 /* ---------- Form ---------- */
 function openModal(id) {
-  editId = id || null; currentImg=''; currentRate=0;
+  editId = id || null; currentImg=''; currentRate=0; removedImgPaths=[];
   const p = id ? prompts.find(x => x.id === id) : null;
   currentImages = (id && p ? getImages(p) : []).map(x=>({...x}));
   document.getElementById('formTitle').textContent = id ? '编辑提示词' : '添加提示词';
   document.getElementById('f_title').value = p?.title || '';
-  document.getElementById('f_tool').value = (p?.tool && ['gpt','gemini','其他'].includes(p.tool)) ? p.tool : 'gpt';
+  const toolSel = document.getElementById('f_tool'); const toolVal = p?.tool || 'gpt'; if (![...toolSel.options].some(o => o.value === toolVal)) toolSel.add(new Option(toolVal, toolVal)); toolSel.value = toolVal;
   document.getElementById('f_content').value = p?.content || '';
   document.getElementById('f_tags').value = (p?.tags||[]).join(', ');
   document.getElementById('f_notes').value = p?.notes || '';
@@ -391,14 +392,14 @@ function openModal(id) {
   document.getElementById('formOverlay').classList.add('open');
 }
 function closeModal(){ document.getElementById('formOverlay').classList.remove('open'); }
-function setStars(n){ currentRate=n; [...document.getElementById('f_stars').children].forEach(s=>s.classList.toggle('on', +s.dataset.v<=n)); }
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); closeDetail(); closeSync(); } if ((e.key === 'Enter' || e.key === ' ') && e.target.dataset && e.target.dataset.v) { e.preventDefault(); setStars(Number(e.target.dataset.v)); } }); function setStars(n){ currentRate=n; [...document.getElementById('f_stars').children].forEach(s=>s.classList.toggle('on', +s.dataset.v<=n)); }
 document.getElementById('f_stars').addEventListener('click', e => { if (e.target.dataset.v) setStars(+e.target.dataset.v); });
 function renderImgList(){
   const box=document.getElementById('f_imglist');
   if(!currentImages.length){ box.innerHTML='<div class="hint">暂无图片，点击下方「＋ 添加图片」上传。</div>'; return; }
   box.innerHTML = currentImages.map((it,i)=>`
     <div class="imgrow">
-      <img class="thumb2" src="${escapeHtml(imgSrc(it))}" alt="" />
+      <img class="thumb2" loading="lazy" decoding="async" src="${escapeHtml(imgSrc(it))}" alt="" />
       <div class="ctr">
         <input list="imgLabels" value="${escapeHtml(it.label||'')}" placeholder="图片标签，如 成果预览图 / 底图参考 / 原服装" oninput="currentImages[${i}].label=this.value" />
       </div>
@@ -410,7 +411,7 @@ function renderImgList(){
     </div>`).join('');
 }
 function moveImg(i,dir){ const j=i+dir; if(j<0||j>=currentImages.length) return; const t=currentImages[i]; currentImages[i]=currentImages[j]; currentImages[j]=t; renderImgList(); }
-function removeImg(i){ currentImages.splice(i,1); renderImgList(); }
+function removeImg(i){ const it = currentImages[i]; if(it && it.path) removedImgPaths.push(it.path); currentImages.splice(i,1); renderImgList(); }
 function setImgURL(v){ if(v){ if(!currentImages.length) currentImages.push({label:'成果预览图',data:v}); else currentImages[0].data=v; renderImgList(); } }
 function handleImg(e){
   const file=e.target.files[0]; if(!file) return; e.target.value='';
@@ -419,7 +420,7 @@ function handleImg(e){
   reader.readAsDataURL(file);
 }
 // A+：把单张 base64 图片上传为仓库独立文件，返回 path；失败返回 null
-async function uploadImageFile(dataUrl, pid, n){
+async function deleteImageFile(path){ if(!sync.enabled || !path || path.startsWith('data:') || /^https?:/.test(path)) return; try{ const url = API + '/repos/' + sync.owner + '/' + sync.repo + '/contents/' + encPath(path); const r = await fetch(url + '?ref=' + sync.branch, { headers: ghHeaders() }); if(!r.ok) return; const j = await r.json(); if(!j.sha) return; await fetch(url, { method:'DELETE', headers: ghHeaders(), body: JSON.stringify({ message:'delete image ' + path, sha: j.sha, branch: sync.branch }) }); }catch(e){} } async function uploadImageFile(dataUrl, pid, n){
   if(!sync.enabled){ return null; }
   const m = dataUrl.match(/^data:image\/(\w+);base64,(.*)$/s); if(!m) return null;
   const ext=['jpg','png','gif','webp'].includes(m[1])?m[1]:(m[1]==='jpeg'?'jpg':'png');
@@ -466,9 +467,9 @@ async function savePrompt() {
   const urlVal=document.getElementById('f_imgurl').value.trim();
   const data={ title, content, tool:document.getElementById('f_tool').value, rating:currentRate, tags, notes:document.getElementById('f_notes').value.trim(), images:imgs, updatedAt:now };
   if(urlVal && !imgs.length) data.image=urlVal;   // 纯外链保留在 image 字段
-  if(editId){ const i=prompts.findIndex(p=>p.id===editId); prompts[i]={...prompts[i],...data}; toast('已更新'); }
+  if(editId){ const i=prompts.findIndex(p=>p.id===editId); if(i>=0) prompts[i]={...prompts[i],...data}; else { tombstones=tombstones.filter(t=>t!==pid); data.id=pid; data.createdAt=now; prompts.push(data); } toast('已更新'); }
   else { data.id=pid; data.createdAt=now; prompts.push(data); toast('已添加'); }
-  closeModal(); refreshStats(); applyFilter(); await persist();
+  closeModal(); refreshStats(); applyFilter(); await persist(); for(const fp of removedImgPaths) await deleteImageFile(fp); removedImgPaths=[];
 }
 
 /* ---------- Detail ---------- */
@@ -478,26 +479,26 @@ function openDetail(id){
   document.getElementById('d_tool').textContent=p.tool||'';
   const imgs=getImages(p);
   document.getElementById('d_imgs').innerHTML = imgs.length ? imgs.map(it=>`
-    <div class="imgwrap"><span class="lbl">${escapeHtml(it.label||'图片')}</span><img src="${escapeHtml(imgSrc(it))}" alt="" /></div>`).join('') : '<div class="hint">无预览图</div>';
+    <div class="imgwrap"><span class="lbl">${escapeHtml(it.label||'图片')}</span><img loading="lazy" decoding="async" src="${escapeHtml(imgSrc(it))}" alt="" /></div>`).join('') : '<div class="hint">无预览图</div>';
   document.getElementById('d_content').textContent=p.content||'';
   document.getElementById('d_tags').innerHTML=(p.tags||[]).map(t=>`<span class="tag">${escapeHtml(t)}</span>`).join('');
   document.getElementById('d_notes').textContent=p.notes?'备注：'+p.notes:'';
   document.getElementById('detailOverlay').classList.add('open');
 }
 function closeDetail(){ document.getElementById('detailOverlay').classList.remove('open'); }
-function copyDetail(){ const p=prompts.find(x=>x.id===detailId); navigator.clipboard?.writeText(p.content||'').then(()=>toast('提示词已复制')).catch(()=>toast('复制失败')); }
+async function copyDetail(){ const p=prompts.find(x=>x.id===detailId); if(!p) return; try{ if(navigator.clipboard && window.isSecureContext){ await navigator.clipboard.writeText(p.content||''); } else { const ta=document.createElement('textarea'); ta.value=p.content||''; ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove(); } toast('已复制'); }catch(e){ toast('复制失败，请手动复制'); } }
 function editFromDetail(){ closeDetail(); openModal(detailId); }
 async function deleteFromDetail(){
   if(!confirm('确定删除这条提示词？')) return;
-  tombstones.push(detailId);
-  prompts=prompts.filter(p=>p.id!==detailId);
-  closeDetail(); refreshStats(); applyFilter(); await persist(); toast('已删除');
+  if(detailId && !tombstones.includes(detailId)) tombstones.push(detailId);
+  const delPaths=getImages(prompts.find(p=>p.id===detailId)||{}).map(x=>x.path).filter(Boolean); prompts=prompts.filter(p=>p.id!==detailId);
+  closeDetail(); refreshStats(); applyFilter(); await persist(); for(const fp of delPaths) await deleteImageFile(fp); toast('已删除');
 }
 
 /* ---------- Import / Export ---------- */
 function exportJSON(){
   if(!prompts.length){ toast('还没有数据可导出'); return; }
-  const blob=new Blob([JSON.stringify(prompts,null,2)],{type:'application/json'});
+  const blob=new Blob([JSON.stringify({prompts,tombstones},null,2)],{type:'application/json'});
   const a=document.createElement('a'); a.href=URL.createObjectURL(blob);
   a.download='prompt-vault-'+new Date().toISOString().slice(0,10)+'.json'; a.click(); toast('已导出备份');
 }
@@ -506,8 +507,8 @@ function importJSON(e){
   const reader=new FileReader();
   reader.onload=()=>{ try{
     const data=JSON.parse(reader.result);
-    if(!Array.isArray(data)) throw 0;
-    const mapped=data.map(p=>({ id:validId(p.id)?p.id:'p'+Date.now()+Math.random().toString(36).slice(2,6), title:p.title||'', content:p.content||'', tool:p.tool||'其他', rating:p.rating||0, tags:p.tags||[], notes:p.notes||'', images:p.images||(p.image?[{label:'成果预览图',data:p.image}]:[]), image:p.image||'', createdAt:p.createdAt||Date.now(), updatedAt:p.updatedAt||Date.now() }));
+    const list=Array.isArray(data)?data:(data&&Array.isArray(data.prompts)?data.prompts:null); if(!list) throw 0; if(data&&Array.isArray(data.tombstones)) tombstones=union(tombstones,data.tombstones.filter(validId));
+    const mapped=list.filter(p=>p&&typeof p==='object').map(p=>({ id:validId(p.id)?p.id:'p'+Date.now()+Math.random().toString(36).slice(2,6), title:typeof p.title==='string'?p.title:'', content:typeof p.content==='string'?p.content:'', tool:typeof p.tool==='string'&&p.tool?p.tool:'其他', rating:Math.min(5,Math.max(0,parseInt(p.rating)||0)), tags:Array.isArray(p.tags)?p.tags.filter(t=>typeof t==='string'):[], notes:typeof p.notes==='string'?p.notes:'', images:Array.isArray(p.images)?p.images.filter(x=>x&&(typeof x.path==='string'||typeof x.data==='string')).map(x=>({label:typeof x.label==='string'?x.label:'图片',...(typeof x.path==='string'?{path:x.path}:{data:x.data})})):(typeof p.image==='string'&&p.image?[{label:'成果预览图',data:p.image}]:[]), image:typeof p.image==='string'?p.image:'', createdAt:Number(p.createdAt)||Date.now(), updatedAt:Number(p.updatedAt)||Date.now() }));
     const fresh=mapped.filter(p=>!tombstones.includes(p.id)); prompts=mergePrompts(prompts,fresh); persist().then(()=>{ refreshStats(); applyFilter(); toast(`已导入 ${fresh.length} 条`); });
   }catch{ toast('导入失败：文件格式不正确'); } };
   reader.readAsText(file); e.target.value='';
@@ -524,15 +525,15 @@ function openSync(){
   document.getElementById('syncOverlay').classList.add('open');
 }
 function closeSync(){ document.getElementById('syncOverlay').classList.remove('open'); }
-async function testConn(){
+function testConn(){ return enqueueSync(testConnInner); } async function testConnInner(){
   const owner=document.getElementById('s_owner').value.trim();
   const repo=document.getElementById('s_repo').value.trim();
   const token=document.getElementById('s_token').value.trim();
   if(!owner||!repo||!token){ toast('请先填写用户名、仓库名和 Token'); return; }
   const save={...sync, owner, repo, branch:document.getElementById('s_branch').value.trim()||'main', path:document.getElementById('s_path').value.trim()||'data/prompts.json', token};
-  sync=save;
+  const prevSync=sync; sync=save;
   try{ await getRemoteFile(); toast('连接成功 ✓'); }
-  catch(e){ toast(e.message==='TOKEN_INVALID'?'Token 无效或权限不足':'连接失败：'+e.message); }
+  catch(e){ toast(e.message==='TOKEN_INVALID'?'Token 无效或权限不足':'连接失败：'+e.message); } finally { sync=prevSync; }
 }
 async function saveSync(){
   const owner=document.getElementById('s_owner').value.trim();
@@ -543,16 +544,16 @@ async function saveSync(){
   saveSyncCfg(); closeSync();
   document.getElementById('syncBtn').style.display='inline-block';
   setPill('sync','同步中…');
-  try{ await pullSync(); setPill('ok','已同步 ✓'); refreshStats(); applyFilter(); toast('同步已启用'); }
+  try{ await enqueueSync(() => pullSync()); setPill('ok','已同步 ✓'); refreshStats(); applyFilter(); toast('同步已启用'); }
   catch(e){ setPill('err','同步失败'); toast('启用失败：'+(e.message==='TOKEN_INVALID'?'Token 无效':'网络错误')); }
 }
 function disableSync(){
-  sync={ enabled:false, owner:sync.owner, repo:sync.repo, branch:sync.branch, path:sync.path, token:sync.token };
+  sync={ enabled:false, owner:sync.owner, repo:sync.repo, branch:sync.branch, path:sync.path, token:'' };
   saveSyncCfg(); closeSync();
   document.getElementById('syncBtn').style.display='none';
   setPill('off','未同步');
   document.getElementById('syncText').textContent='同步已断开，数据仅保存在本机浏览器。';
-  toast('已断开同步');
+  document.getElementById('s_token').value=''; toast('已断开同步，Token 已清除');
 }
 
 /* ---------- 仓库静态文件兜底（无需 Token，任何浏览器都能看到） ---------- */
@@ -603,7 +604,7 @@ async function init(){
     setPill('sync','同步中…');
     document.getElementById('syncBtn').style.display='inline-block';
     document.getElementById('syncText').textContent='已连接 GitHub 仓库 '+sync.owner+'/'+sync.repo+'，数据自动同步。';
-    pullSync().then(()=>{ setPill('ok','已同步 ✓'); refreshStats(); applyFilter(); })
+    enqueueSync(() => pullSync()).then(()=>{ setPill('ok','已同步 ✓'); refreshStats(); applyFilter(); })
       .catch(async e=>{ setPill('err', e.message==='TOKEN_INVALID'?'Token 失效':'同步失败'); await fallbackOrEmpty(); toast('拉取失败，已用仓库静态文件兜底'); });
   } else {
     setPill('off','未同步');
