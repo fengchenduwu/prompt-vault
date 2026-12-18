@@ -811,5 +811,18 @@ function setDensity(mode){
   applyFilter();
 })();
 </script>
+<script>
+/* 浏览器自动填充可能把仓库名塞进搜索框：非用户输入时忽略该值 */
+(function guardAutofill(){
+  const s=document.getElementById('search');
+  s.addEventListener('input', ()=>{ s.dataset.userTyped='1'; });
+  const prevApply=applyFilter;
+  applyFilter=function(){
+    if(s.value==='prompt-vault' && !s.dataset.userTyped) s.value='';
+    prevApply();
+  };
+  applyFilter();
+})();
+</script>
 </body>
 </html>
