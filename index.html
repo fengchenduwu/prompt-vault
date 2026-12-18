@@ -792,5 +792,24 @@ function setDensity(mode){
 .grid.small .mcol{gap:10px}
 .card{margin:0}
 </style>
+<script>
+/* 看完全部封面后的微调：标题与实际封面不符者降位，实拍强图升位 */
+[['湿润瞳孔微距肖像',168],['破碎镜面情绪碎片',92],['极端广角视角与动态姿势的重混编辑。',124],['开往春天白毛绒列车',214],['绿野仙踪BeautyVerse石刻',196],['收藏版史诗叙事海报',142],['国际顶流BAZAAR红毯杂志封面',112],['大唐盛世巴黎COSMO',106],['银座夜街',44],['女巫黑桃皇后破卡',48],['天台粉靴',54],['蚂蚁视角白军装',60]].forEach(([t,r])=>CURATED_RANK.set(t,r));
+(function fixSearchAndEmpty(){
+  const s=document.getElementById('search');
+  s.setAttribute('autocomplete','off'); s.setAttribute('name','vault-search');
+  if(s.value==='prompt-vault'){ s.value=''; }
+  const prevRender=render;
+  render=function(list){
+    prevRender(list);
+    const empty=document.getElementById('empty');
+    if(!list.length && prompts.length && empty.children.length>1){
+      empty.children[1].textContent='没有匹配的提示词，换个关键词或清除筛选试试';
+      if(empty.children[2]) empty.children[2].style.display='none';
+    } else if(empty.children.length>2){ empty.children[2].style.display=''; }
+  };
+  applyFilter();
+})();
+</script>
 </body>
 </html>
