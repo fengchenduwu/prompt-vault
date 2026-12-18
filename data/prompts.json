@@ -6566,27 +6566,6 @@
       "createdAt": 1797504339012
     },
     {
-      "title": "破碎镜面情绪碎片",
-      "content": "想起破碎镜面的事情，我的D+奥特曼变体提示词：\n{ \"prompt\": \"Cinematic real-life photoshoot, movie-grade anamorphic lens, shot on ARRI Alexa 65 with golden-hour natural sunlight pouring through broken skylights, professional studio and location hybrid setup. An 18-year-old East Asian beauty idol girl sits playfully yet introspectively in a ruined indoor arboretum where cracked concrete floor reveals lush soft pink moss and floating violet orchids gently suspended by nearly invisible wires. Complex suspended crystalline glass shards of various sizes and irregular shapes float in the foreground, creating a split-field fragmentation of the frame into non-Euclidean mosaic planes.\n\nEnhanced reflection vividness and emotional intensity: Each floating crystalline glass shard acts as a vivid, hyper-clear emotional mirror with perfect reflective clarity and subtle refractive distortion. The reflections are strikingly lifelike and dramatically lit—capturing the same girl in sharply detailed alternate emotional states that feel alive and immediate: one shard vividly reflects her bursting into joyful laughter with crinkled eyes and open-mouthed grin, bright sunlight catching happy tears; another shows raw anger with narrowed brows, flared nostrils, and tense clenched teeth; a third captures deep sorrow with glistening tears rolling down cheeks and trembling lips; another reflects quiet serene peace with softly closed eyes and gentle smile; yet another shows surprised fear with wide eyes and parted lips. These emotional reflections are composed at dynamic angles (close-ups on eyes, profile views, three-quarter turns), with their own micro-caustics and rainbow edges dancing within the glass, making the emotions feel tangible and almost three-dimensional. The reflections subtly interact with the environment—pink moss and orchid petals visible behind the alternate versions of herself, blending her inner emotional mosaic with the surreal botanical rebirth.\n\nEnhanced light and shadow interaction details: Intense golden-hour sunlight strikes the glass shards at sharp angles, producing aggressive ever-shifting caustics—bright dancing rainbow patterns and concentrated light pools crawling across her real face, collarbones, and bandaged arm while simultaneously illuminating the vivid emotional reflections inside the shards. Sharp prismatic refractions create multicolored light blades (hot pink, electric cyan, violet) that slice across both her real cheekbones and the reflected versions' faces. Subtle rainbow flares rim-light strands of her short bob hair and the hair in reflections. Delicate caustic ripples shimmer across white bandages and their reflected counterparts.\n\nPose details: Seated on cracked concrete edge, legs elegantly crossed at thighs, one foot touching pink moss. Upper body turned 45 degrees toward camera, shoulders relaxed and slightly forward in cute manner. Left hand relaxed on thigh. Right arm (wrapped in white bandages) raised and bent, index and middle fingers lightly touching jawline, thumb grazing lower lip—caustic light falling across fingers and soft cheek. Head tilted slightly to the side and upward (playful head tilt), eyes looking up into lens with lively, slightly shy and mischievous sparkle.\n\nHair: short black bob haircut with soft bangs gently covering forehead, natural volume and subtle movement, strands catching rainbow flares and edge-lit for luminous glow.\n\nSkin: cool-toned fair porcelain skin, delicate collagen-rich glow, fine pores and peach fuzz visible under dancing caustics, no excessive retouching.\n\nFacial expression (main plane): playful sweet smile with upturned mouth corners revealing small dimples, lively slightly shy kawaii expression, super large innocent blue-colored-contact eyes gazing upward at lens.\n\nMakeup: cool-toned porcelain base with soft matte finish; soft misty wild eyebrows; warm peach-orange eyeshadow with aegyo-sal shimmer, fine brown doggy-style eyeliner gently pulling downward at outer corners, clustered fluffy false lashes; high-saturation coral-pink sun-kissed blush broadly across nose bridge and under eyes; pearlescent highlight dotted on nose tip; warm red-coral bitten-lip effect with softly blurred edges.\n\nAttire: open black haori-style jacket revealing white bandage-wrap crop top, wide black obi belt, black pants, right arm and wrist in white medical bandages with realistic creases highlighted by shifting caustics.\n\nComposition: shallow depth of field—main plane razor-sharp on her current cute face and hand, surrounding glass shards selectively sharp on the vivid emotional reflections of herself (making joy, anger, sorrow, peace feel strikingly present) while background softly defocuses to reveal distant skeletal city ruins. Vaporwave palette with hot pink floral highlights against desaturated teal shadows, amplified by dynamic light play and intense emotional fragmentation.\n\nHyper-realistic photography, subtle film grain, impeccable selective sharpness, breathtaking cinematic lighting with pronounced natural caustic, refraction, and reflection effects, no digital artifacts.\" }",
-      "tool": "gemini",
-      "rating": 0,
-      "tags": [
-        "破碎镜面",
-        "情绪反射",
-        "玻璃碎片"
-      ],
-      "notes": "",
-      "images": [
-        {
-          "label": "成果预览图",
-          "path": "data/images/p1797504398491dw0k_1_mxrfpifwjkgslk.jpg"
-        }
-      ],
-      "updatedAt": 1797504398491,
-      "id": "p1797504398491dw0k",
-      "createdAt": 1797504398491
-    },
-    {
       "title": "虫子视角粉色卧室",
       "content": "{\n\"prompt\": \"参考上传的图片作为女孩面部、体型、发型和整体房间氛围的主要基准。一张极具动感的仰视（虫视）视角照片，场景为20岁出头的日本女大学生的可爱风卧室，装饰着柔和的淡粉色调、通用的毛绒玩具（仅限原创的可爱动物角色，如设计独特的风格化小熊和兔子）、彩灯串、原创的可爱风格插画和海报（严禁参考任何现有的动漫、漫画或版权作品）、柔软的粉色寝具和舒适的女性化装饰。年轻女子正大步穿过毛茸茸的地毯，突然回头直接向下看镜头，带着自信、顽皮且迷人的微笑。她身穿一件紧身黑色长吊带裙（及臀长度，大约到臀部位置，无袖细肩带），突显身材并随动作自然飘动。地板平面的极低角度视角使她显得高大且具统治力，修长的裸腿在画面中形成强有力的对角线。\",\n\"composition\": \"来自地面的极低角度，主体在整个画面中占据绝对主导地位，伸展的双腿形成强烈的对角构图，从上方与观众进行强烈的直接眼神交流。\",\n\"camera_angle\": \"真正的虫视视角，20-24mm 广角镜头，以强调戏剧性的透视变形和高度感。\",\n\"lighting\": \"温暖舒适的室内照明，混合了自然窗光和发光的彩灯串，柔和的轮廓光勾勒出她的剪影和发丝，皮肤上有柔和的高光。\",\n\"color_palette\": \"背景以主导的柔和淡粉色和白色为主，高对比度的黑色裙子与温暖的肤色形成强烈的视觉冲击。\",\n\"mood\": \"自信、顽皮、充满活力、诱人但可爱、随性的高级时尚室内人像。\",\n\"negative_prompt\": \"版权角色、版权动漫风格、版权插画、品牌毛绒玩具、著名动漫海报、可识别的版权设计、视线移开、闭眼、静态姿势、坐着、跪着、中视角或高视角、自拍视角、短裤、长裤、额外的衣物层、变形、扭曲、人体结构错误、多余的肢体、模糊、文字、水印、户外元素、墙壁间接照明\"\n}",
       "tool": "gemini",
@@ -7189,6 +7168,7 @@
     "p1797390264432sg8m",
     "p17975133816034chw",
     "p1797497373464nlmw",
-    "p1797496025586rtie"
+    "p1797496025586rtie",
+    "p1797504398491dw0k"
   ]
 }
