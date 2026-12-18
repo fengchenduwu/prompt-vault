@@ -824,5 +824,14 @@ function setDensity(mode){
   applyFilter();
 })();
 </script>
+<script>
+/* 自动填充会触发 input 事件，故对仓库名这一填充值无条件忽略 */
+(function guardAutofill2(){
+  const s=document.getElementById('search');
+  const prevApply=applyFilter;
+  applyFilter=function(){ if(s.value==='prompt-vault') s.value=''; prevApply(); };
+  applyFilter();
+})();
+</script>
 </body>
 </html>
