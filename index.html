@@ -613,5 +613,184 @@ async function init(){
 }
 init();
 </script>
+<!-- ===== 深色画廊版（仅样式/布局/排序层，不触碰数据与同步逻辑） ===== -->
+<style>
+:root{--bg:#0b0b0d;--panel:#161619;--text:#f3f0e9;--muted:#a49e93;--border:rgba(255,255,255,.08);--accent:#d9c69c;--accent-soft:rgba(217,198,156,.14);--danger:#ff7a72;--green:#7bd88f;--amber:#e8b34b;--shadow:none;--radius:16px;color-scheme:dark}
+body{background:radial-gradient(1200px 600px at 50% -10%,#1d1c20 0%,var(--bg) 55%);color:var(--text)}
+header{background:rgba(11,11,13,.72);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);border-bottom:1px solid rgba(255,255,255,.06);padding:14px 22px}
+.logo{font-weight:650;letter-spacing:.14em}.logo span{color:var(--accent)}
+.stats{color:var(--muted)}.stats b{color:var(--text)}
+.pill.off{background:rgba(255,255,255,.07);color:var(--muted)}.pill.sync{background:var(--accent-soft);color:var(--accent)}.pill.ok{background:rgba(123,216,143,.13);color:var(--green)}.pill.err{background:rgba(255,122,114,.13);color:var(--danger)}
+.wrap{max-width:1680px;padding:16px 20px 72px}
+.syncbar{color:var(--muted)}
+.toolbar{position:sticky;top:64px;z-index:40;gap:9px;padding:10px;border:1px solid rgba(255,255,255,.06);border-radius:18px;background:rgba(18,18,21,.66);backdrop-filter:blur(16px) saturate(1.4);-webkit-backdrop-filter:blur(16px) saturate(1.4);margin-bottom:18px}
+.search input,select,.btn{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.08);color:var(--text);border-radius:12px}
+.search input:focus,select:focus{outline:none;border-color:rgba(217,198,156,.55)}
+.search input::placeholder{color:#7d786e}
+select option{background:#1b1b1f;color:var(--text)}
+.btn-ghost:hover{background:rgba(255,255,255,.1)}
+.btn-primary{background:#ece5d5;color:#141310;border-color:#ece5d5}.btn-primary:hover{filter:brightness(1.06)}
+.density{display:flex;border:1px solid rgba(255,255,255,.08);border-radius:12px;overflow:hidden}
+.density button{background:transparent;border:0;color:var(--muted);padding:11px 13px;font-size:14px;cursor:pointer}
+.density button.on{background:rgba(255,255,255,.12);color:var(--text)}
+.grid{display:block;column-width:390px;column-gap:14px}
+.grid.small{column-width:215px;column-gap:10px}
+@keyframes fadeUp{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.card{position:relative;break-inside:avoid;margin:0 0 14px;background:#141417;border:0;border-radius:16px;overflow:hidden;box-shadow:none;cursor:pointer;animation:fadeUp .65s cubic-bezier(.22,.8,.32,1) both}
+.grid.small .card{margin-bottom:10px;border-radius:13px}
+.card:hover{transform:none;box-shadow:0 14px 38px rgba(0,0,0,.45)}
+.card img{width:100%;height:auto;display:block;border-radius:0;opacity:0;transition:opacity .7s ease,transform .8s cubic-bezier(.22,.8,.32,1)}
+.card img.loaded{opacity:1}
+.card:hover img{transform:scale(1.025)}
+.card .noimg{aspect-ratio:4/5;display:flex;align-items:center;justify-content:center;padding:28px;text-align:center;color:var(--muted);background:linear-gradient(150deg,#232228,#131316);font-size:17px;line-height:1.6}
+.card .body{position:absolute;left:0;right:0;bottom:0;padding:52px 15px 13px;background:linear-gradient(to top,rgba(0,0,0,.86) 0%,rgba(0,0,0,.48) 55%,transparent 100%);opacity:0;transform:translateY(7px);transition:opacity .32s ease,transform .32s ease;pointer-events:none}
+.card:hover .body,.card:focus-visible .body,.card:focus-within .body{opacity:1;transform:none;pointer-events:auto}
+.grid.small .body{opacity:1;transform:none;pointer-events:auto;padding:34px 11px 9px}
+@media(hover:none){.card .body{opacity:1;transform:none;pointer-events:auto}}
+.card h3{color:#fff;font-size:15.5px;font-weight:620;line-height:1.35;text-shadow:0 1px 8px rgba(0,0,0,.5)}
+.grid.small h3{font-size:12.5px}
+.card .tool{align-self:flex-start;color:#efe6cf;background:rgba(255,255,255,.14);backdrop-filter:blur(8px);padding:2px 9px;border-radius:999px;font-size:11.5px}
+.card .tags{margin-top:7px}.grid.small .tags,.grid.small .meta{display:none}
+.tag{color:rgba(255,255,255,.86);background:rgba(255,255,255,.13);backdrop-filter:blur(8px);border-radius:999px;padding:2px 8px;cursor:pointer}
+.tag:hover{background:rgba(255,255,255,.26)}
+.card .meta{color:rgba(255,255,255,.72);margin-top:7px}
+.copybtn{position:absolute;top:10px;right:10px;z-index:3;border:1px solid rgba(255,255,255,.18);background:rgba(10,10,12,.52);color:#fff;backdrop-filter:blur(10px);border-radius:999px;padding:6px 12px;font-size:12.5px;cursor:pointer;opacity:0;transform:translateY(-4px);transition:opacity .28s ease,transform .28s ease,background .2s}
+.card:hover .copybtn,.card:focus-within .copybtn{opacity:1;transform:none}
+.copybtn:hover{background:rgba(236,229,213,.92);color:#141310}
+@media(hover:none){.copybtn{opacity:1;transform:none}}
+.empty{color:var(--muted)}
+.overlay{background:rgba(4,4,6,.78);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);padding:22px}
+.modal{background:#17171b;border:1px solid rgba(255,255,255,.08);color:var(--text);border-radius:20px;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.field label{color:var(--muted)}
+.field input,.field textarea,.field select{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);color:var(--text);border-radius:12px}
+.field input:focus,.field textarea:focus{outline:none;border-color:rgba(217,198,156,.55)}
+.imgrow{border-color:rgba(255,255,255,.09)}.imgrow .acts button{background:rgba(255,255,255,.06);border-color:rgba(255,255,255,.1);color:var(--text)}
+.addimg{border-color:rgba(255,255,255,.14);background:rgba(255,255,255,.03)}.addimg:hover{background:rgba(255,255,255,.07)}
+.imgprev{border-color:rgba(255,255,255,.14)}
+.stars span{color:#3a3a40}.stars span.on{color:#e8b34b}
+.hint{color:var(--muted)}.link{color:var(--accent)}
+.toast{background:#ece5d5;color:#141310;border-radius:999px;box-shadow:0 12px 34px rgba(0,0,0,.45)}
+.detail-body{max-width:1180px;width:100%;padding:0;overflow:hidden}
+.detail-layout{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(320px,.82fr);max-height:calc(100vh - 44px)}
+.detail-media{background:#0e0e10;overflow-y:auto;max-height:calc(100vh - 44px)}
+.detail-media img{width:100%;height:auto;display:block;margin:0;border-radius:0}
+.detail-media .imgcap{padding:10px 16px 2px;color:var(--muted)}
+.detail-side{padding:26px 26px 20px;overflow-y:auto;max-height:calc(100vh - 44px);display:flex;flex-direction:column;gap:12px}
+.detail-side h2{font-size:23px;line-height:1.3;margin:0;font-weight:650}
+.detail-side .tool{color:var(--accent);font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.detail-side .content{background:rgba(255,255,255,.045);border:1px solid rgba(255,255,255,.07);border-radius:14px;padding:16px;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.75;color:#e9e4d8}
+.detail-side .tags{display:flex;flex-wrap:wrap;gap:6px}
+.detail-side .modal-actions{margin-top:auto;padding-top:8px;flex-wrap:wrap}
+.detail-side .copy-main{background:#ece5d5;color:#141310;border-color:#ece5d5;font-weight:650}
+@media(max-width:820px){.detail-layout{grid-template-columns:1fr;overflow-y:auto}.detail-media,.detail-side{max-height:none;overflow:visible}.toolbar{top:58px}.wrap{padding:12px 12px 60px}}
+::-webkit-scrollbar{width:10px;height:10px}::-webkit-scrollbar-thumb{background:#2c2c31;border-radius:8px}::-webkit-scrollbar-track{background:transparent}
+</style>
+<script>
+/* 审美精选初始排序：逐批看过全部封面后按构图/光影色彩/高级感/冲击力分层，
+   强图靠前，平庸自拍/文字海报/拆解图靠后，相邻错开色调与题材。
+   以标题为键编码顺序；不在表中的新条目排在精选之后、按最新。 */
+const CURATED_TITLES = (
+'雪夜紫禁城凤冠回眸|眼部水下半脸微距|勃艮第红羽毛高级定制·冰蓝影棚|金缕风起大漠|水下焦散白丝绸衬衫|月下九尾狐灵幻境|朱红墙常春藤黑色露背旗袍背光全身|风暴中的阳光·麦田白裙写真|暗金屏风水墨黑旗袍折扇|海滩上的蝴蝶婚纱俯拍|锦鲤丝绸红伞影棚社论人像|破碎镜面情绪碎片|冰封东方美人宋制汉服|红伞霓虹雨夜低蹲|月下云墨书法丝绸古装|法式蔚蓝海岸白束身裙|罗马阳台深红束身裙|湿润瞳孔微距肖像|樱花庭院青衣伞影|冷峻时尚编辑肖像|悉尼红毯白裙羽毛拖尾|自我·剪影双重曝光海报|透明伞雨日俯拍|黑椅红高跟棚拍|水墨渐变抽象笔触概念肖像|汉服故宫明制华丽|荷塘指尖幻想延伸插画|黄昏阴郁海滩奶油露肩裙电影肖像|星汉灿烂新中式海报|酒红缎面美妆肖像|白色极简空间 × 斜向坐姿 × 高级时尚全身写真|樱花王座砖柱低角度|墨绿挂脖刺绣旗袍|极端广角视角与动态姿势的重混编辑。|东方幻想插画设计|红三角梅花墙|银白旗袍与水晶椅上的优雅肖像|京剧戏韵妆造稿|淡粉淡蓝烟雾漩涡女性肖像|新中式锦鲤红纱回眸|街头红电话亭|风过无声·新中式庭院写真|鱼眼黑皮革微距反拍|复古东方红旗袍牡丹|庭院绿叶前景翡翠长裙人像|盛唐贵女牡丹华服（三图分工）|蓝天云朵面孔身份保持|红光舞台链饰少女|锦鲤红纱露背回眸艺术写真|高端时尚灰吊带裙低机位全身|雨夜蓝缎魅影（冰蓝夜色）|收藏版史诗叙事海报|黑白水墨挂脖旗袍室内复刻构图|窗边金色缎面长裙侧颜人像|沙漠牛仔公路人像|优雅的墨韵少女肖像|女孩与壁画的共舞|电影感时尚摄影白衬衫黑领带|深灰影棚棕色蕾丝吊带裙皮衣时尚大片|汉服持剑双环高髻|大唐盛世巴黎COSMO|破框虚幻现实漫画|国际顶流BAZAAR红毯杂志封面|女侠风华|奢华楼梯上的酒红礼服佳人|'
++'｜韩系唯美半写实插画风|韩风漫画手绘|光泽的黑色乳胶风紧身连体服|阳光下的东方旗袍|酒红丝绒复古酒廊|白马马术庄园红针织管上衣|黑白拼贴中心彩色白衬衫|水彩侧颜与花朵涂鸦|海风中的蓝裙少女|暮色门廊里的白衣少女|赛车服黄昏赛道人像|油画质感蓝衬衫全身像|白裙堆堆袜洛可可扶手椅全身|黑金刺绣旗袍酒店夜景镜面自拍|夏日草甸象牙白裙草帽人像|中式红嫁衣凤冠酒店婚房低机位|黑色制服峰顶帽高俯拍影棚肖像|未来感蓝调|法式花墙庭院碎花裙|黑一字肩米白阔腿裤灰底棚拍|梦幻胶片窗边白衬衫|宝丽来老宅楼梯闪光时尚|超广角闺房黑裙低机位|灰调酷飒皮衣写真|紫蓝水彩蝴蝶眼镜少女|破墙二次元白裙红黑海报|冰蓝水晶影棚Cosplay|银座夜街|天台粉靴|宋代温婉汉服|骑车樱花街道|低蹲咖啡馆蓝靴|地中海露台草帽白裙|海边铁路道口|粉三角梅低角度特写|蚂蚁视角白军装|开往春天白毛绒列车|女巫黑桃皇后破卡|卡通版自己街头合影|绿野仙踪BeautyVerse石刻|神仙姐姐滑翔伞自拍|圣诞玻璃罐微缩自我|8K跳入漫画书救猫|手绘涂鸦图生图|画架旁的手绘肖像·街头艺术生活方式写真|淡雅黑色丝绸裙装肖像|纸雕风格镜面自拍插图|林间木栈道回眸|雨夜床边系鞋带|现代住宅飘窗时尚人像|蓝白赛车服金丝眼镜（身份锁定）|夜晚古风闺阁微醺CCD|体育场演唱会全景自拍|头纱眼镜婚礼肖像|婚礼的梦幻瞬间|朦胧白纱中的优雅肖像|奢华客厅高跟鞋肖像|夏日粉彩窗边少女|白色缎面晨光卧室写真|黑色丝带低蹲写真|春夏窗边森系法式轻私房|游艇度假白吊带破洞牛仔双图|条纹衬衫棕皮裙小白鞋影棚人像|夜航商务舱空乘制服微醺人像|热带海滩条纹水手帽长椅倒置编辑|夜景红裙|编发水晶|窗边蓝裙|浅蓝编发|现代酒店客房黑椅黑裙|优雅时尚肖像|波西米亚新娘|灰绿棚拍学院风俏皮肖像|淡紫汉服紫藤古镇自拍|夜灯木楼梯奶油吊带长裙|酒吧绿吊带露背回眸|窗边晨光中的优雅回眸|窗边阳光下的白色丝绸肖像|复古书房中的优雅女仆肖像|夏日阳光白衬衫仰拍|未来球场银白幻彩连体衣|红砖墙白吊带牛仔裤夏日街拍|夏空与海风海边写真|古风走廊白纱裙跪坐写真|粉白花墙婚纱全身写真|天使写真|亲密浪漫特写|水墨素描毛笔|蓝白水墨钢笔素描|Sara Masuda胶片日常|Lisa Arima海边夏日|浴室镜前独白|bob白帽长椅夕阳|黑双马尾工业楼梯|恶魔兜帽沥青跪姿|修女cosplay跪坐|粉蓝背景翘腿低角度|70年代沙漠公路3x3拼贴|虫子视角粉色卧室|粉金纱裙金色秋千|2026跨年金亮片|街头写真Urban三联|兔女郎手办|'
++'国风插画|双重曝光提示词|水彩画|未命名|超写实日式和室双人写真|哥特换装|高端职业女性肖像摄影|蓝色婚纱|新中式刺绣连体衣·窗边时尚写真|格纹套装阳光街景换装|草地冰蓝蓬裙婚纱写真|烛光桃粉裙餐厅写真|霓虹咖啡馆自拍肖像|高层窗边蒂尔绿针织白裤|暖光楼梯香槟吊带裙|夜色车边黑皮革挂脖套装|办公室高俯拍水钻抹胸黑马甲蕾丝袜|都市夜景黑裙公寓写真|米色风衣时尚插画|粉色蝴蝶蕾丝裙插画|新中式旗袍花束写真|白色礼服棚拍换装|宁静的现代室内肖像|蓝天碎花吊带白裙仰拍|紫色霓虹黑色连体衣毛皮|极简风衣镜前自拍|高铁车厢黑灰机能换装|屋顶走道白衬衫黑短裤OOTD|白底咖啡通勤低机位日系人像|蜘蛛侠女友Cosplay|海边黑比基尼透视衬衫|白色挂脖缎面上衣近景|厨房黑网眼白裙|客厅地毯黑亮片裙|酒店休息室蜷缩|古风世界杯蹴鞠汉服|朦胧柔光下的凝眸少女|冷艳女神CCD闺蜜派对|世界杯足球宝贝街头栏杆|粉彩粉发递杯|心形果酱吐司晨光|圣诞双格拉炮克隆|艺术生写生铅笔素描|温柔光影水彩墨韵自拍|阳光窗边针织裙写实人像|蓝色背景温柔肖像|iPhone烛光餐厅抓拍|海边红格JK换装|咖啡馆条纹上衣动漫小人|格纹校园卧室写真|沙发柔光眼镜居家肖像|温馨卧室鼠尾草绿窗边穿搭|夏日公园草地人像|白色蕾丝吊带温柔肖像|人群拼贴群像身份保持|粉色吊带床边居家轻私房|车内夜景黑裙黑丝美丽眼神|教室黑板前浅蓝衬衫灰短裙教育实习生|酒吧黑衣|浴室舞姿|牛仔裙|职场知性走廊全身|暖光书桌眼镜回眸阅读|Q版微型角色环绕自拍|法式女仆·白色卧室写真|暖调卧室的慵懒瞬间|日系暖调卧室写真·学院风穿搭|清晨猫耳女仆·慵懒私房时尚写真|花卉图案连衣裙的晨间卧榻写真，|象牙针织裙鸡蛋花眨眼|公寓红吊带包臀裙拉肩带|暗走廊白短T低腰牛仔半脱外套|黑色束身衣镜前换装|办公室自拍高级化|双画框职业装穿搭|榻榻米OL迷你裙写真|裸粉薄纱咬唇写真|粉色气球礼盒写真|黑色上衣花呢短裙换装锁脸|阳光下的温馨椅上时光|古韵长廊中的温柔微笑|沙发上的静谧凝眸|咖啡馆皮夹克街头自拍|温馨室内的宁静瞬间|昏暗室内的自然全身肖像|夜景窗边米白吊带人像|洗衣机旁咖啡吊带清晨肖像|米白针织短袖牛仔裤换装|车内阳光|手机壳店蓝帽高俯拍小红书快照|未来主义白弧大厅米色西装六宫格|豹纹九宫格时尚杂志人像|温暖的室内人像集|真人漫画分镜墙自拍海报|九格杂志3D海报|元旦碰杯四角连线派对|产品广告竖向分屏|BeautyVerse全息2026|'
++'职场秘书|日系漫画粉色|夜晚猫系少女|职业灰色|3d相框展示|暗黑系卧室镜自拍|九种眼神拉丝写真|卡哇伊漫画|人物拆解|换装提示词|3D换装|黑扇·隐人物设定图|奶油蝴蝶结吊带卧室Q版|学院风角色穿搭分解图|南航乘务员制服参考图板|蕾丝牛仔靴装时尚贴纸人像|黑色哥特蕾丝镜前自拍|暖灯下的专注辅导時光|雨夜车窗前的温柔自拍|卧室里的红格纹制服少女|阳光沙滩自拍时光|温馨卧室里的猫耳少女 cosplay|猫耳女仆的柔光凝眸|日系学院风白色蕾丝袜卧室|紫色灯光下的桌边自拍|办公室黑白商务换装|游戏自拍|AI美女角色固定表|白高领格纹裙黑长靴镜面自拍|双马尾眼镜地毯坐姿|黑暗房间女仆装双马尾持棍Cosplay|薄荷绿丝袜卧室镜前自拍|大理石浴室自拍肖像|温馨卧室夜间自拍|猫耳女仆近距离自拍|卧室红吊带床上自拍|AI角色概念与时尚画册|暖光亲密自拍特写|cosplay战术耳罩白棚|车内午后伸懒腰|4表情变换拼贴|害羞恶魔角前景比耶|女仆镜前自拍|bob灰针织自拍|米色蕾丝沙发夜话|粉紫蝴蝶结四宫格|六宫格粉墨镜REC|3D Q版红夹克贴纸|发型变化4x3拼贴|猫系少女粉裙镜前自拍|街头涂鸦月入百万|元旦四角拼图2026祝福|Role实写角色图解|写实版3D拆解|3D皮克斯拆解|九宫格九套造型|手绘时尚概念拆解|真人九宫格九表情'
+).split('|');
+const CURATED_RANK = new Map(CURATED_TITLES.map((t,i)=>[t,i]));
+function curatedRank(p){ const r = CURATED_RANK.get(p.title || '未命名'); return r === undefined ? 100000 : r; }
+async function copyText(text, btn){
+  let ok = false;
+  try { await navigator.clipboard.writeText(text); ok = true; } catch(e) {
+    const ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select(); try { ok = document.execCommand('copy'); } catch(_){} ta.remove();
+  }
+  if (btn) { const old = btn.textContent; btn.textContent = ok ? '已复制 ✓' : '复制失败'; setTimeout(()=>btn.textContent=old, 1400); }
+  toast(ok ? '提示词已复制 ✓' : '复制失败，请打开详情手动复制');
+}
+function copyCard(ev, id, btn){ ev.stopPropagation(); const p = prompts.find(x=>x.id===id); if(p) copyText(p.content || '', btn); }
+function filterTag(tag){ const s=document.getElementById('search'); s.value=tag; applyFilter(); window.scrollTo({top:0,behavior:'smooth'}); toast('标签筛选：'+tag); }
+let lastCols = 0;
+function columnCount(){
+  const grid=document.getElementById('grid'); const w=grid.clientWidth||1200;
+  const small=grid.classList.contains('small'); const target=small?215:390;
+  let cols=Math.max(1, Math.min(6, Math.round(w/target)||1));
+  if(small && w>500) cols=Math.max(3, cols);
+  return cols;
+}
+function render(list){
+  const grid=document.getElementById('grid'); const empty=document.getElementById('empty');
+  const sort=document.getElementById('sortBy').value;
+  let items=list.slice();
+  if(sort==='curated') items.sort((a,b)=> (curatedRank(a)-curatedRank(b)) || ((b.createdAt||0)-(a.createdAt||0)));
+  if(!items.length){ grid.innerHTML=''; empty.style.display='block'; return; }
+  empty.style.display='none';
+  const cols=columnCount(); lastCols=cols;
+  const buckets=Array.from({length:cols},()=>[]);
+  items.forEach((p,i)=>buckets[i%cols].push([p,i]));
+  grid.innerHTML=buckets.map(bucket=>'<div class="mcol">'+bucket.map(([p,i])=>{
+    const cover=getImages(p)[0];
+    const media=cover ? '<img loading="lazy" decoding="async" src="'+escapeHtml(imgSrc(cover))+'" alt="'+escapeHtml(p.title||'未命名')+'" onload="this.classList.add(\'loaded\')" onerror="this.classList.add(\'loaded\')" />'
+                      : '<div class="noimg">'+escapeHtml(p.title||'未命名')+'</div>';
+    const tags=(p.tags||[]).slice(0,3).map(t=>'<span class="tag" title="按此标签筛选" onclick="event.stopPropagation();filterTag(decodeURIComponent(\''+encodeURIComponent(t)+'\'))">'+escapeHtml(t)+'</span>').join('');
+    return '<div class="card" tabindex="0" role="button" aria-label="'+escapeHtml(p.title||'未命名')+'" style="animation-delay:'+(Math.min(i,23)*28)+'ms" onclick="openDetail(\''+p.id+'\')" onkeydown="if(event.key===\'Enter\'||event.key===\' \'){event.preventDefault();openDetail(\''+p.id+'\')}">'
+      + media
+      + '<button class="copybtn" onclick="copyCard(event,\''+p.id+'\',this)">复制</button>'
+      + '<div class="body"><span class="tool">'+escapeHtml(p.tool||'未分类')+'</span>'
+      + '<h3>'+escapeHtml(p.title||'未命名')+'</h3>'
+      + (tags?'<div class="tags">'+tags+'</div>':'')
+      + '<div class="meta"><span>'+'★'.repeat(p.rating||0)+'☆'.repeat(5-(p.rating||0))+'</span><span>'+new Date(p.createdAt).toLocaleDateString()+'</span></div>'
+      + '</div></div>';
+  }).join('')+'</div>').join('');
+}
+function openDetail(id){
+  const p=prompts.find(x=>x.id===id); if(!p) return; detailId=id;
+  const imgs=getImages(p);
+  const media=imgs.length ? imgs.map(it=>'<div class="imgcap">'+escapeHtml(it.label||'图片')+'</div><img loading="lazy" decoding="async" src="'+escapeHtml(imgSrc(it))+'" alt="'+escapeHtml(p.title||'未命名')+'" />').join('')
+                          : '<div class="noimg" style="min-height:420px;display:flex;align-items:center;justify-content:center;color:var(--muted)">暂无图片</div>';
+  const tags=(p.tags||[]).map(t=>'<span class="tag" title="按此标签筛选" onclick="closeDetail();filterTag(decodeURIComponent(\''+encodeURIComponent(t)+'\'))">'+escapeHtml(t)+'</span>').join('');
+  document.querySelector('#detailOverlay .modal').innerHTML =
+    '<div class="detail-layout"><div class="detail-media">'+media+'</div>'
+    + '<div class="detail-side"><div class="tool">'+escapeHtml(p.tool||'未分类')+'</div>'
+    + '<h2>'+escapeHtml(p.title||'未命名')+'</h2>'
+    + (tags?'<div class="tags">'+tags+'</div>':'')
+    + '<div style="font-size:13px;color:var(--muted)">提示词</div>'
+    + '<div class="content">'+escapeHtml(p.content||'')+'</div>'
+    + (p.notes?'<div style="font-size:13px;color:var(--muted);white-space:pre-wrap">备注：'+escapeHtml(p.notes)+'</div>':'')
+    + '<div class="modal-actions">'
+    + '<button class="btn copy-main" onclick="copyDetail()">一键复制提示词</button>'
+    + '<button class="btn btn-ghost" onclick="editFromDetail()">编辑</button>'
+    + '<button class="btn btn-ghost" style="color:var(--danger)" onclick="deleteFromDetail()">删除</button>'
+    + '<button class="btn btn-ghost" onclick="closeDetail()">关闭</button>'
+    + '</div></div></div>';
+  document.getElementById('detailOverlay').classList.add('open');
+}
+function setDensity(mode){
+  const grid=document.getElementById('grid');
+  grid.classList.toggle('small', mode==='small');
+  document.querySelectorAll('.density button').forEach(b=>b.classList.toggle('on', b.dataset.mode===mode));
+  try{ localStorage.setItem('prompt_vault_density', mode); }catch(e){}
+  applyFilter();
+}
+(function initGallery(){
+  const sort=document.getElementById('sortBy');
+  const opt=document.createElement('option'); opt.value='curated'; opt.textContent='审美精选';
+  sort.insertBefore(opt, sort.firstChild); sort.value='curated';
+  const density=document.createElement('div'); density.className='density'; density.setAttribute('aria-label','密度切换');
+  density.innerHTML='<button data-mode="large" onclick="setDensity(\'large\')">大图</button><button data-mode="small" onclick="setDensity(\'small\')">小图</button>';
+  sort.after(density);
+  let saved='large'; try{ saved=localStorage.getItem('prompt_vault_density')||'large'; }catch(e){}
+  document.getElementById('grid').classList.toggle('small', saved==='small');
+  density.querySelectorAll('button').forEach(b=>b.classList.toggle('on', b.dataset.mode===saved));
+  let resizeTimer=null;
+  window.addEventListener('resize', ()=>{ clearTimeout(resizeTimer); resizeTimer=setTimeout(()=>{ if(columnCount()!==lastCols) applyFilter(); }, 220); });
+  applyFilter();
+})();
+</script>
+<style>
+.grid{display:flex;align-items:flex-start;gap:14px;column-width:auto}
+.grid.small{gap:10px}
+.mcol{flex:1;min-width:0;display:flex;flex-direction:column;gap:14px}
+.grid.small .mcol{gap:10px}
+.card{margin:0}
+</style>
 </body>
 </html>
